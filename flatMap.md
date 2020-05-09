@@ -6,6 +6,13 @@ map.flatMap(x, fn, [ths]);
 // fn:  map function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/flat-map
 [:vhs:]: https://asciinema.org/a/qkKGlXrAPvcjaWBaMKhLWKXjQ
 [:package:]: https://www.npmjs.com/package/@extra-map/flat-map

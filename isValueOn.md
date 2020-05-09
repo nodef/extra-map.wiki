@@ -7,6 +7,13 @@ map.isValueOn(x, v, [fn], [ths]);
 // fn:  map function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/is-value-on
 [:vhs:]: https://asciinema.org/a/yfdmGaDb6xLJp5VFeYdPSbk2F
 [:package:]: https://www.npmjs.com/package/@extra-map/is-value-on

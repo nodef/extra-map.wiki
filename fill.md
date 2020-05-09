@@ -7,6 +7,13 @@ map.fill(x, v, i, I);
 // i: start index (0)
 // I: end index (end)
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/fill
 [:vhs:]: https://asciinema.org/a/lMmzDyiDHMjg1AR1uOeaM7gpX
 [:package:]: https://www.npmjs.com/package/@extra-map/fill

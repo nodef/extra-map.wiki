@@ -7,6 +7,13 @@ map.swap$(x, k, l);
 // l: another key
 // --> x
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/swap-update
 [:vhs:]: https://asciinema.org/a/hfo7iQmT65hRQeWVTLqqhuGkH
 [:package:]: https://www.npmjs.com/package/@extra-map/swap-update

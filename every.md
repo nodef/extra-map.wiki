@@ -6,6 +6,13 @@ map.every(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/every
 [:vhs:]: https://asciinema.org/a/QYwxp5hq02o17g4oYXxbXkNYk
 [:package:]: https://www.npmjs.com/package/@extra-map/every

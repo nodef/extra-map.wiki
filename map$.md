@@ -7,6 +7,13 @@ map.map$(x, fn, [ths]);
 // ths: this argument
 // --> x
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/map-update
 [:vhs:]: https://asciinema.org/a/cZN9j7eumCZSRqTc2E5T9LG9c
 [:package:]: https://www.npmjs.com/package/@extra-map/map-update

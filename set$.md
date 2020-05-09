@@ -7,6 +7,13 @@ map.set$(x, k, v);
 // v: value
 // --> x
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/set-update
 [:vhs:]: https://asciinema.org/a/giwd6pVxSnvcOf5qzLcvGr8d2
 [:package:]: https://www.npmjs.com/package/@extra-map/set-update

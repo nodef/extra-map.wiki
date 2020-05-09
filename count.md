@@ -6,6 +6,13 @@ map.count(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/count
 [:vhs:]: https://asciinema.org/a/uSDmn6QmjJwPHSqfzi4RTByem
 [:package:]: https://www.npmjs.com/package/@extra-map/count

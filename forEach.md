@@ -6,6 +6,13 @@ map.forEach(x, fn, [ths]);
 // fn:  called function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/for-each
 [:vhs:]: https://asciinema.org/a/M0wkPWq0EqHmZIXZbab38ASW1
 [:package:]: https://www.npmjs.com/package/@extra-map/for-each

@@ -4,6 +4,13 @@ Checks if value is map. [:running:] [:vhs:] [:package:] [:moon:]
 map.is(v);
 // v: value
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/is
 [:vhs:]: https://asciinema.org/a/wL3Z57el8NZiIispbTkP0s2MX
 [:package:]: https://www.npmjs.com/package/@extra-map/is

@@ -6,6 +6,13 @@ map.reduce(x, fn, [acc]);
 // fn:  reduce function (acc, v, k, x)
 // acc: initial value
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/reduce
 [:vhs:]: https://asciinema.org/a/ZnMWFVhihk3sRnxmltquYRcZW
 [:package:]: https://www.npmjs.com/package/@extra-map/reduce

@@ -6,8 +6,11 @@ map.shift(x);
 // --> [[key, value], map]
 ```
 
+```javascript
+const map = require('extra-map');
 
-[![extra-map](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-map)
+
+```
 
 [map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
 [Array.shift()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift

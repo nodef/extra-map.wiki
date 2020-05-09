@@ -7,6 +7,13 @@ map.partitionOn(x, [fn], [ths]);
 // ths: this argument
 // --> Map {key => values}
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/partition-on
 [:vhs:]: https://asciinema.org/a/c1qAN1wRM73JwtvkXkNBIOHgC
 [:package:]: https://www.npmjs.com/package/@extra-map/partition-on

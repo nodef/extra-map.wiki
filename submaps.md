@@ -6,6 +6,13 @@ map.submaps(x, [n]);
 // n: number of entries (-1 => any)
 // --> ...submaps
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/submaps
 [:vhs:]: https://asciinema.org/a/wz4pjHla8PPbzRdOYCeFeTXRO
 [:package:]: https://www.npmjs.com/package/@extra-map/submaps

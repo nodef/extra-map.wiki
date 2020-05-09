@@ -7,6 +7,13 @@ map.rangeOn(x, [fn], [ths]);
 // ths: this argument
 // --> [min, max]
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/range-on
 [:vhs:]: https://asciinema.org/a/vBDAiQtdCSYBfdba47XuMGHcI
 [:package:]: https://www.npmjs.com/package/@extra-map/range-on

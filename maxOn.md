@@ -6,6 +6,13 @@ map.maxOn(x, [fn], [ths]);
 // fn:  map function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/max-on
 [:vhs:]: https://asciinema.org/a/IhWhyhlyAZwG9Dqr3QjMeYa4s
 [:package:]: https://www.npmjs.com/package/@extra-map/max-on

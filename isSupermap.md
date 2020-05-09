@@ -5,6 +5,13 @@ map.isSupermap(x, ...ys);
 // x:  a map
 // ys: other maps
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/is-supermap
 [:vhs:]: https://asciinema.org/a/GXLpYGZqahdiggVkPwZUHmnFm
 [:package:]: https://www.npmjs.com/package/@extra-map/is-supermap

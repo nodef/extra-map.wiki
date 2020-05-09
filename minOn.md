@@ -6,6 +6,13 @@ map.minOn(x, [fn], [ths]);
 // fn:  map function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/min-on
 [:vhs:]: https://asciinema.org/a/osBiqPkiG3wJLetagrKdpQ7Pr
 [:package:]: https://www.npmjs.com/package/@extra-map/min-on

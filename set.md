@@ -6,6 +6,13 @@ map.set(x, k, v);
 // k: key
 // v: value
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/set
 [:vhs:]: https://asciinema.org/a/X3rkcYitq44DWbBxBqtM136PK
 [:package:]: https://www.npmjs.com/package/@extra-map/set

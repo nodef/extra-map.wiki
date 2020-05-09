@@ -6,6 +6,13 @@ map.map(x, fn, [ths]);
 // fn:  map function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/map
 [:vhs:]: https://asciinema.org/a/60XUPUoWwVHXYqutzZrgAlXCT
 [:package:]: https://www.npmjs.com/package/@extra-map/map

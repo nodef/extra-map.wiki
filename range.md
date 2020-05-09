@@ -6,6 +6,13 @@ map.range(x, [fn]);
 // fn: compare function (a, b)
 // --> [min, max]
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/range
 [:vhs:]: https://asciinema.org/a/qK53C1bpW6OQ6MNbzh4rTn21v
 [:package:]: https://www.npmjs.com/package/@extra-map/range

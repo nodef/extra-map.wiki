@@ -6,6 +6,13 @@ map.submap(x, [n], [r]);
 // n: number of entries (-1 => any)
 // r: random seed 0->1
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/submap
 [:vhs:]: https://asciinema.org/a/HsXQLgMhQaZPP4GjcU9BGrt6y
 [:package:]: https://www.npmjs.com/package/@extra-map/submap

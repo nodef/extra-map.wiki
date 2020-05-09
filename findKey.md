@@ -6,6 +6,13 @@ map.findKey(x, fn, [ths]);
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/find-key
 [:vhs:]: https://asciinema.org/a/xnx2t65hGieO4J7QB7tsFqhrx
 [:package:]: https://www.npmjs.com/package/@extra-map/find-key

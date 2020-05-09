@@ -7,6 +7,13 @@ map.filter$(x, fn, [ths]);
 // ths: this argument
 // --> x
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/filter-update
 [:vhs:]: https://asciinema.org/a/keakyk41wiB5123vBboaOeCFt
 [:package:]: https://www.npmjs.com/package/@extra-map/filter-update

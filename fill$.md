@@ -6,6 +6,13 @@ map.fill$(x, v);
 // v: value
 // --> x
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/fill-update
 [:vhs:]: https://asciinema.org/a/JcvsCLp4WJi468NHEThZxuwcN
 [:package:]: https://www.npmjs.com/package/@extra-map/fill-update

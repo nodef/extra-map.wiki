@@ -6,6 +6,13 @@ map.isEqual(x, y, [fn]);
 // y:  another map
 // fn: compare function (a, b)
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/is-equal
 [:vhs:]: https://asciinema.org/a/re7a9cq6Fy0qyqahENkO39AgG
 [:package:]: https://www.npmjs.com/package/@extra-map/is-equal

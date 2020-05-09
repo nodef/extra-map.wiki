@@ -7,6 +7,13 @@ map.partition(x, fn, [ths]);
 // ths: this argument
 // --> [satisfies, doesnt]
 ```
+
+```javascript
+const map = require('extra-map');
+
+
+```
+
 [:running:]: https://npm.runkit.com/@extra-map/partition
 [:vhs:]: https://asciinema.org/a/QXtd0fLzme6Pz2vN2ranLzVkg
 [:package:]: https://www.npmjs.com/package/@extra-map/partition
