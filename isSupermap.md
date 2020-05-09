@@ -9,7 +9,15 @@ map.isSupermap(x, ...ys);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2], ['C', -3]]);
+var y = new Map([['A', 1], ['B', 2]]);
+var z = new Map([['B', 2], ['C', -3]]);
+map.isSupermap(x, y, z);
+// true
 
+var z = new Map([['B', 2], ['C', 30]]);
+map.isSupermap(x, y, z);
+// false
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/is-supermap

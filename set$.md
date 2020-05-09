@@ -11,7 +11,15 @@ map.set$(x, k, v);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2]]);
+map.set$(x, 'A', -1);
+// Map(2) { 'A' => -1, 'B' => 2 }
 
+x;
+// Map(2) { 'A' => -1, 'B' => 2 }
+
+map.set$(x, 'B', -2);
+// Map(2) { 'A' => -1, 'B' => -2 }
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/set-update

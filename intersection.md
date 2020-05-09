@@ -8,7 +8,11 @@ map.intersection(...xs);
 ```javascript
 const map = require('extra-map');
 
-
+var x = new Map([['A', 1], ['B', 2], ['C', -3]]);
+var y = new Map([['A', 1], ['B', 2]]);
+var z = new Map([['B', 2], ['C', -3]]);
+map.intersection(x, y, z);
+// Map(1) { 'B' => 2 }
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/intersection

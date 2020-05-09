@@ -1,4 +1,4 @@
-Lists all key-value pairs. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all entries. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 map.entries(x);
@@ -8,7 +8,13 @@ map.entries(x);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2]]);
+[...map.entries(x)];
+// [ [ 'A', 1 ], [ 'B', 2 ] ]
 
+var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
+[...map.entries(x)]
+// [ [ 'A', 1 ], [ 'B', 2 ], [ 'C', 3 ] ]
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/entries

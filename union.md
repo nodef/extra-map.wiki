@@ -8,7 +8,14 @@ map.union(...xs);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2]]);
+var y = new Map([['C', 3], ['A', -1]]);
+map.union$(x, y);
+// Map(3) { 'A' => 1, 'B' => 2, 'C' => 3 }
 
+var z = new Map([['D', 4], ['B', -2]]);
+map.union$(x, y, z);
+// Map(4) { 'A' => 1, 'B' => 2, 'C' => 3, 'D' => 4 }
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/union

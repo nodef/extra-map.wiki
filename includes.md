@@ -9,7 +9,12 @@ map.includes(x, v);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2], ['C', -3]]);
+map.includes(x, 2);
+// true
 
+map.includes(x, 3);
+// false
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/includes

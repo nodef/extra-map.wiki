@@ -8,7 +8,13 @@ map.size(x);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2]]);
+map.size(x);
+// 2
 
+var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
+map.size(x);
+// 3
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/size

@@ -11,7 +11,12 @@ map.searchAll(x, v, [fn]);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
+map.searchAll(x, 3);
+// [ 'C' ]
 
+map.searchAll(x, 3, (a, b) => a % 2 - b % 2);
+// [ 'A', 'C' ]
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/search-all

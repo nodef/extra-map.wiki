@@ -9,7 +9,15 @@ map.isSubmap(x, ...ys);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['B', 2]]);
+var y = new Map([['A', 1], ['B', 2]]);
+var z = new Map([['B', 2], ['C', -3]]);
+map.isSubmap(x, y, z);
+// true
 
+var z = new Map([['B', 20], ['C', -3]]);
+map.isSubmap(x, y, z);
+// false
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/is-submap

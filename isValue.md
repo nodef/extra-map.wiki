@@ -10,7 +10,12 @@ map.isValue(x, v, [fn]);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2], ['C', -3]]);
+map.isValue(x, 3);
+// false
 
+map.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+// true
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/is-value

@@ -10,7 +10,13 @@ map.isEqual(x, y, [fn]);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2], ['C', -3]]);
+var y = new Map([['A', 1], ['B', 2], ['C', 3]]);
+map.isEqual(x, y);
+// false
 
+map.isEqual(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+// true
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/is-equal

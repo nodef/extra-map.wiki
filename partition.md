@@ -11,7 +11,9 @@ map.partition(x, fn, [ths]);
 ```javascript
 const map = require('extra-map');
 
-
+var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
+map.partition(x, v => v % 2 === 0);
+// [ Map(1) { 'B' => 2 }, Map(2) { 'A' => 1, 'C' => 3 } ]
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/partition

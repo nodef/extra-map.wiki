@@ -10,7 +10,12 @@ map.maxOn(x, [fn], [ths]);
 ```javascript
 const map = require('extra-map');
 
+var x = new Map([['A', 1], ['B', 2], ['C', -3]]);
+map.maxOn(x);
+// [ 'B', 2 ]
 
+map.maxOn(x, v => Math.abs(v));
+// [ 'C', -3 ]
 ```
 
 [:running:]: https://npm.runkit.com/@extra-map/max-on
