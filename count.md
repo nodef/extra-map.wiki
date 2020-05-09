@@ -1,0 +1,12 @@
+Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:]
+
+```javascript
+map.count(x, fn, [ths]);
+// x:   a map
+// fn:  test function (v, k, x)
+// ths: this argument
+```
+[:running:]: https://npm.runkit.com/@extra-map/count
+[:vhs:]: https://asciinema.org/a/uSDmn6QmjJwPHSqfzi4RTByem
+[:package:]: https://www.npmjs.com/package/@extra-map/count
+[:moon:]: https://www.npmjs.com/package/@extra-map/count.min

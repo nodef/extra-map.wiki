@@ -1,14 +1,9 @@
-Get first entry from [map] and remove it, like [Array.shift()].
+Removes first value. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
-const shift = require('@extra-map/shift');
-// shift(<map>)
-// -> <first entry>
-
-shift(new Map([['r', 18], ['e', 5], ['d', 4]]));
-// ['r', 18]
-shift(new Map());
-// null
+map.shift(x);
+// x: a map
+// --> [[key, value], map]
 ```
 
 
@@ -16,3 +11,7 @@ shift(new Map());
 
 [map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
 [Array.shift()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift
+[:running:]: https://npm.runkit.com/@extra-map/shift
+[:vhs:]: https://asciinema.org/a/ShJXKmVaBSyP0la4NB9R4xeLV
+[:package:]: https://www.npmjs.com/package/@extra-map/shift
+[:moon:]: https://www.npmjs.com/package/@extra-map/shift.min

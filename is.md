@@ -1,0 +1,10 @@
+Checks if value is map. [:running:] [:vhs:] [:package:] [:moon:]
+
+```javascript
+map.is(v);
+// v: value
+```
+[:running:]: https://npm.runkit.com/@extra-map/is
+[:vhs:]: https://asciinema.org/a/wL3Z57el8NZiIispbTkP0s2MX
+[:package:]: https://www.npmjs.com/package/@extra-map/is
+[:moon:]: https://www.npmjs.com/package/@extra-map/is.min

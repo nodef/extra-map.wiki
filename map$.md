@@ -1,0 +1,13 @@
+Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:]
+
+```javascript
+map.map$(x, fn, [ths]);
+// x:   a map (updated)
+// fn:  map function (v, k, x)
+// ths: this argument
+// --> x
+```
+[:running:]: https://npm.runkit.com/@extra-map/map-update
+[:vhs:]: https://asciinema.org/a/cZN9j7eumCZSRqTc2E5T9LG9c
+[:package:]: https://www.npmjs.com/package/@extra-map/map-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/map-update.min

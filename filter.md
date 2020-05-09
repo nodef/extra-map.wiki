@@ -1,17 +1,10 @@
-Filter values in [map] that pass the test, like [Array.filter()].
+Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
-const filterTo = require('@extra-map/filter');
-// filterTo(<map>, <test function>, [this], [target=new Map()])
-// -> <target>
-
-var m = new Map([['m', 13], ['a', 1], ['p', 16]]);
-filterTo(m, (v) => v>1);
-// Map {'m'=>13, 'p'=>16}
-filterTo(m, (v, k, map) => v>1, null, new Map([['s', 19]]));
-// Map {'s'=>19, 'm'=>13, 'p'=>16}
-filterTo(m, (v, k, map) => v>1, null, m);
-// Map {'m'=>13, 'p'=>16}  (map "m" modified)
+map.filter(x, fn, [ths]);
+// x:   a map
+// fn:  test function (v, k, x)
+// ths: this argument
 ```
 
 
@@ -19,3 +12,7 @@ filterTo(m, (v, k, map) => v>1, null, m);
 
 [map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
 [Array.filter()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter
+[:running:]: https://npm.runkit.com/@extra-map/filter
+[:vhs:]: https://asciinema.org/a/7VT77SneGVxONYcAvA6k6xnIw
+[:package:]: https://www.npmjs.com/package/@extra-map/filter
+[:moon:]: https://www.npmjs.com/package/@extra-map/filter.min
