@@ -16,19 +16,19 @@ const array = require('extra-array');
 var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 var y = new Map([['a', 10], ['b', 20]]);
 map.zip([x, y]);
-// { a: [ 1, 10 ], b: [ 2, 20 ] } (shortest)
+// Map(2) { 'a' => [ 1, 10 ], 'b' => [ 2, 20 ] } (shortest)
 
 map.zip([x, y], ([a, b]) => a + b);
-// { a: 11, b: 22 }
+// Map(2) { 'a' => 11, 'b' => 22 }
 
 map.zip([x, y], null, array.some);
-// { a: [ 1, 10 ], b: [ 2, 20 ] } (shortest)
+// Map(2) { 'a' => [ 1, 10 ], 'b' => [ 2, 20 ] } (shortest)
 
 map.zip([x, y], null, array.every, 0);
-// { a: [ 1, 10 ], b: [ 2, 20 ], c: [ 3, 0 ] } (longest)
+// Map(3) { 'a' => [ 1, 10 ], 'b' => [ 2, 20 ], 'c' => [ 3, 0 ] } (longest)
 
 map.zip([x, y], null, array.head, 0);
-// { a: [ 1, 10 ], b: [ 2, 20 ], c: [ 3, 0 ] } (first)
+// Map(3) { 'a' => [ 1, 10 ], 'b' => [ 2, 20 ], 'c' => [ 3, 0 ] } (first)
 ```
 
 ### references
