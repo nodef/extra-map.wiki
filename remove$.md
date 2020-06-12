@@ -10,18 +10,18 @@ object.remove$(x, k);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 2, b: 4, c: 6, d: 8};
-object.remove$(x, 'b');
-// { a: 2, c: 6, d: 8 }
+var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
+map.remove$(x, 'b');
+// Map(3) { 'a' => 2, 'c' => 6, 'd' => 8 }
 
 x;
-// { a: 2, c: 6, d: 8 }
+// Map(3) { 'a' => 2, 'c' => 6, 'd' => 8 }
 
-var x = {a: 2, b: 4, c: 6, d: 8};
-object.remove$(x, 'd');
-// { a: 2, b: 4, c: 6 }
+var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
+map.remove$(x, 'd');
+// Map(3) { 'a' => 2, 'b' => 4, 'c' => 6 }
 ```
 
 ### references

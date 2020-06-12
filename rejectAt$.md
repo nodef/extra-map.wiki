@@ -10,18 +10,18 @@ object.rejectAt$(x, ks);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
-object.rejectAt$(x, ['a', 'c', 'e']);
-// { b: 2, d: 4 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
+map.rejectAt$(x, ['a', 'c', 'e']);
+// Map(2) { 'b' => 2, 'd' => 4 }
 
 x;
-// { b: 2, d: 4 }
+// Map(2) { 'b' => 2, 'd' => 4 }
 
-var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
-object.rejectAt$(x, ['b', 'd']);
-// { a: 1, c: 3, e: 5 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
+map.rejectAt$(x, ['b', 'd']);
+// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
 ```
 
 ### references

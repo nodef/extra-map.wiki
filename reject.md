@@ -10,14 +10,14 @@ object.reject(x, fn, [ths]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
-object.reject(x, v => v % 2 === 1);
-// { b: 2, d: 4 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
+map.reject(x, v => v % 2 === 1);
+// Map(2) { 'b' => 2, 'd' => 4 }
 
-object.reject(x, v => v % 2 === 0);
-// { a: 1, c: 3, e: 5 }
+map.reject(x, v => v % 2 === 0);
+// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
 ```
 
 ### references
