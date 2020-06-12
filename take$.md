@@ -10,18 +10,18 @@ object.take$(x, [n]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
-object.take$(x, 2);
-// { a: 1, b: 2 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.take$(x, 2);
+// Map(2) { 'a' => 1, 'b' => 2 }
 
 x;
-// { a: 1, b: 2 }
+// Map(2) { 'a' => 1, 'b' => 2 }
 
-var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
-object.take$(x, 3);
-// { a: 1, b: 2, c: 3 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.take$(x, 3);
+// Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
 ```
 
 ### references

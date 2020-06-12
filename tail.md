@@ -7,13 +7,15 @@ object.tail(x);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-object.tail({a: 1, b: 2, c: 3});
-// { b: 2, c: 3 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+map.tail(x);
+// Map(2) { 'b' => 2, 'c' => 3 }
 
-object.tail({a: 1});
-// {}
+var x = new Map([['a', 1]]);
+map.tail(x);
+// Map(0) {}
 ```
 
 ### references
