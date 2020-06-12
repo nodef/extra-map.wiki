@@ -25,12 +25,12 @@ object.set(x, 'd', 80);
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
-[:running:]: https://npm.runkit.com/@extra-object/set
-[:package:]: https://www.npmjs.com/package/@extra-object/set
-[:moon:]: https://www.npmjs.com/package/@extra-object/set.min
-[:ledger:]: https://unpkg.com/@extra-object/set/
-[set]: https://github.com/nodef/extra-object/wiki/set
-[set$]: https://github.com/nodef/extra-object/wiki/set$
-[get]: https://github.com/nodef/extra-object/wiki/get
-[remove]: https://github.com/nodef/extra-object/wiki/remove
+[:running:]: https://npm.runkit.com/@extra-map/set
+[:package:]: https://www.npmjs.com/package/@extra-map/set
+[:moon:]: https://www.npmjs.com/package/@extra-map/set.min
+[:ledger:]: https://unpkg.com/@extra-map/set/
+[set]: https://github.com/nodef/extra-map/wiki/set
+[set$]: https://github.com/nodef/extra-map/wiki/set$
+[get]: https://github.com/nodef/extra-map/wiki/get
+[remove]: https://github.com/nodef/extra-map/wiki/remove
 [:vhs:]: https://asciinema.org/a/338774

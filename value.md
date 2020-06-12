@@ -22,11 +22,11 @@ object.value(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:running:]: https://npm.runkit.com/@extra-object/value
-[:package:]: https://www.npmjs.com/package/@extra-object/value
-[:moon:]: https://www.npmjs.com/package/@extra-object/value.min
-[:ledger:]: https://unpkg.com/@extra-object/value/
-[value]: https://github.com/nodef/extra-object/wiki/value
-[values]: https://github.com/nodef/extra-object/wiki/values
-[isValue]: https://github.com/nodef/extra-object/wiki/isValue
+[:running:]: https://npm.runkit.com/@extra-map/value
+[:package:]: https://www.npmjs.com/package/@extra-map/value
+[:moon:]: https://www.npmjs.com/package/@extra-map/value.min
+[:ledger:]: https://unpkg.com/@extra-map/value/
+[value]: https://github.com/nodef/extra-map/wiki/value
+[values]: https://github.com/nodef/extra-map/wiki/values
+[isValue]: https://github.com/nodef/extra-map/wiki/isValue
 [:vhs:]: https://asciinema.org/a/338790

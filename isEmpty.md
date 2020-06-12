@@ -25,10 +25,10 @@ object.isEmpty(x);
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 - [Array.isEmpty: sugarjs](https://sugarjs.com/docs/#/Array/isEmpty)
 
-[:running:]: https://npm.runkit.com/@extra-object/is-empty
-[:package:]: https://www.npmjs.com/package/@extra-object/is-empty
-[:moon:]: https://www.npmjs.com/package/@extra-object/is-empty.min
-[:ledger:]: https://unpkg.com/@extra-object/is-empty/
-[size]: https://github.com/nodef/extra-object/wiki/size
-[isEmpty]: https://github.com/nodef/extra-object/wiki/isEmpty
+[:running:]: https://npm.runkit.com/@extra-map/is-empty
+[:package:]: https://www.npmjs.com/package/@extra-map/is-empty
+[:moon:]: https://www.npmjs.com/package/@extra-map/is-empty.min
+[:ledger:]: https://unpkg.com/@extra-map/is-empty/
+[size]: https://github.com/nodef/extra-map/wiki/size
+[isEmpty]: https://github.com/nodef/extra-map/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/338744

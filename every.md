@@ -26,10 +26,10 @@ object.every(x, v => v > -10);
 - [Array.every: sugarjs](https://sugarjs.com/docs/#/Array/every)
 - [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
 
-[:running:]: https://npm.runkit.com/@extra-object/every
-[:package:]: https://www.npmjs.com/package/@extra-object/every
-[:moon:]: https://www.npmjs.com/package/@extra-object/every.min
-[:ledger:]: https://unpkg.com/@extra-object/every/
-[some]: https://github.com/nodef/extra-object/wiki/some
-[every]: https://github.com/nodef/extra-object/wiki/every
+[:running:]: https://npm.runkit.com/@extra-map/every
+[:package:]: https://www.npmjs.com/package/@extra-map/every
+[:moon:]: https://www.npmjs.com/package/@extra-map/every.min
+[:ledger:]: https://unpkg.com/@extra-map/every/
+[some]: https://github.com/nodef/extra-map/wiki/some
+[every]: https://github.com/nodef/extra-map/wiki/every
 [:vhs:]: https://asciinema.org/a/338724

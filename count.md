@@ -26,10 +26,10 @@ object.count(x, v => v % 2 === 0);
 - [Array.count: sugarjs](https://sugarjs.com/docs/#/Array/count)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[:running:]: https://npm.runkit.com/@extra-object/count
-[:package:]: https://www.npmjs.com/package/@extra-object/count
-[:moon:]: https://www.npmjs.com/package/@extra-object/count.min
-[:ledger:]: https://unpkg.com/@extra-object/count/
-[count]: https://github.com/nodef/extra-object/wiki/count
-[countAs]: https://github.com/nodef/extra-object/wiki/countAs
+[:running:]: https://npm.runkit.com/@extra-map/count
+[:package:]: https://www.npmjs.com/package/@extra-map/count
+[:moon:]: https://www.npmjs.com/package/@extra-map/count.min
+[:ledger:]: https://unpkg.com/@extra-map/count/
+[count]: https://github.com/nodef/extra-map/wiki/count
+[countAs]: https://github.com/nodef/extra-map/wiki/countAs
 [:vhs:]: https://asciinema.org/a/338717

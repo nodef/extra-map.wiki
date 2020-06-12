@@ -32,10 +32,10 @@ object.isEqual(x, {a: 11, b: 12}, null, v => v % 10);
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 
-[:running:]: https://npm.runkit.com/@extra-object/is-equal
-[:package:]: https://www.npmjs.com/package/@extra-object/is-equal
-[:moon:]: https://www.npmjs.com/package/@extra-object/is-equal.min
-[:ledger:]: https://unpkg.com/@extra-object/is-equal/
-[compare]: https://github.com/nodef/extra-object/wiki/compare
-[isEqual]: https://github.com/nodef/extra-object/wiki/isEqual
+[:running:]: https://npm.runkit.com/@extra-map/is-equal
+[:package:]: https://www.npmjs.com/package/@extra-map/is-equal
+[:moon:]: https://www.npmjs.com/package/@extra-map/is-equal.min
+[:ledger:]: https://unpkg.com/@extra-map/is-equal/
+[compare]: https://github.com/nodef/extra-map/wiki/compare
+[isEqual]: https://github.com/nodef/extra-map/wiki/isEqual
 [:vhs:]: https://asciinema.org/a/338746

@@ -21,10 +21,10 @@ object.tail({a: 1});
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)
 
-[:running:]: https://npm.runkit.com/@extra-object/tail
-[:package:]: https://www.npmjs.com/package/@extra-object/tail
-[:moon:]: https://www.npmjs.com/package/@extra-object/tail.min
-[:ledger:]: https://unpkg.com/@extra-object/tail/
-[head]: https://github.com/nodef/extra-object/wiki/head
-[tail]: https://github.com/nodef/extra-object/wiki/tail
+[:running:]: https://npm.runkit.com/@extra-map/tail
+[:package:]: https://www.npmjs.com/package/@extra-map/tail
+[:moon:]: https://www.npmjs.com/package/@extra-map/tail.min
+[:ledger:]: https://unpkg.com/@extra-map/tail/
+[head]: https://github.com/nodef/extra-map/wiki/head
+[tail]: https://github.com/nodef/extra-map/wiki/tail
 [:vhs:]: https://asciinema.org/a/338784

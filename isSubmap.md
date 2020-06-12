@@ -33,11 +33,11 @@ object.isSubobject(x, y, null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[:running:]: https://npm.runkit.com/@extra-object/is-subobject
-[:package:]: https://www.npmjs.com/package/@extra-object/is-subobject
-[:moon:]: https://www.npmjs.com/package/@extra-object/is-subobject.min
-[:ledger:]: https://unpkg.com/@extra-object/is-subobject/
-[subobject]: https://github.com/nodef/extra-object/wiki/subobject
-[subobjects]: https://github.com/nodef/extra-object/wiki/subobjects
-[isSubobject]: https://github.com/nodef/extra-object/wiki/isSubobject
+[:running:]: https://npm.runkit.com/@extra-map/is-subobject
+[:package:]: https://www.npmjs.com/package/@extra-map/is-subobject
+[:moon:]: https://www.npmjs.com/package/@extra-map/is-subobject.min
+[:ledger:]: https://unpkg.com/@extra-map/is-subobject/
+[subobject]: https://github.com/nodef/extra-map/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
 [:vhs:]: https://asciinema.org/a/338748

@@ -22,10 +22,10 @@ object.head({});
 - [_.head: lodash](https://lodash.com/docs/4.17.15#head)
 - [Array.first: sugarjs](https://sugarjs.com/docs/#/Array/first)
 
-[:running:]: https://npm.runkit.com/@extra-object/head
-[:package:]: https://www.npmjs.com/package/@extra-object/head
-[:moon:]: https://www.npmjs.com/package/@extra-object/head.min
-[:ledger:]: https://unpkg.com/@extra-object/head/
-[head]: https://github.com/nodef/extra-object/wiki/head
-[tail]: https://github.com/nodef/extra-object/wiki/tail
+[:running:]: https://npm.runkit.com/@extra-map/head
+[:package:]: https://www.npmjs.com/package/@extra-map/head
+[:moon:]: https://www.npmjs.com/package/@extra-map/head.min
+[:ledger:]: https://unpkg.com/@extra-map/head/
+[head]: https://github.com/nodef/extra-map/wiki/head
+[tail]: https://github.com/nodef/extra-map/wiki/tail
 [:vhs:]: https://asciinema.org/a/338736

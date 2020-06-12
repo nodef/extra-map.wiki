@@ -30,10 +30,10 @@ object.concat$(x, y, z);
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
 
-[:running:]: https://npm.runkit.com/@extra-object/concat-update
-[:package:]: https://www.npmjs.com/package/@extra-object/concat-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/concat-update.min
-[:ledger:]: https://unpkg.com/@extra-object/concat-update/
-[concat]: https://github.com/nodef/extra-object/wiki/concat
-[concat$]: https://github.com/nodef/extra-object/wiki/concat$
+[:running:]: https://npm.runkit.com/@extra-map/concat-update
+[:package:]: https://www.npmjs.com/package/@extra-map/concat-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/concat-update.min
+[:ledger:]: https://unpkg.com/@extra-map/concat-update/
+[concat]: https://github.com/nodef/extra-map/wiki/concat
+[concat$]: https://github.com/nodef/extra-map/wiki/concat$
 [:vhs:]: https://asciinema.org/a/338715

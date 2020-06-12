@@ -25,15 +25,15 @@ object.filter$(x, v => v % 2 === 0);
 // { b: 2, d: 4 }
 ```
 
-[:running:]: https://npm.runkit.com/@extra-object/filter-update
-[:package:]: https://www.npmjs.com/package/@extra-object/filter-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/filter-update.min
-[:ledger:]: https://unpkg.com/@extra-object/filter-update/
-[filter]: https://github.com/nodef/extra-object/wiki/filter
-[filter$]: https://github.com/nodef/extra-object/wiki/filter$
-[map]: https://github.com/nodef/extra-object/wiki/map
-[reduce]: https://github.com/nodef/extra-object/wiki/reduce
-[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
-[reject]: https://github.com/nodef/extra-object/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
+[:running:]: https://npm.runkit.com/@extra-map/filter-update
+[:package:]: https://www.npmjs.com/package/@extra-map/filter-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/filter-update.min
+[:ledger:]: https://unpkg.com/@extra-map/filter-update/
+[filter]: https://github.com/nodef/extra-map/wiki/filter
+[filter$]: https://github.com/nodef/extra-map/wiki/filter$
+[map]: https://github.com/nodef/extra-map/wiki/map
+[reduce]: https://github.com/nodef/extra-map/wiki/reduce
+[filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
+[reject]: https://github.com/nodef/extra-map/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/338725

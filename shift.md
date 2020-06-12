@@ -23,10 +23,10 @@ object.shift(x);
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-object/shift
-[:package:]: https://www.npmjs.com/package/@extra-object/shift
-[:moon:]: https://www.npmjs.com/package/@extra-object/shift.min
-[:ledger:]: https://unpkg.com/@extra-object/shift/
-[shift]: https://github.com/nodef/extra-object/wiki/shift
-[shift$]: https://github.com/nodef/extra-object/wiki/shift$
+[:running:]: https://npm.runkit.com/@extra-map/shift
+[:package:]: https://www.npmjs.com/package/@extra-map/shift
+[:moon:]: https://www.npmjs.com/package/@extra-map/shift.min
+[:ledger:]: https://unpkg.com/@extra-map/shift/
+[shift]: https://github.com/nodef/extra-map/wiki/shift
+[shift$]: https://github.com/nodef/extra-map/wiki/shift$
 [:vhs:]: https://asciinema.org/a/338776

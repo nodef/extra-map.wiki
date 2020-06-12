@@ -27,10 +27,10 @@ object.countAs(x, v => v % 2);
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[:running:]: https://npm.runkit.com/@extra-object/count-as
-[:package:]: https://www.npmjs.com/package/@extra-object/count-as
-[:moon:]: https://www.npmjs.com/package/@extra-object/count-as.min
-[:ledger:]: https://unpkg.com/@extra-object/count-as/
-[count]: https://github.com/nodef/extra-object/wiki/count
-[countAs]: https://github.com/nodef/extra-object/wiki/countAs
+[:running:]: https://npm.runkit.com/@extra-map/count-as
+[:package:]: https://www.npmjs.com/package/@extra-map/count-as
+[:moon:]: https://www.npmjs.com/package/@extra-map/count-as.min
+[:ledger:]: https://unpkg.com/@extra-map/count-as/
+[count]: https://github.com/nodef/extra-map/wiki/count
+[countAs]: https://github.com/nodef/extra-map/wiki/countAs
 [:vhs:]: https://asciinema.org/a/338718

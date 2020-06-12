@@ -24,10 +24,10 @@ object.unionKeys(x, y);
 - [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
-[:running:]: https://npm.runkit.com/@extra-object/union-keys
-[:package:]: https://www.npmjs.com/package/@extra-object/union-keys
-[:moon:]: https://www.npmjs.com/package/@extra-object/union-keys.min
-[:ledger:]: https://unpkg.com/@extra-object/union-keys/
-[unionKeys]: https://github.com/nodef/extra-object/wiki/unionKeys
-[intersectionKeys]: https://github.com/nodef/extra-object/wiki/intersectionKeys
+[:running:]: https://npm.runkit.com/@extra-map/union-keys
+[:package:]: https://www.npmjs.com/package/@extra-map/union-keys
+[:moon:]: https://www.npmjs.com/package/@extra-map/union-keys.min
+[:ledger:]: https://unpkg.com/@extra-map/union-keys/
+[unionKeys]: https://github.com/nodef/extra-map/wiki/unionKeys
+[intersectionKeys]: https://github.com/nodef/extra-map/wiki/intersectionKeys
 [:vhs:]: https://asciinema.org/a/338789

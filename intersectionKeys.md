@@ -24,10 +24,10 @@ object.intersectionKeys(x, y);
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
-[:running:]: https://npm.runkit.com/@extra-object/intersection-keys
-[:package:]: https://www.npmjs.com/package/@extra-object/intersection-keys
-[:moon:]: https://www.npmjs.com/package/@extra-object/intersection-keys.min
-[:ledger:]: https://unpkg.com/@extra-object/intersection-keys/
-[unionKeys]: https://github.com/nodef/extra-object/wiki/unionKeys
-[intersectionKeys]: https://github.com/nodef/extra-object/wiki/intersectionKeys
+[:running:]: https://npm.runkit.com/@extra-map/intersection-keys
+[:package:]: https://www.npmjs.com/package/@extra-map/intersection-keys
+[:moon:]: https://www.npmjs.com/package/@extra-map/intersection-keys.min
+[:ledger:]: https://unpkg.com/@extra-map/intersection-keys/
+[unionKeys]: https://github.com/nodef/extra-map/wiki/unionKeys
+[intersectionKeys]: https://github.com/nodef/extra-map/wiki/intersectionKeys
 [:vhs:]: https://asciinema.org/a/338739

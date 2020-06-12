@@ -24,10 +24,10 @@ object.partitionAs(x, v => v % 3);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[:running:]: https://npm.runkit.com/@extra-object/partition-as
-[:package:]: https://www.npmjs.com/package/@extra-object/partition-as
-[:moon:]: https://www.npmjs.com/package/@extra-object/partition-as.min
-[:ledger:]: https://unpkg.com/@extra-object/partition-as/
-[partition]: https://github.com/nodef/extra-object/wiki/partition
-[partitionAs]: https://github.com/nodef/extra-object/wiki/partitionAs
+[:running:]: https://npm.runkit.com/@extra-map/partition-as
+[:package:]: https://www.npmjs.com/package/@extra-map/partition-as
+[:moon:]: https://www.npmjs.com/package/@extra-map/partition-as.min
+[:ledger:]: https://unpkg.com/@extra-map/partition-as/
+[partition]: https://github.com/nodef/extra-map/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
 [:vhs:]: https://asciinema.org/a/338758

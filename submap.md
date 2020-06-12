@@ -29,11 +29,11 @@ object.subobject(x, 2, 0.3);
 - [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
-[:running:]: https://npm.runkit.com/@extra-object/subobject
-[:package:]: https://www.npmjs.com/package/@extra-object/subobject
-[:moon:]: https://www.npmjs.com/package/@extra-object/subobject.min
-[:ledger:]: https://unpkg.com/@extra-object/subobject/
-[subobject]: https://github.com/nodef/extra-object/wiki/subobject
-[subobjects]: https://github.com/nodef/extra-object/wiki/subobjects
-[isSubobject]: https://github.com/nodef/extra-object/wiki/isSubobject
+[:running:]: https://npm.runkit.com/@extra-map/subobject
+[:package:]: https://www.npmjs.com/package/@extra-map/subobject
+[:moon:]: https://www.npmjs.com/package/@extra-map/subobject.min
+[:ledger:]: https://unpkg.com/@extra-map/subobject/
+[subobject]: https://github.com/nodef/extra-map/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
 [:vhs:]: https://asciinema.org/a/338779

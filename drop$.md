@@ -30,11 +30,11 @@ object.drop$(x, 3);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [_.drop: lodash](https://lodash.com/docs/4.17.15#drop)
 
-[:running:]: https://npm.runkit.com/@extra-object/drop-update
-[:package:]: https://www.npmjs.com/package/@extra-object/drop-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/drop-update.min
-[:ledger:]: https://unpkg.com/@extra-object/drop-update/
-[drop]: https://github.com/nodef/extra-object/wiki/drop
-[drop$]: https://github.com/nodef/extra-object/wiki/drop$
-[take]: https://github.com/nodef/extra-object/wiki/take
+[:running:]: https://npm.runkit.com/@extra-map/drop-update
+[:package:]: https://www.npmjs.com/package/@extra-map/drop-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/drop-update.min
+[:ledger:]: https://unpkg.com/@extra-map/drop-update/
+[drop]: https://github.com/nodef/extra-map/wiki/drop
+[drop$]: https://github.com/nodef/extra-map/wiki/drop$
+[take]: https://github.com/nodef/extra-map/wiki/take
 [:vhs:]: https://asciinema.org/a/338720

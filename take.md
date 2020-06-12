@@ -26,11 +26,11 @@ object.take(x, 3);
 - [_.take: lodash](https://lodash.com/docs/4.17.15#take)
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
-[:running:]: https://npm.runkit.com/@extra-object/take
-[:package:]: https://www.npmjs.com/package/@extra-object/take
-[:moon:]: https://www.npmjs.com/package/@extra-object/take.min
-[:ledger:]: https://unpkg.com/@extra-object/take/
-[take]: https://github.com/nodef/extra-object/wiki/take
-[take$]: https://github.com/nodef/extra-object/wiki/take$
-[drop]: https://github.com/nodef/extra-object/wiki/drop
+[:running:]: https://npm.runkit.com/@extra-map/take
+[:package:]: https://www.npmjs.com/package/@extra-map/take
+[:moon:]: https://www.npmjs.com/package/@extra-map/take.min
+[:ledger:]: https://unpkg.com/@extra-map/take/
+[take]: https://github.com/nodef/extra-map/wiki/take
+[take$]: https://github.com/nodef/extra-map/wiki/take$
+[drop]: https://github.com/nodef/extra-map/wiki/drop
 [:vhs:]: https://asciinema.org/a/338786

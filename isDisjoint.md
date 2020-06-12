@@ -23,13 +23,13 @@ object.isDisjoint(x, {d: 4});
 - [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
 
-[:running:]: https://npm.runkit.com/@extra-object/is-disjoint
-[:package:]: https://www.npmjs.com/package/@extra-object/is-disjoint
-[:moon:]: https://www.npmjs.com/package/@extra-object/is-disjoint.min
-[:ledger:]: https://unpkg.com/@extra-object/is-disjoint/
-[union]: https://github.com/nodef/extra-object/wiki/union
-[intersection]: https://github.com/nodef/extra-object/wiki/intersection
-[difference]: https://github.com/nodef/extra-object/wiki/difference
-[symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
-[isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
+[:running:]: https://npm.runkit.com/@extra-map/is-disjoint
+[:package:]: https://www.npmjs.com/package/@extra-map/is-disjoint
+[:moon:]: https://www.npmjs.com/package/@extra-map/is-disjoint.min
+[:ledger:]: https://unpkg.com/@extra-map/is-disjoint/
+[union]: https://github.com/nodef/extra-map/wiki/union
+[intersection]: https://github.com/nodef/extra-map/wiki/intersection
+[difference]: https://github.com/nodef/extra-map/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/338742

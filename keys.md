@@ -18,11 +18,11 @@ object.keys(x);
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 
-[:running:]: https://npm.runkit.com/@extra-object/keys
-[:package:]: https://www.npmjs.com/package/@extra-object/keys
-[:moon:]: https://www.npmjs.com/package/@extra-object/keys.min
-[:ledger:]: https://unpkg.com/@extra-object/keys/
-[key]: https://github.com/nodef/extra-object/wiki/key
-[keys]: https://github.com/nodef/extra-object/wiki/keys
-[isKey]: https://github.com/nodef/extra-object/wiki/isKey
+[:running:]: https://npm.runkit.com/@extra-map/keys
+[:package:]: https://www.npmjs.com/package/@extra-map/keys
+[:moon:]: https://www.npmjs.com/package/@extra-map/keys.min
+[:ledger:]: https://unpkg.com/@extra-map/keys/
+[key]: https://github.com/nodef/extra-map/wiki/key
+[keys]: https://github.com/nodef/extra-map/wiki/keys
+[isKey]: https://github.com/nodef/extra-map/wiki/isKey
 [:vhs:]: https://asciinema.org/a/338751

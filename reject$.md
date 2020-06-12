@@ -42,15 +42,15 @@ object.reject$(x, v => v % 2 === 0);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-object/reject-update
-[:package:]: https://www.npmjs.com/package/@extra-object/reject-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/reject-update.min
-[:ledger:]: https://unpkg.com/@extra-object/reject-update/
-[reject]: https://github.com/nodef/extra-object/wiki/reject
-[reject$]: https://github.com/nodef/extra-object/wiki/reject$
-[map]: https://github.com/nodef/extra-object/wiki/map
-[reduce]: https://github.com/nodef/extra-object/wiki/reduce
-[filter]: https://github.com/nodef/extra-object/wiki/filter
-[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
-[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
+[:running:]: https://npm.runkit.com/@extra-map/reject-update
+[:package:]: https://www.npmjs.com/package/@extra-map/reject-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/reject-update.min
+[:ledger:]: https://unpkg.com/@extra-map/reject-update/
+[reject]: https://github.com/nodef/extra-map/wiki/reject
+[reject$]: https://github.com/nodef/extra-map/wiki/reject$
+[map]: https://github.com/nodef/extra-map/wiki/map
+[reduce]: https://github.com/nodef/extra-map/wiki/reduce
+[filter]: https://github.com/nodef/extra-map/wiki/filter
+[filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
+[rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/338761

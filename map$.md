@@ -29,15 +29,15 @@ x;
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
 
-[:running:]: https://npm.runkit.com/@extra-object/map-update
-[:package:]: https://www.npmjs.com/package/@extra-object/map-update
-[:moon:]: https://www.npmjs.com/package/@extra-object/map-update.min
-[:ledger:]: https://unpkg.com/@extra-object/map-update/
-[map]: https://github.com/nodef/extra-object/wiki/map
-[map$]: https://github.com/nodef/extra-object/wiki/map$
-[reduce]: https://github.com/nodef/extra-object/wiki/reduce
-[filter]: https://github.com/nodef/extra-object/wiki/filter
-[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
-[reject]: https://github.com/nodef/extra-object/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
+[:running:]: https://npm.runkit.com/@extra-map/map-update
+[:package:]: https://www.npmjs.com/package/@extra-map/map-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/map-update.min
+[:ledger:]: https://unpkg.com/@extra-map/map-update/
+[map]: https://github.com/nodef/extra-map/wiki/map
+[map$]: https://github.com/nodef/extra-map/wiki/map$
+[reduce]: https://github.com/nodef/extra-map/wiki/reduce
+[filter]: https://github.com/nodef/extra-map/wiki/filter
+[filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
+[reject]: https://github.com/nodef/extra-map/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/338753

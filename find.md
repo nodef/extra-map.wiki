@@ -26,12 +26,12 @@ object.find(x, v => v % 8 === 0);
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
 
-[:running:]: https://npm.runkit.com/@extra-object/find
-[:package:]: https://www.npmjs.com/package/@extra-object/find
-[:moon:]: https://www.npmjs.com/package/@extra-object/find.min
-[:ledger:]: https://unpkg.com/@extra-object/find/
-[find]: https://github.com/nodef/extra-object/wiki/find
-[findAll]: https://github.com/nodef/extra-object/wiki/findAll
-[search]: https://github.com/nodef/extra-object/wiki/search
-[searchValue]: https://github.com/nodef/extra-object/wiki/searchValue
+[:running:]: https://npm.runkit.com/@extra-map/find
+[:package:]: https://www.npmjs.com/package/@extra-map/find
+[:moon:]: https://www.npmjs.com/package/@extra-map/find.min
+[:ledger:]: https://unpkg.com/@extra-map/find/
+[find]: https://github.com/nodef/extra-map/wiki/find
+[findAll]: https://github.com/nodef/extra-map/wiki/findAll
+[search]: https://github.com/nodef/extra-map/wiki/search
+[searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
 [:vhs:]: https://asciinema.org/a/338729

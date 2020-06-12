@@ -29,13 +29,13 @@ object.intersection(x, y, (a, b) => b);
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
-[:running:]: https://npm.runkit.com/@extra-object/intersection
-[:package:]: https://www.npmjs.com/package/@extra-object/intersection
-[:moon:]: https://www.npmjs.com/package/@extra-object/intersection.min
-[:ledger:]: https://unpkg.com/@extra-object/intersection/
-[union]: https://github.com/nodef/extra-object/wiki/union
-[intersection]: https://github.com/nodef/extra-object/wiki/intersection
-[difference]: https://github.com/nodef/extra-object/wiki/difference
-[symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
-[isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
+[:running:]: https://npm.runkit.com/@extra-map/intersection
+[:package:]: https://www.npmjs.com/package/@extra-map/intersection
+[:moon:]: https://www.npmjs.com/package/@extra-map/intersection.min
+[:ledger:]: https://unpkg.com/@extra-map/intersection/
+[union]: https://github.com/nodef/extra-map/wiki/union
+[intersection]: https://github.com/nodef/extra-map/wiki/intersection
+[difference]: https://github.com/nodef/extra-map/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/338738

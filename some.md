@@ -25,10 +25,10 @@ object.some(x, v => v < 0);
 - [any: Python](https://docs.python.org/3/library/functions.html#any)
 - [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
 
-[:running:]: https://npm.runkit.com/@extra-object/some
-[:package:]: https://www.npmjs.com/package/@extra-object/some
-[:moon:]: https://www.npmjs.com/package/@extra-object/some.min
-[:ledger:]: https://unpkg.com/@extra-object/some/
-[some]: https://github.com/nodef/extra-object/wiki/some
-[every]: https://github.com/nodef/extra-object/wiki/every
+[:running:]: https://npm.runkit.com/@extra-map/some
+[:package:]: https://www.npmjs.com/package/@extra-map/some
+[:moon:]: https://www.npmjs.com/package/@extra-map/some.min
+[:ledger:]: https://unpkg.com/@extra-map/some/
+[some]: https://github.com/nodef/extra-map/wiki/some
+[every]: https://github.com/nodef/extra-map/wiki/every
 [:vhs:]: https://asciinema.org/a/338778
