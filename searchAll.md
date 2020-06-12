@@ -10,13 +10,13 @@ object.searchAll(x, fn, [ths]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: -2};
-object.searchAll(x, v => v === 2);
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', -2]]);
+map.searchAll(x, v => v === 2);
 // [ 'b' ]     ^
 
-object.searchAll(x, v => Math.abs(v) === 2);
+map.searchAll(x, v => Math.abs(v) === 2);
 // [ 'b', 'd' ]
 ```
 
