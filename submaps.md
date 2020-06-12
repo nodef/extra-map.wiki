@@ -8,23 +8,28 @@ object.subobjects(x, [n]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2};
-[...object.subobjects(x)];
-// [ {}, { a: 1 }, { b: 2 }, { a: 1, b: 2 } ]
-
-var x = {a: 1, b: 2, c: 3};
-[...object.subobjects(x)];
+var x = new Map([['a', 1], ['b', 2]]);
+[...map.submaps(x)];
 // [
-//   {},
-//   { a: 1 },
-//   { b: 2 },
-//   { a: 1, b: 2 },
-//   { c: 3 },
-//   { a: 1, c: 3 },
-//   { b: 2, c: 3 },
-//   { a: 1, b: 2, c: 3 }
+//   Map(0) {},
+//   Map(1) { 'a' => 1 },
+//   Map(1) { 'b' => 2 },
+//   Map(2) { 'a' => 1, 'b' => 2 }
+// ]
+
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+[...map.submaps(x)];
+// [
+//   Map(0) {},
+//   Map(1) { 'a' => 1 },
+//   Map(1) { 'b' => 2 },
+//   Map(2) { 'a' => 1, 'b' => 2 },
+//   Map(1) { 'c' => 3 },
+//   Map(2) { 'a' => 1, 'c' => 3 },
+//   Map(2) { 'b' => 2, 'c' => 3 },
+//   Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
 // ]
 ```
 

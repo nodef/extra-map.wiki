@@ -9,17 +9,17 @@ object.subobject(x, [n], [r]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4};
-object.subobject(x);
-// { a: 1 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.submap(x);
+// Map(2) { 'b' => 2, 'c' => 3 }
 
-object.subobject(x, 3, 0.3);
-// { a: 1, b: 2, d: 4 }
+map.submap(x, 3, 0.3);
+// Map(3) { 'a' => 1, 'b' => 2, 'd' => 4 }
 
-object.subobject(x, 2, 0.3);
-// { b: 2, d: 4 }
+map.submap(x, 2, 0.3);
+// Map(2) { 'b' => 2, 'd' => 4 }
 ```
 
 ### references
