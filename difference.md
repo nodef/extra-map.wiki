@@ -41,3 +41,4 @@ map.difference(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/338719
+[difference$]: https://github.com/nodef/extra-map/wiki/difference$

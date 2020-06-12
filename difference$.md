@@ -50,3 +50,4 @@ map.difference$(x, y);
 [:package:]: https://www.npmjs.com/package/@extra-map/difference-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/difference-update.min
 [:ledger:]: https://unpkg.com/@extra-map/difference-update/
+[difference$]: https://github.com/nodef/extra-map/wiki/difference$
