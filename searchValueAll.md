@@ -11,17 +11,17 @@ object.searchValueAll(x, v, [fc], [fm]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: -2, c: 3, d: 2, e: 5};
-object.searchValueAll(x, 2);
-// [ 'd'                    ^
+var x = new Map([['a', 1], ['b', -2], ['c', 3], ['d', 2], ['e', 5]]);
+map.searchValueAll(x, 2);
+// [ 'd' ]                                        ^
 
-object.searchValueAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 'b', 'd' ] ^           ^
+map.searchValueAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
+// [ 'b', 'd' ]               ^                   ^
 
-object.searchValueAll(x, 2, null, v => Math.abs(v));
-// [ 'b', 'd' ] ^           ^
+map.searchValueAll(x, 2, null, v => Math.abs(v));
+// [ 'b', 'd' ]               ^                   ^
 ```
 
 ### references

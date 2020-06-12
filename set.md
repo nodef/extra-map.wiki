@@ -10,14 +10,14 @@ object.set(x, k, v);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 2, b: 4, c: 6, d: 8};
-object.set(x, 'b', 40);
-// { a: 2, b: 40, c: 6, d: 8 }
+var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
+map.set(x, 'b', 40);
+// Map(4) { 'a' => 2, 'b' => 40, 'c' => 6, 'd' => 8 }
 
-object.set(x, 'd', 80);
-// { a: 2, b: 4, c: 6, d: 80 }
+map.set(x, 'd', 80);
+// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 80 }
 ```
 
 ### references
