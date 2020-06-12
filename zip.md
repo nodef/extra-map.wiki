@@ -10,24 +10,24 @@ object.zip(xs, [fm], [ft], [vd]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 const array = require('extra-array');
 
-var x = {a: 1, b: 2, c: 3};
-var y = {a: 10, b: 20};
-object.zip([x, y]);
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+var y = new Map([['a', 10], ['b', 20]]);
+map.zip([x, y]);
 // { a: [ 1, 10 ], b: [ 2, 20 ] } (shortest)
 
-object.zip([x, y], ([a, b]) => a + b);
+map.zip([x, y], ([a, b]) => a + b);
 // { a: 11, b: 22 }
 
-object.zip([x, y], null, array.some);
+map.zip([x, y], null, array.some);
 // { a: [ 1, 10 ], b: [ 2, 20 ] } (shortest)
 
-object.zip([x, y], null, array.every, 0);
+map.zip([x, y], null, array.every, 0);
 // { a: [ 1, 10 ], b: [ 2, 20 ], c: [ 3, 0 ] } (longest)
 
-object.zip([x, y], null, array.head, 0);
+map.zip([x, y], null, array.head, 0);
 // { a: [ 1, 10 ], b: [ 2, 20 ], c: [ 3, 0 ] } (first)
 ```
 
