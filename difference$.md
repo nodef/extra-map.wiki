@@ -1,4 +1,5 @@
 Gives entries of map not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript

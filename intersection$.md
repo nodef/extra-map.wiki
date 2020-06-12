@@ -1,4 +1,5 @@
 Gives entries present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
