@@ -8,17 +8,17 @@ object.shift$(x);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3};
-object.shift$(x);
-// { b: 2, c: 3 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+map.shift$(x);
+// Map(2) { 'b' => 2, 'c' => 3 }
 
 x;
-// { b: 2, c: 3 }
+// Map(2) { 'b' => 2, 'c' => 3 }
 
-object.shift$(x);
-// { c: 3 }
+map.shift$(x);
+// Map(1) { 'c' => 3 }
 ```
 
 ### references

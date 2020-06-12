@@ -7,15 +7,15 @@ object.shift(x);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3};
-object.shift(x);
-// { b: 2, c: 3 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+map.shift(x);
+// Map(2) { 'b' => 2, 'c' => 3 }
 
-var x = {a: 1, b: 2, c: 3, d: 4};
-object.shift(x);
-// { b: 2, c: 3, d: 4 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.shift(x);
+// Map(3) { 'b' => 2, 'c' => 3, 'd' => 4 }
 ```
 
 ### references
