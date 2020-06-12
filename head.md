@@ -7,13 +7,15 @@ object.head(x);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-object.head({a: 1, b: 2, c: 3});
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+map.head(x);
 // [ 'a', 1 ]
 
-object.head({});
-// [ null, undefined ]
+var x = new Map();
+map.head(x);
+// [ undefined, undefined ]
 ```
 
 ### references

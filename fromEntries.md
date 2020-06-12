@@ -7,11 +7,11 @@ object.fromEntries(es);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
 var es = [['a', 1], ['b', 2], ['c', 3]];
-object.fromEntries(es);
-// { a: 1, b: 2, c: 3 }
+map.fromEntries(es);
+// Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
 ```
 
 ### references

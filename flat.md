@@ -8,17 +8,42 @@ object.flat(x, [dep]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {ab: {a: 1, b: 2}, cde: {c: 3, de: {d: 4, e: {e: 5}}}};
-object.flat(x);
-// { a: 1, b: 2, c: 3, d: 4, e: 5 }
+var x = new Map([
+  ['ab', new Map([
+    ['a', 1],
+    ['b', 2]
+  ])],
+  ['cde', new Map([
+    ['c', 3],
+    ['de', new Map([
+      ['d', 4],
+      ['e', new Map([
+        ['e', 5]
+      ])]
+    ])]
+  ])]
+]);
+map.flat(x);
+// Map(5) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4, 'e' => 5 }
 
-object.flat(x, 1);
-// { a: 1, b: 2, c: 3, de: { d: 4, e: { e: 5 } } }
+map.flat(x, 1);
+// Map(4) {
+//   'a' => 1,
+//   'b' => 2,
+//   'c' => 3,
+//   'de' => Map(2) { 'd' => 4, 'e' => Map(1) { 'e' => 5 } }
+// }
 
-object.flat(x, 2);
-// { a: 1, b: 2, c: 3, d: 4, e: { e: 5 } }
+map.flat(x, 2);
+// Map(5) {
+//   'a' => 1,
+//   'b' => 2,
+//   'c' => 3,
+//   'd' => 4,
+//   'e' => Map(1) { 'e' => 5 }
+// }
 ```
 
 ### references

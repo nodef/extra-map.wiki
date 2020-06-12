@@ -8,13 +8,13 @@ object.get(x, k);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 2, b: 4, c: 6, d: 8};
-object.get(x, 'b');
+var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
+map.get(x, 'b');
 // 4
 
-object.get(x, 'd');
+map.get(x, 'd');
 // 8
 ```
 
