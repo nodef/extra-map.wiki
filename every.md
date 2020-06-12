@@ -32,3 +32,4 @@ map.every(x, v => v > -10);
 [:ledger:]: https://unpkg.com/@extra-map/every/
 [some]: https://github.com/nodef/extra-map/wiki/some
 [every]: https://github.com/nodef/extra-map/wiki/every
+[:vhs:]: https://asciinema.org/a/339000

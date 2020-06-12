@@ -33,3 +33,4 @@ map.set(x, 'd', 80);
 [set$]: https://github.com/nodef/extra-map/wiki/set$
 [get]: https://github.com/nodef/extra-map/wiki/get
 [remove]: https://github.com/nodef/extra-map/wiki/remove
+[:vhs:]: https://asciinema.org/a/339052

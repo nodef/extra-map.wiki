@@ -35,3 +35,4 @@ map.isValue(x, 3, null, v => Math.abs(v));
 [value]: https://github.com/nodef/extra-map/wiki/value
 [values]: https://github.com/nodef/extra-map/wiki/values
 [isValue]: https://github.com/nodef/extra-map/wiki/isValue
+[:vhs:]: https://asciinema.org/a/339027

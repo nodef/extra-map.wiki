@@ -45,3 +45,4 @@ map.compare(x, y, null, v => Math.abs(v));
 [:ledger:]: https://unpkg.com/@extra-map/compare/
 [compare]: https://github.com/nodef/extra-map/wiki/compare
 [isEqual]: https://github.com/nodef/extra-map/wiki/isEqual
+[:vhs:]: https://asciinema.org/a/338989

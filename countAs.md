@@ -33,3 +33,4 @@ map.countAs(x, v => v % 2);
 [:ledger:]: https://unpkg.com/@extra-map/count-as/
 [count]: https://github.com/nodef/extra-map/wiki/count
 [countAs]: https://github.com/nodef/extra-map/wiki/countAs
+[:vhs:]: https://asciinema.org/a/338993

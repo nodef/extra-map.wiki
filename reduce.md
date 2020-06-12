@@ -36,3 +36,4 @@ map.reduce(x, (acc, v) => acc+v, 100);
 [filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
+[:vhs:]: https://asciinema.org/a/339038

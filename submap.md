@@ -40,3 +40,4 @@ map.submap(x, 2, 0.3);
 [:package:]: https://www.npmjs.com/package/@extra-map/submap
 [:moon:]: https://www.npmjs.com/package/@extra-map/submap.min
 [:ledger:]: https://unpkg.com/@extra-map/submap/
+[:vhs:]: https://asciinema.org/a/339057

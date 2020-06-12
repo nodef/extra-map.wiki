@@ -49,3 +49,4 @@ map.intersection$(x, y, (a, b) => b);
 [:moon:]: https://www.npmjs.com/package/@extra-map/intersection-update.min
 [:ledger:]: https://unpkg.com/@extra-map/intersection-update/
 [intersection$]: https://github.com/nodef/extra-map/wiki/intersection$
+[:vhs:]: https://asciinema.org/a/339016

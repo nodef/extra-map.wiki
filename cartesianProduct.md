@@ -49,3 +49,4 @@ var y = new Map([['d', 10], ['e', 20]]);
 [:ledger:]: https://unpkg.com/@extra-map/cartesian-product/
 [cartesianProduct]: https://github.com/nodef/extra-map/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-map/wiki/zip
+[:vhs:]: https://asciinema.org/a/338987

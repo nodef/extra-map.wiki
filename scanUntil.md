@@ -35,3 +35,4 @@ map.scanUntil(x, v => v % 8 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-map/scan-until
 [:moon:]: https://www.npmjs.com/package/@extra-map/scan-until.min
 [:ledger:]: https://unpkg.com/@extra-map/scan-until/
+[:vhs:]: https://asciinema.org/a/339045

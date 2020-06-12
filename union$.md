@@ -45,3 +45,4 @@ map.union$(x, y, (a, b) => b);
 [difference]: https://github.com/nodef/extra-map/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/339065

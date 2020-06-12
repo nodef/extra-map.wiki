@@ -33,3 +33,4 @@ map.take(x, 3);
 [take]: https://github.com/nodef/extra-map/wiki/take
 [take$]: https://github.com/nodef/extra-map/wiki/take$
 [drop]: https://github.com/nodef/extra-map/wiki/drop
+[:vhs:]: https://asciinema.org/a/339064

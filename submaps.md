@@ -48,3 +48,4 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 [:package:]: https://www.npmjs.com/package/@extra-map/submaps
 [:moon:]: https://www.npmjs.com/package/@extra-map/submaps.min
 [:ledger:]: https://unpkg.com/@extra-map/submaps/
+[:vhs:]: https://asciinema.org/a/339058

@@ -30,3 +30,4 @@ map.concat(x, y, z);
 [:ledger:]: https://unpkg.com/@extra-map/concat/
 [concat]: https://github.com/nodef/extra-map/wiki/concat
 [concat$]: https://github.com/nodef/extra-map/wiki/concat$
+[:vhs:]: https://asciinema.org/a/338991

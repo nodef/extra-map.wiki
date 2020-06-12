@@ -44,3 +44,4 @@ map.isSubmap(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-map/is-submap
 [:moon:]: https://www.npmjs.com/package/@extra-map/is-submap.min
 [:ledger:]: https://unpkg.com/@extra-map/is-submap/
+[:vhs:]: https://asciinema.org/a/339025

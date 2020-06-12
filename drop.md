@@ -32,3 +32,4 @@ map.drop(x, 3);
 [drop]: https://github.com/nodef/extra-map/wiki/drop
 [drop$]: https://github.com/nodef/extra-map/wiki/drop$
 [take]: https://github.com/nodef/extra-map/wiki/take
+[:vhs:]: https://asciinema.org/a/338997

@@ -30,3 +30,4 @@ map.isKey(x, 'c');
 [key]: https://github.com/nodef/extra-map/wiki/key
 [keys]: https://github.com/nodef/extra-map/wiki/keys
 [isKey]: https://github.com/nodef/extra-map/wiki/isKey
+[:vhs:]: https://asciinema.org/a/339024

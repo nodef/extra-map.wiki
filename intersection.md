@@ -40,3 +40,4 @@ map.intersection(x, y, (a, b) => b);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [intersection$]: https://github.com/nodef/extra-map/wiki/intersection$
+[:vhs:]: https://asciinema.org/a/339017

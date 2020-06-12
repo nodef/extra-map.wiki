@@ -30,3 +30,4 @@ map.intersectionKeys(x, y);
 [:ledger:]: https://unpkg.com/@extra-map/intersection-keys/
 [unionKeys]: https://github.com/nodef/extra-map/wiki/unionKeys
 [intersectionKeys]: https://github.com/nodef/extra-map/wiki/intersectionKeys
+[:vhs:]: https://asciinema.org/a/339018
