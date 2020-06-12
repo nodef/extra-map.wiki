@@ -11,19 +11,19 @@ object.union$(x, y, [fn]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3};
-var y = {b: 20, c: 30, d: 40};
-object.union$(x, y);
-// { a: 1, b: 2, c: 3, d: 40 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+var y = new Map([['b', 20], ['c', 30], ['d', 40]]);
+map.union$(x, y);
+// Map(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40 }
 
 x;
-// { a: 1, b: 2, c: 3, d: 40 }
+// Map(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40 }
 
-var x = {a: 1, b: 2, c: 3};
-object.union$(x, y, (a, b) => b);
-// { a: 1, b: 20, c: 30, d: 40 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+map.union$(x, y, (a, b) => b);
+// Map(4) { 'a' => 1, 'b' => 20, 'c' => 30, 'd' => 40 }
 ```
 
 ### references

@@ -8,13 +8,13 @@ object.value(x, [r]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3};
-object.value(x);
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+map.value(x);
 // 3
 
-object.value(x, 0.5);
+map.value(x, 0.5);
 // 2
 ```
 

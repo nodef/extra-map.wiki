@@ -7,11 +7,11 @@ object.unionKeys(...xs);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4};
-var y = {b: 20, c: 30, e: 50};
-object.unionKeys(x, y);
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+var y = new Map([['b', 20], ['c', 30], ['e', 50]]);
+map.unionKeys(x, y);
 // Set(5) { 'a', 'b', 'c', 'd', 'e' }
 ```
 
