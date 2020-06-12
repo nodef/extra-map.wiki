@@ -29,4 +29,3 @@ map.key(x, 0.5);
 [key]: https://github.com/nodef/extra-map/wiki/key
 [keys]: https://github.com/nodef/extra-map/wiki/keys
 [isKey]: https://github.com/nodef/extra-map/wiki/isKey
-[:vhs:]: https://asciinema.org/a/338750

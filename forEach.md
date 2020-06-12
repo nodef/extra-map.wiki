@@ -29,4 +29,3 @@ map.forEach(x, v => console.log(v));
 [:package:]: https://www.npmjs.com/package/@extra-map/for-each
 [:moon:]: https://www.npmjs.com/package/@extra-map/for-each.min
 [:ledger:]: https://unpkg.com/@extra-map/for-each/
-[:vhs:]: https://asciinema.org/a/332053

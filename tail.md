@@ -29,4 +29,3 @@ map.tail(x);
 [:ledger:]: https://unpkg.com/@extra-map/tail/
 [head]: https://github.com/nodef/extra-map/wiki/head
 [tail]: https://github.com/nodef/extra-map/wiki/tail
-[:vhs:]: https://asciinema.org/a/338784

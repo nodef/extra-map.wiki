@@ -25,4 +25,3 @@ map.size(x);
 [:ledger:]: https://unpkg.com/@extra-map/size/
 [size]: https://github.com/nodef/extra-map/wiki/size
 [isEmpty]: https://github.com/nodef/extra-map/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/338777

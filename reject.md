@@ -48,4 +48,3 @@ map.reject(x, v => v % 2 === 0);
 [filter]: https://github.com/nodef/extra-map/wiki/filter
 [filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/338762

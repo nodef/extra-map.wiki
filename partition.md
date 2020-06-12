@@ -34,4 +34,3 @@ map.partition(x, v => v % 2 == 1);
 [:ledger:]: https://unpkg.com/@extra-map/partition/
 [partition]: https://github.com/nodef/extra-map/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
-[:vhs:]: https://asciinema.org/a/338757

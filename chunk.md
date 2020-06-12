@@ -55,4 +55,3 @@ map.chunk(x, 4, 3);
 [:package:]: https://www.npmjs.com/package/@extra-map/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-map/chunk.min
 [:ledger:]: https://unpkg.com/@extra-map/chunk/
-[:vhs:]: https://asciinema.org/a/338713

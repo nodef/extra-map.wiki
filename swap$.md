@@ -36,4 +36,3 @@ map.swap$(x, 'a', 'd');
 [:ledger:]: https://unpkg.com/@extra-map/swap-update/
 [swap]: https://github.com/nodef/extra-map/wiki/swap
 [swap$]: https://github.com/nodef/extra-map/wiki/swap$
-[:vhs:]: https://asciinema.org/a/338781

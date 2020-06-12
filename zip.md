@@ -48,4 +48,3 @@ map.zip([x, y], null, array.head, 0);
 [:ledger:]: https://unpkg.com/@extra-map/zip/
 [cartesianProduct]: https://github.com/nodef/extra-map/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-map/wiki/zip
-[:vhs:]: https://asciinema.org/a/338792

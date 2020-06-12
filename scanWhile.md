@@ -35,4 +35,3 @@ map.scanWhile(x, v => v % 8 !== 0);
 [:package:]: https://www.npmjs.com/package/@extra-map/scan-while
 [:moon:]: https://www.npmjs.com/package/@extra-map/scan-while.min
 [:ledger:]: https://unpkg.com/@extra-map/scan-while/
-[:vhs:]: https://asciinema.org/a/338768

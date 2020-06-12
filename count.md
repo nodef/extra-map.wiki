@@ -32,4 +32,3 @@ map.count(x, v => v % 2 === 0);
 [:ledger:]: https://unpkg.com/@extra-map/count/
 [count]: https://github.com/nodef/extra-map/wiki/count
 [countAs]: https://github.com/nodef/extra-map/wiki/countAs
-[:vhs:]: https://asciinema.org/a/338717

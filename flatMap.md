@@ -61,4 +61,3 @@ map.flatMap(x, v => map.flat(v));
 [:ledger:]: https://unpkg.com/@extra-map/flat-map/
 [flat]: https://github.com/nodef/extra-map/wiki/flat
 [flatMap]: https://github.com/nodef/extra-map/wiki/flatMap
-[:vhs:]: https://asciinema.org/a/338732

@@ -27,4 +27,3 @@ map.is(1);
 [:package:]: https://www.npmjs.com/package/@extra-map/is
 [:moon:]: https://www.npmjs.com/package/@extra-map/is.min
 [:ledger:]: https://unpkg.com/@extra-map/is/
-[:vhs:]: https://asciinema.org/a/338741

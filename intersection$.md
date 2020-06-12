@@ -44,7 +44,6 @@ map.intersection$(x, y, (a, b) => b);
 [difference]: https://github.com/nodef/extra-map/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/338738
 [:running:]: https://npm.runkit.com/@extra-map/intersection-update
 [:package:]: https://www.npmjs.com/package/@extra-map/intersection-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/intersection-update.min

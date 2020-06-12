@@ -37,4 +37,3 @@ map.remove$(x, 'd');
 [remove$]: https://github.com/nodef/extra-map/wiki/remove$
 [get]: https://github.com/nodef/extra-map/wiki/get
 [set]: https://github.com/nodef/extra-map/wiki/set
-[:vhs:]: https://asciinema.org/a/338765

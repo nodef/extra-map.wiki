@@ -31,4 +31,3 @@ map.some(x, v => v < 0);
 [:ledger:]: https://unpkg.com/@extra-map/some/
 [some]: https://github.com/nodef/extra-map/wiki/some
 [every]: https://github.com/nodef/extra-map/wiki/every
-[:vhs:]: https://asciinema.org/a/338778

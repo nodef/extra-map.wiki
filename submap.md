@@ -36,7 +36,6 @@ map.submap(x, 2, 0.3);
 [subobject]: https://github.com/nodef/extra-map/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
-[:vhs:]: https://asciinema.org/a/338779
 [:running:]: https://npm.runkit.com/@extra-map/submap
 [:package:]: https://www.npmjs.com/package/@extra-map/submap
 [:moon:]: https://www.npmjs.com/package/@extra-map/submap.min

@@ -33,4 +33,3 @@ map.searchAll(x, v => Math.abs(v) === 2);
 [search]: https://github.com/nodef/extra-map/wiki/search
 [searchAll]: https://github.com/nodef/extra-map/wiki/searchAll
 [searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
-[:vhs:]: https://asciinema.org/a/338770

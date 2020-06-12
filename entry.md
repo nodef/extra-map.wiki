@@ -29,4 +29,3 @@ map.entry(x, 0.5);
 [entry]: https://github.com/nodef/extra-map/wiki/entry
 [entries]: https://github.com/nodef/extra-map/wiki/entries
 [isEntry]: https://github.com/nodef/extra-map/wiki/isEntry
-[:vhs:]: https://asciinema.org/a/338723

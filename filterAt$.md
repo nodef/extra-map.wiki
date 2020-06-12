@@ -52,4 +52,3 @@ map.filterAt$(x, ['b', 'd']);
 [filter]: https://github.com/nodef/extra-map/wiki/filter
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/338727

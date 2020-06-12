@@ -34,4 +34,3 @@ map.range(x, null, v => Math.abs(v));
 [min]: https://github.com/nodef/extra-map/wiki/min
 [max]: https://github.com/nodef/extra-map/wiki/max
 [range]: https://github.com/nodef/extra-map/wiki/range
-[:vhs:]: https://asciinema.org/a/338759

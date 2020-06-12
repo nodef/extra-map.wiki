@@ -34,4 +34,3 @@ map.find(x, v => v % 8 === 0);
 [findAll]: https://github.com/nodef/extra-map/wiki/findAll
 [search]: https://github.com/nodef/extra-map/wiki/search
 [searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
-[:vhs:]: https://asciinema.org/a/338729

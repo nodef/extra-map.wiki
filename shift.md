@@ -29,4 +29,3 @@ map.shift(x);
 [:ledger:]: https://unpkg.com/@extra-map/shift/
 [shift]: https://github.com/nodef/extra-map/wiki/shift
 [shift$]: https://github.com/nodef/extra-map/wiki/shift$
-[:vhs:]: https://asciinema.org/a/338776

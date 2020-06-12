@@ -40,4 +40,3 @@ map.isEqual(x, y, null, v => v % 10);
 [:ledger:]: https://unpkg.com/@extra-map/is-equal/
 [compare]: https://github.com/nodef/extra-map/wiki/compare
 [isEqual]: https://github.com/nodef/extra-map/wiki/isEqual
-[:vhs:]: https://asciinema.org/a/338746
