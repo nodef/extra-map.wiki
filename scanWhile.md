@@ -9,14 +9,14 @@ object.scanWhile(x, fn, [ths]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 2};
-object.scanWhile(x, v => v % 2 !== 0);
-// 'b'         ^
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 2]]);
+map.scanWhile(x, v => v % 2 !== 0);
+// 'b'                       ^
 
-object.scanWhile(x, v => v % 8 !== 0);
-// null
+map.scanWhile(x, v => v % 8 !== 0);
+// undefined
 ```
 
 ### references

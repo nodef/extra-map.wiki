@@ -14,10 +14,10 @@ const map = require('extra-map');
 
 var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', -2]]);
 map.searchAll(x, v => v === 2);
-// [ 'b' ]     ^
+// [ 'b' ]                   ^
 
 map.searchAll(x, v => Math.abs(v) === 2);
-// [ 'b', 'd' ]
+// [ 'b', 'd' ]              ^                   ^
 ```
 
 ### references
