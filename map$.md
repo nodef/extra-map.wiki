@@ -11,14 +11,14 @@ object.map$(x, fn, [ths]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4};
-object.map$(x, v => v * 2);
-// { a: 2, b: 4, c: 6, d: 8 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.map$(x, v => v * 2);
+// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 8 }
 
 x;
-// { a: 2, b: 4, c: 6, d: 8 }
+// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 8 }
 ```
 
 ### references

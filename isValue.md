@@ -10,16 +10,16 @@ object.isValue(x, v, [fc], [fm]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: -3};
-object.isValue(x, 3);
+var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
+map.isValue(x, 3);
 // false
 
-object.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+map.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-object.isValue(x, 3, null, v => Math.abs(v));
+map.isValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
