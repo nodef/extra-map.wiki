@@ -11,25 +11,25 @@ object.compare(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2};
-var y = {a: 1, b: 2, c: 3};
-object.compare(x, y);
+var x = new Map([['a', 1], ['b', 2]]);
+var y = new Map([['a', 1], ['b', 2], ['c', 3]]);
+map.compare(x, y);
 // -1
 
-var y = {a: 1, b: 2};
-object.compare(x, y);
+var y = new Map([['a', 1], ['b', 2]]);
+map.compare(x, y);
 // 0
 
-var y = {a: 1, b: -2};
-object.compare(x, y);
+var y = new Map([['a', 1], ['b', -2]]);
+map.compare(x, y);
 // 1
 
-object.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+map.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // 0
 
-object.compare(x, y, null, v => Math.abs(v));
+map.compare(x, y, null, v => Math.abs(v));
 // 0
 ```
 

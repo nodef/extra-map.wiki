@@ -8,21 +8,21 @@ object.cartesianProduct(xs, [fn]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3};
-var y = {d: 10, e: 20};
-[...object.cartesianProduct([x, y])];
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+var y = new Map([['d', 10], ['e', 20]]);
+[...map.cartesianProduct([x, y])];
 // [
-//   { a: 1, d: 10 },
-//   { a: 1, e: 20 },
-//   { b: 2, d: 10 },
-//   { b: 2, e: 20 },
-//   { c: 3, d: 10 },
-//   { c: 3, e: 20 }
+//   Map(2) { 'a' => 1, 'd' => 10 },
+//   Map(2) { 'a' => 1, 'e' => 20 },
+//   Map(2) { 'b' => 2, 'd' => 10 },
+//   Map(2) { 'b' => 2, 'e' => 20 },
+//   Map(2) { 'c' => 3, 'd' => 10 },
+//   Map(2) { 'c' => 3, 'e' => 20 }
 // ]
 
-[...object.cartesianProduct([x, y], a => object.max(a))];
+[...map.cartesianProduct([x, y], a => map.max(a))];
 // [
 //   [ 'd', 10 ],
 //   [ 'e', 20 ],

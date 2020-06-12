@@ -8,20 +8,31 @@ object.chunk(x, [n], [s]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4, e: 5, f: 6, g: 7, h: 8};
-object.chunk(x, 3);
-// [ { a: 1, b: 2, c: 3 }, { d: 4, e: 5, f: 6 }, { g: 7, h: 8 } ]
-
-object.chunk(x, 2, 3);
-// [ { a: 1, b: 2 }, { d: 4, e: 5 }, { g: 7, h: 8 } ]
-
-object.chunk(x, 4, 3);
+var x = new Map([
+  ['a', 1], ['b', 2], ['c', 3], ['d', 4],
+  ['e', 5], ['f', 6], ['g', 7], ['h', 8]
+]);
+map.chunk(x, 3);
 // [
-//   { a: 1, b: 2, c: 3, d: 4 },
-//   { d: 4, e: 5, f: 6, g: 7 },
-//   { g: 7, h: 8 }
+//   Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 },
+//   Map(3) { 'd' => 4, 'e' => 5, 'f' => 6 },
+//   Map(2) { 'g' => 7, 'h' => 8 }
+// ]
+
+map.chunk(x, 2, 3);
+// [
+//   Map(2) { 'a' => 1, 'b' => 2 },
+//   Map(2) { 'd' => 4, 'e' => 5 },
+//   Map(2) { 'g' => 7, 'h' => 8 }
+// ]
+
+map.chunk(x, 4, 3);
+// [
+//   Map(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4 },
+//   Map(4) { 'd' => 4, 'e' => 5, 'f' => 6, 'g' => 7 },
+//   Map(2) { 'g' => 7, 'h' => 8 }
 // ]
 ```
 
