@@ -3,8 +3,8 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-object.map$(x, fn, [ths]);
-// x:   an object (updated)
+map.map$(x, fn, [ths]);
+// x:   a map (updated)
 // fn:  map function (v, k, x)
 // ths: this argument
 // --> x

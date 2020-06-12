@@ -1,10 +1,10 @@
-Gives entries not present in both objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries not present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.symmetricDifference(x, y);
-// x: an object
-// y: another object
+map.symmetricDifference(x, y);
+// x: a map
+// y: another map
 ```
 
 ```javascript

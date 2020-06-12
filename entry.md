@@ -2,7 +2,7 @@ Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [entry], [entries], [isEntry].
 
 ```javascript
-object.entry(x, [r]);
+map.entry(x, [r]);
 // x: an object
 // r: random seed 0->1
 ```

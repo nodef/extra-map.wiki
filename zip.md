@@ -1,9 +1,9 @@
-Combines entries from objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines entries from maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-object.zip(xs, [fm], [ft], [vd]);
-// xs: objects
+map.zip(xs, [fm], [ft], [vd]);
+// xs: maps
 // fm: map function (vs, k, null)
 // ft: till function (dones) (some)
 // vd: default value

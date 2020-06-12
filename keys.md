@@ -2,8 +2,8 @@ Lists all keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [isKey].
 
 ```javascript
-object.keys(x);
-// x: an object
+map.keys(x);
+// x: a map
 ```
 
 ```javascript

@@ -1,9 +1,9 @@
-Gives keys present in any object. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives keys present in any map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [unionKeys], [intersectionKeys].
 
 ```javascript
-object.unionKeys(...xs);
-// xs: objects
+map.unionKeys(...xs);
+// xs: maps
 ```
 
 ```javascript

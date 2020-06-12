@@ -1,10 +1,10 @@
-Gets object without given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets map without given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [rejectAt], [rejectAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-object.rejectAt$(x, ks);
-// x:  an object (updated)
+map.rejectAt$(x, ks);
+// x:  a map (updated)
 // ks: keys
 // --> x
 ```

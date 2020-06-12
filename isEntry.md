@@ -1,9 +1,9 @@
-Checks if object has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [entry], [entries], [isEntry].
 
 ```javascript
-object.isEntry(x, e, [fc], [fm]);
-// x:  an object
+map.isEntry(x, e, [fc], [fm]);
+// x:  a map
 // e:  entry?
 // fc: compare function (a, b)
 // fm: map function (v, k, x)

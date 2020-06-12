@@ -2,8 +2,8 @@ Finds key of first entry passing a test. [:running:] [:vhs:] [:package:] [:moon:
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-object.scanUntil(x, fn, [ths]);
-// x:   an object
+map.scanUntil(x, fn, [ths]);
+// x:   a map
 // fn:  test function (v, k, x)
 // ths: this argument
 ```

@@ -2,8 +2,8 @@ Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
-object.values(x);
-// x: an object
+map.values(x);
+// x: a map
 ```
 
 ```javascript

@@ -2,8 +2,8 @@ Picks an arbitrary key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [isKey].
 
 ```javascript
-object.key(x, [r]);
-// x: an object
+map.key(x, [r]);
+// x: a map
 // r: random seed 0->1
 ```
 

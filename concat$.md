@@ -1,10 +1,10 @@
-Combines entries from objects, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines entries from maps, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [concat], [concat$].
 
 ```javascript
-object.concat$(x, ...ys);
-// x:  an object (updated)
-// ys: other objects
+map.concat$(x, ...ys);
+// x:  a maps (updated)
+// ys: other maps
 // --> x
 ```
 

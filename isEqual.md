@@ -1,10 +1,10 @@
-Checks if two objects are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if two maps are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [compare], [isEqual].
 
 ```javascript
-object.isEqual(x, y, [fc], [fm]);
-// x:  an object
-// y:  another object
+map.isEqual(x, y, [fc], [fm]);
+// x:  a map
+// y:  another map
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```

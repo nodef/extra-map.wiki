@@ -1,11 +1,11 @@
-Gives entries present in any object. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries present in any map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.union(x, y, [fn]);
-// x:  an object
-// y:  another object
+map.union(x, y, [fn]);
+// x:  a map
+// y:  another map
 // fn: combine function (a, b)
 ```
 

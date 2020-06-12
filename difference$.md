@@ -1,10 +1,11 @@
-Gives entries of object not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries of map not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.difference(x, y);
-// x: an object
-// y: another object
+map.difference$(x, y);
+// x: a map (updated)
+// y: another map
+// --> x
 ```
 
 ```javascript
@@ -44,3 +45,7 @@ map.difference$(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/338719
+[:running:]: https://npm.runkit.com/@extra-map/difference-update
+[:package:]: https://www.npmjs.com/package/@extra-map/difference-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/difference-update.min
+[:ledger:]: https://unpkg.com/@extra-map/difference-update/

@@ -1,9 +1,9 @@
-Flattens nested object to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested map to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-object.flat(x, [dep]);
-// x:   a nested object
+map.flat(x, [dep]);
+// x:   a nested map
 // dep: maximum depth (-1)
 ```
 

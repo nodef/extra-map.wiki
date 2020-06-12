@@ -3,8 +3,8 @@ Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-object.remove$(x, k);
-// x: an object (updated)
+map.remove$(x, k);
+// x: a map (updated)
 // k: key
 // --> x
 ```

@@ -1,10 +1,10 @@
-Gives entries of object not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries of map not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.difference(x, y);
-// x: an object
-// y: another object
+map.difference(x, y);
+// x: a map
+// y: another map
 ```
 
 ```javascript

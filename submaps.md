@@ -1,9 +1,9 @@
-Lists all possible subobjects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible submaps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-object.subobjects(x, [n]);
-// x: an object
+map.submaps(x, [n]);
+// x: a map
 // n: number of entries (-1 => any)
 ```
 
@@ -45,3 +45,7 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 [subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
 [:vhs:]: https://asciinema.org/a/338780
+[:running:]: https://npm.runkit.com/@extra-map/submaps
+[:package:]: https://www.npmjs.com/package/@extra-map/submaps
+[:moon:]: https://www.npmjs.com/package/@extra-map/submaps.min
+[:ledger:]: https://unpkg.com/@extra-map/submaps/

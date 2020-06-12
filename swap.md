@@ -2,8 +2,8 @@ Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [swap], [swap$].
 
 ```javascript
-object.swap(x, k, l);
-// x: an object
+map.swap(x, k, l);
+// x: a map
 // k: a key
 // l: another key
 ```

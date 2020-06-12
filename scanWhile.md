@@ -2,8 +2,8 @@ Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:m
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-object.scanWhile(x, fn, [ths]);
-// x:   an object
+map.scanWhile(x, fn, [ths]);
+// x:   a map
 // fn:  test function (v, k, x)
 // ths: this argument
 ```

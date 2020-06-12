@@ -2,8 +2,8 @@ Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Alternatives: [count], [countAs].
 
 ```javascript
-object.count(x, fn, [ths]);
-// x:   an object
+map.count(x, fn, [ths]);
+// x:   a map
 // fn:  test function (v, k, x)
 // ths: this argument
 ```

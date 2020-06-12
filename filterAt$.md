@@ -1,10 +1,10 @@
-Gets object with given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets map with given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [filterAt], [filterAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-object.filterAt$(x, ks);
-// x:  an object (updated)
+map.filterAt$(x, ks);
+// x:  a map (updated)
 // ks: keys
 // --> x
 ```

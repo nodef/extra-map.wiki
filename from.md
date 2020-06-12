@@ -1,8 +1,8 @@
-Creates object from entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates map from entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [fromLists].
 
 ```javascript
-object.from(es);
+map.from(es);
 // es: entries
 ```
 

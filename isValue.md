@@ -1,9 +1,9 @@
-Checks if object has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
-object.isValue(x, v, [fc], [fm]);
-// x:  an object
+map.isValue(x, v, [fc], [fm]);
+// x:  a map
 // v:  value?
 // fc: compare function (a, b)
 // fm: map function (v, k, x)

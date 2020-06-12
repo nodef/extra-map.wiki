@@ -3,8 +3,8 @@ Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-object.set(x, k, v);
-// x: an object
+map.set(x, k, v);
+// x: a map
 // k: key
 // v: value
 ```

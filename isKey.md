@@ -1,9 +1,9 @@
-Checks if object has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [isKey].
 
 ```javascript
-object.isKey(x, k);
-// x: an object
+map.isKey(x, k);
+// x: a map
 // k: key?
 ```
 

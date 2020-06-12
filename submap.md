@@ -1,9 +1,9 @@
-Picks an arbitrary subobject. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-object.subobject(x, [n], [r]);
-// x: an object
+map.submap(x, [n], [r]);
+// x: a map
 // n: number of entries (-1 => any)
 // r: random seed 0->1
 ```
@@ -37,3 +37,7 @@ map.submap(x, 2, 0.3);
 [subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
 [:vhs:]: https://asciinema.org/a/338779
+[:running:]: https://npm.runkit.com/@extra-map/submap
+[:package:]: https://www.npmjs.com/package/@extra-map/submap
+[:moon:]: https://www.npmjs.com/package/@extra-map/submap.min
+[:ledger:]: https://unpkg.com/@extra-map/submap/

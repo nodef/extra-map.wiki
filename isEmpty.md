@@ -1,9 +1,9 @@
-Checks if object is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [size], [isEmpty].
 
 ```javascript
-object.isEmpty(x);
-// x: an object
+map.isEmpty(x);
+// x: a map
 ```
 
 ```javascript

@@ -1,9 +1,9 @@
-Gets object without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets map without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
-object.tail(x);
-// x: an object
+map.tail(x);
+// x: a map
 ```
 
 ```javascript

@@ -1,11 +1,12 @@
-Gives entries present in both objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.intersection(x, y, [fn]);
-// x:  an object
-// y:  another object
+map.intersection$(x, y, [fn]);
+// x:  a map (updated)
+// y:  another map
 // fn: combine function (a, b)
+// --> x
 ```
 
 ```javascript
@@ -43,3 +44,7 @@ map.intersection$(x, y, (a, b) => b);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/338738
+[:running:]: https://npm.runkit.com/@extra-map/intersection-update
+[:package:]: https://www.npmjs.com/package/@extra-map/intersection-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/intersection-update.min
+[:ledger:]: https://unpkg.com/@extra-map/intersection-update/

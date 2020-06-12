@@ -1,9 +1,9 @@
-Flattens nested object, using map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested map, using map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-object.flatMap(x, [fn], [ths]);
-// x:   a nested object
+map.flatMap(x, [fn], [ths]);
+// x:   a nested map
 // fn:  map function (v, k, x)
 // ths: this argument
 ```

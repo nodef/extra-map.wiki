@@ -2,8 +2,8 @@ Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-object.get(x, k);
-// x: an object
+map.get(x, k);
+// x: a map
 // k: key
 ```
 

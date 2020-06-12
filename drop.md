@@ -3,8 +3,8 @@ Removes first n entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [take], [drop].
 
 ```javascript
-object.drop(x, [n]);
-// x: an object
+map.drop(x, [n]);
+// x: a map
 // n: number of entries (1)
 ```
 

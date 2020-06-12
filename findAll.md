@@ -3,8 +3,8 @@ Finds values of entries passing a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-object.findAll(x, fn, [ths]);
-// x:   an object
+map.findAll(x, fn, [ths]);
+// x:   a map
 // fn:  test function (v, k, x)
 // ths: this argument
 ```

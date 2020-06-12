@@ -2,8 +2,8 @@ Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [min], [max], [range].
 
 ```javascript
-object.range(x, [fc], [fm]);
-// x:  an object
+map.range(x, [fc], [fm]);
+// x:  a map
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 // --> [smallest, largest]

@@ -2,8 +2,8 @@ Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
-object.value(x, [r]);
-// x: an object
+map.value(x, [r]);
+// x: a map
 // r: random seed 0->1
 ```
 

@@ -1,10 +1,10 @@
-Checks if objects have no common keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if maps have no common keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.isDisjoint(x, y);
-// x: an object
-// y: another object
+map.isDisjoint(x, y);
+// x: a map
+// y: another map
 ```
 
 ```javascript

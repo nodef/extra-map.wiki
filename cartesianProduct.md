@@ -1,10 +1,10 @@
-Lists cartesian product of objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists cartesian product of maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-object.cartesianProduct(xs, [fn]);
-// xs: objects
-// fn: map function (v, null, null)
+map.cartesianProduct(xs, fn);
+// xs: maps
+// fn: map function (v)
 ```
 
 ```javascript

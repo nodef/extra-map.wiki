@@ -2,8 +2,8 @@ Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Alternatives: [count], [countAs].
 
 ```javascript
-object.countAs(x, fn, [ths]);
-// x:   an object
+map.countAs(x, fn, [ths]);
+// x:   a map
 // fn:  map function (v, k, x)
 // ths: this argument
 // --> Map {value => count}

@@ -1,10 +1,10 @@
-Checks if object has a subobject. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map has a submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-object.isSubobject(x, y, [fc], [fm]);
-// x:  an object
-// y:  subobject?
+map.isSubmap(x, y, [fc], [fm]);
+// x:  a map
+// y:  submap?
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```
@@ -41,3 +41,7 @@ map.isSubmap(x, y, null, v => Math.abs(v));
 [subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
 [:vhs:]: https://asciinema.org/a/338748
+[:running:]: https://npm.runkit.com/@extra-map/is-submap
+[:package:]: https://www.npmjs.com/package/@extra-map/is-submap
+[:moon:]: https://www.npmjs.com/package/@extra-map/is-submap.min
+[:ledger:]: https://unpkg.com/@extra-map/is-submap/

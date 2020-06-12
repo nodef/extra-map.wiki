@@ -2,8 +2,8 @@ Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [min], [max], [range].
 
 ```javascript
-object.min(x, [fc], [fm]);
-// x:  an object
+map.min(x, [fc], [fm]);
+// x:  a map
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```

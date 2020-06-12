@@ -1,8 +1,8 @@
-Breaks object into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks map into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-object.chunk(x, [n], [s]);
-// x: an object
+map.chunk(x, [n], [s]);
+// x: a map
 // n: chunk size (1)
 // s: chunk step (n)
 ```

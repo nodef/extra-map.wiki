@@ -2,8 +2,8 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-object.partition(x, fn, [ths]);
-// x:   an object
+map.partition(x, fn, [ths]);
+// x:   a map
 // fn:  test function (v, k, x)
 // ths: this argument
 // --> [satisfies, doesnt]

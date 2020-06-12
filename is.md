@@ -1,7 +1,7 @@
-Checks if value is object. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if value is map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-object.is(v);
+map.is(v);
 // v: value
 ```
 

@@ -1,10 +1,10 @@
-Compares two objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Compares two maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [compare], [isEqual].
 
 ```javascript
-object.compare(x, y, [fc], [fm]);
-// x:  an object
-// y:  another object
+map.compare(x, y, [fc], [fm]);
+// x:  a map
+// y:  another map
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 // --> x=y: 0, otherwise: -ve/+ve

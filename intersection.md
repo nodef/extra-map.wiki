@@ -1,10 +1,10 @@
-Gives entries present in both objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-object.intersection(x, y, [fn]);
-// x:  an object
-// y:  another object
+map.intersection(x, y, [fn]);
+// x:  a map
+// y:  another map
 // fn: combine function (a, b)
 ```
 

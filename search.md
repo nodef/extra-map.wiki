@@ -3,8 +3,8 @@ Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-object.search(x, fn, [ths]);
-// x:   an object
+map.search(x, fn, [ths]);
+// x:   a map
 // fn:  test function (v, k, x)
 // ths: this argument
 ```

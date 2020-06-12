@@ -1,9 +1,9 @@
-Gets size of object. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets size of map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [size], [isEmpty].
 
 ```javascript
-object.length(x);
-// x: an object
+map.length(x);
+// x: a map
 ```
 
 ```javascript

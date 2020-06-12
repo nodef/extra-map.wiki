@@ -3,8 +3,8 @@ Finds key with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [search], [searchValue].
 
 ```javascript
-object.searchValue(x, v, [fc], [fm]);
-// x:  an object
+map.searchValue(x, v, [fc], [fm]);
+// x:  a map
 // v:  search value
 // fc: compare function (a, b)
 // fm: map function (v, k, x)

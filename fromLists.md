@@ -1,8 +1,8 @@
-Creates object from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates map from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [fromLists].
 
 ```javascript
-object.fromLists(ls);
+map.fromLists(ls);
 // ls: lists, i.e. [keys, values]
 ```
 

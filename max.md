@@ -2,8 +2,8 @@ Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [min], [max], [range].
 
 ```javascript
-object.max(x, [fc], [fm]);
-// x:  an object
+map.max(x, [fc], [fm]);
+// x:  a map
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 ```

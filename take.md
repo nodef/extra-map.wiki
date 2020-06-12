@@ -3,8 +3,8 @@ Keeps first n entries only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [take], [drop].
 
 ```javascript
-object.take(x, [n]);
-// x: an object
+map.take(x, [n]);
+// x: a map
 // n: number of entries (1)
 ```
 

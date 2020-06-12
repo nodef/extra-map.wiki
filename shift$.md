@@ -2,8 +2,8 @@ Removes first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [shift], [shift$].
 
 ```javascript
-object.shift$(x);
-// x: an object (updated)
+map.shift$(x);
+// x: a map (updated)
 // --> x
 ```
 

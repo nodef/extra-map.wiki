@@ -2,8 +2,8 @@ Lists all key-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [keys], [values], [entries].
 
 ```javascript
-object.entries(x);
-// x: an object
+map.entries(x);
+// x: a map
 ```
 
 ```javascript
