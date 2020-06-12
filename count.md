@@ -9,13 +9,13 @@ object.count(x, fn, [ths]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 1, c: 2, d: 2, e: 4};
-object.count(x, v => v % 2 === 1);
+var x = new Map([['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]]);
+map.count(x, v => v % 2 === 1);
 // 2
 
-object.count(x, v => v % 2 === 0);
+map.count(x, v => v % 2 === 0);
 // 3
 ```
 

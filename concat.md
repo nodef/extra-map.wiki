@@ -7,16 +7,16 @@ object.concat(...xs);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2};
-var y = {c: 3, d: 4};
-object.concat(x, y);
-// { a: 1, b: 2, c: 3, d: 4 }
+var x = new Map([['a', 1], ['b', 2]]);
+var y = new Map([['c', 3], ['d', 4]]);
+map.concat(x, y);
+// Map(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4 }
 
-var z = {d: 40, e: 50};
-object.concat(x, y, z);
-// { a: 1, b: 2, c: 3, d: 40, e: 50 }
+var z = new Map([['d', 40], ['e', 50]]);
+map.concat(x, y, z);
+// Map(5) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40, 'e' => 50 }
 ```
 
 ### references

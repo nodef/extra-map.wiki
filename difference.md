@@ -8,16 +8,16 @@ object.difference(x, y);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
-var y = {b: 2, d: 4};
-object.difference(x, y);
-// { a: 1, c: 3, e: 5 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
+var y = new Map([['b', 2], ['d', 4]]);
+map.difference(x, y);
+// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
 
-var y = {b: -2, d: -4};
-object.difference(x, y);
-// { a: 1, c: 3, e: 5 }
+var y = new Map([['b', -2], ['d', -4]]);
+map.difference(x, y);
+// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
 ```
 
 ### references
