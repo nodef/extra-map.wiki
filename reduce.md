@@ -9,13 +9,13 @@ object.reduce(x, fn, [acc]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4};
-object.reduce(x, (acc, v) => acc+v);
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.reduce(x, (acc, v) => acc+v);
 // 10
 
-object.reduce(x, (acc, v) => acc+v, 100);
+map.reduce(x, (acc, v) => acc+v, 100);
 // 110
 ```
 
