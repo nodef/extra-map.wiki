@@ -10,13 +10,13 @@ object.find(x, fn, [ths]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4};
-object.find(x, v => v % 2 === 0);
-// 2              ^
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.find(x, v => v % 2 === 0);
+// 2                             ^
 
-object.find(x, v => v % 8 === 0);
+map.find(x, v => v % 8 === 0);
 // undefined
 ```
 

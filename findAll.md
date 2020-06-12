@@ -10,13 +10,13 @@ object.findAll(x, fn, [ths]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4};
-object.findAll(x, v => v % 2 === 0);
-// [ 2, 4 ]       ^           ^
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.findAll(x, v => v % 2 === 0);
+// [ 2, 4 ]                      ^                   ^
 
-object.findAll(x, v => v % 8 === 0);
+map.findAll(x, v => v % 8 === 0);
 // []
 ```
 
