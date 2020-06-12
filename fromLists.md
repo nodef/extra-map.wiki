@@ -1,5 +1,5 @@
 Creates object from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [fromEntries], [fromLists].
+> Alternatives: [from], [fromLists].
 
 ```javascript
 object.fromLists(ls);
@@ -22,6 +22,6 @@ map.fromLists(ls);
 [:package:]: https://www.npmjs.com/package/@extra-map/from-lists
 [:moon:]: https://www.npmjs.com/package/@extra-map/from-lists.min
 [:ledger:]: https://unpkg.com/@extra-map/from-lists/
-[fromEntries]: https://github.com/nodef/extra-map/wiki/fromEntries
+[from]: https://github.com/nodef/extra-map/wiki/from
 [fromLists]: https://github.com/nodef/extra-map/wiki/fromLists
 [:vhs:]: https://asciinema.org/a/338734

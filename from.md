@@ -1,8 +1,8 @@
 Creates object from entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [fromEntries], [fromLists].
+> Alternatives: [from], [fromLists].
 
 ```javascript
-object.fromEntries(es);
+object.from(es);
 // es: entries
 ```
 
@@ -10,7 +10,7 @@ object.fromEntries(es);
 const map = require('extra-map');
 
 var es = [['a', 1], ['b', 2], ['c', 3]];
-map.fromEntries(es);
+map.from(es);
 // Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
 ```
 
@@ -18,10 +18,10 @@ map.fromEntries(es);
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 
-[:running:]: https://npm.runkit.com/@extra-map/from-entries
-[:package:]: https://www.npmjs.com/package/@extra-map/from-entries
-[:moon:]: https://www.npmjs.com/package/@extra-map/from-entries.min
-[:ledger:]: https://unpkg.com/@extra-map/from-entries/
-[fromEntries]: https://github.com/nodef/extra-map/wiki/fromEntries
+[:running:]: https://npm.runkit.com/@extra-map/from
+[:package:]: https://www.npmjs.com/package/@extra-map/from
+[:moon:]: https://www.npmjs.com/package/@extra-map/from.min
+[:ledger:]: https://unpkg.com/@extra-map/from/
+[from]: https://github.com/nodef/extra-map/wiki/from
 [fromLists]: https://github.com/nodef/extra-map/wiki/fromLists
 [:vhs:]: https://asciinema.org/a/338733
