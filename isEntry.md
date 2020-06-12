@@ -10,16 +10,16 @@ object.isEntry(x, e, [fc], [fm]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: -3};
-object.isEntry(x, ['c', 3]);
+var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
+map.isEntry(x, ['c', 3]);
 // false
 
-object.isEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
+map.isEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-object.isEntry(x, ['c', 3], null, v => Math.abs(v));
+map.isEntry(x, ['c', 3], null, v => Math.abs(v));
 // true
 ```
 

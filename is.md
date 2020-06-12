@@ -6,15 +6,15 @@ object.is(v);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-object.is({a: 1, b: 2});
+map.is(new Map([['a', 1], ['b', 2]]));
 // true
 
-object.is({});
+map.is(new Map());
 // true
 
-object.is(1);
+map.is(1);
 // false
 ```
 

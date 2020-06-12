@@ -10,19 +10,21 @@ object.isEqual(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2};
-object.isEqual(x, {a: 1, b: 2});
+var x = new Map([['a', 1], ['b', 2]]);
+var y = new Map([['a', 1], ['b', 2]]);
+map.isEqual(x, y);
 // true
 
-object.isEqual(x, {a: 11, b: 12});
+var y = new Map([['a', 11], ['b', 12]]);
+map.isEqual(x, y);
 // false
 
-object.isEqual(x, {a: 11, b: 12}, (a, b) => (a % 10) - (b % 10));
+map.isEqual(x, y, (a, b) => (a % 10) - (b % 10));
 // true
 
-object.isEqual(x, {a: 11, b: 12}, null, v => v % 10);
+map.isEqual(x, y, null, v => v % 10);
 // true
 ```
 

@@ -8,13 +8,13 @@ object.isKey(x, k);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: -3};
-object.isKey(x, 'd');
+var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
+map.isKey(x, 'd');
 // false
 
-object.isKey(x, 'c');
+map.isKey(x, 'c');
 // true
 ```
 

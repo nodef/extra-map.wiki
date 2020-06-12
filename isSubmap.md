@@ -10,21 +10,21 @@ object.isSubobject(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3, d: 4};
-var y = {b: 2, d: 4};
-object.isSubobject(x, y);
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+var y = new Map([['b', 2], ['d', 4]]);
+map.isSubmap(x, y);
 // true
 
-var y = {b: -2, d: -4};
-object.isSubobject(x, y);
+var y = new Map([['b', -2], ['d', -4]]);
+map.isSubmap(x, y);
 // false
 
-object.isSubobject(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+map.isSubmap(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-object.isSubobject(x, y, null, v => Math.abs(v));
+map.isSubmap(x, y, null, v => Math.abs(v));
 // true
 ```
 

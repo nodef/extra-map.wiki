@@ -8,13 +8,15 @@ object.isDisjoint(x, y);
 ```
 
 ```javascript
-const object = require('extra-object');
+const map = require('extra-map');
 
-var x = {a: 1, b: 2, c: 3};
-object.isDisjoint(x, {c: 3, d: 4});
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+var y = new Map([['c', 3], ['d', 4]]);
+map.isDisjoint(x, y);
 // false
 
-object.isDisjoint(x, {d: 4});
+var y = new Map([['d', 4]]);
+map.isDisjoint(x, y);
 // true
 ```
 
