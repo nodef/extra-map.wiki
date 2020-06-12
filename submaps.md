@@ -1,46 +1,42 @@
-Lists all submaps of a map. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all possible subobjects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-map.submaps(x, [n]);
-// x: a map
+object.subobjects(x, [n]);
+// x: an object
 // n: number of entries (-1 => any)
-// --> ...submaps
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2]]);
-[...map.submaps(x)];
-// [
-//   Map(0) {},
-//   Map(1) { 'B' => 2 },
-//   Map(1) { 'A' => 1 },
-//   Map(2) { 'B' => 2, 'A' => 1 }
-// ]
+var x = {a: 1, b: 2};
+[...object.subobjects(x)];
+// [ {}, { a: 1 }, { b: 2 }, { a: 1, b: 2 } ]
 
-var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
-[...map.submaps(x)];
+var x = {a: 1, b: 2, c: 3};
+[...object.subobjects(x)];
 // [
-//   Map(0) {},
-//   Map(1) { 'C' => 3 },
-//   Map(1) { 'B' => 2 },
-//   Map(2) { 'C' => 3, 'B' => 2 },
-//   Map(1) { 'A' => 1 },
-//   Map(2) { 'C' => 3, 'A' => 1 },
-//   Map(2) { 'B' => 2, 'A' => 1 },
-//   Map(3) { 'C' => 3, 'B' => 2, 'A' => 1 }
-// ]
-
-[...map.submaps(x, 2)];
-// [
-//   Map(2) { 'B' => 2, 'C' => 3 },
-//   Map(2) { 'C' => 3, 'A' => 1 },
-//   Map(2) { 'B' => 2, 'A' => 1 }
+//   {},
+//   { a: 1 },
+//   { b: 2 },
+//   { a: 1, b: 2 },
+//   { c: 3 },
+//   { a: 1, c: 3 },
+//   { b: 2, c: 3 },
+//   { a: 1, b: 2, c: 3 }
 // ]
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/submaps
-[:vhs:]: https://asciinema.org/a/wz4pjHla8PPbzRdOYCeFeTXRO
-[:package:]: https://www.npmjs.com/package/@extra-map/submaps
-[:moon:]: https://www.npmjs.com/package/@extra-map/submaps.min
+### references
+
+- [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
+
+[:running:]: https://npm.runkit.com/@extra-object/subobjects
+[:package:]: https://www.npmjs.com/package/@extra-object/subobjects
+[:moon:]: https://www.npmjs.com/package/@extra-object/subobjects.min
+[:ledger:]: https://unpkg.com/@extra-object/subobjects/
+[subobject]: https://github.com/nodef/extra-object/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-object/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-object/wiki/isSubobject
+[:vhs:]: https://asciinema.org/a/338780

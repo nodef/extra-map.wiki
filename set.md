@@ -1,24 +1,36 @@
-Sets value at key. [:running:] [:vhs:] [:package:] [:moon:]
+Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [set], [set$].<br>
+> Similar: [get], [set], [remove].
 
 ```javascript
-map.set(x, k, v);
-// x: a map
+object.set(x, k, v);
+// x: an object
 // k: key
 // v: value
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2]]);
-map.set(x, 'A', -1);
-// Map(2) { 'A' => -1, 'B' => 2 }
+var x = {a: 2, b: 4, c: 6, d: 8};
+object.set(x, 'b', 40);
+// { a: 2, b: 40, c: 6, d: 8 }
 
-map.set(x, 'B', -2);
-// Map(2) { 'A' => 1, 'B' => -2 }
+object.set(x, 'd', 80);
+// { a: 2, b: 4, c: 6, d: 80 }
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/set
-[:vhs:]: https://asciinema.org/a/X3rkcYitq44DWbBxBqtM136PK
-[:package:]: https://www.npmjs.com/package/@extra-map/set
-[:moon:]: https://www.npmjs.com/package/@extra-map/set.min
+### references
+
+- [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
+- [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
+
+[:running:]: https://npm.runkit.com/@extra-object/set
+[:package:]: https://www.npmjs.com/package/@extra-object/set
+[:moon:]: https://www.npmjs.com/package/@extra-object/set.min
+[:ledger:]: https://unpkg.com/@extra-object/set/
+[set]: https://github.com/nodef/extra-object/wiki/set
+[set$]: https://github.com/nodef/extra-object/wiki/set$
+[get]: https://github.com/nodef/extra-object/wiki/get
+[remove]: https://github.com/nodef/extra-object/wiki/remove
+[:vhs:]: https://asciinema.org/a/338774

@@ -1,20 +1,51 @@
-Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:]
+Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [filter], [filter$].<br>
+> Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.filter(x, fn, [ths]);
-// x:   a map
+object.filter(x, fn, [ths]);
+// x:   an object
 // fn:  test function (v, k, x)
 // ths: this argument
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
+var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
+object.filter(x, v => v % 2 === 1);
+// { a: 1, c: 3, e: 5 }
 
+object.filter(x, v => v % 2 === 0);
+// { b: 2, d: 4 }
 ```
 
-[Array.filter()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter
-[:running:]: https://npm.runkit.com/@extra-map/filter
-[:vhs:]: https://asciinema.org/a/7VT77SneGVxONYcAvA6k6xnIw
-[:package:]: https://www.npmjs.com/package/@extra-map/filter
-[:moon:]: https://www.npmjs.com/package/@extra-map/filter.min
+### references
+
+- [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
+- [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+- [array_filter: PHP](https://www.php.net/manual/en/function.array-filter.php)
+- [_.remove: lodash](https://lodash.com/docs/4.17.15#remove)
+- [_.without: lodash](https://lodash.com/docs/4.17.15#without)
+- [_.compact: lodash](https://lodash.com/docs/4.17.15#compact)
+- [_.pull: lodash](https://lodash.com/docs/4.17.15#pull)
+- [_.pullAll: lodash](https://lodash.com/docs/4.17.15#pullAll)
+- [_.pullAllBy: lodash](https://lodash.com/docs/4.17.15#pullAllBy)
+- [_.pullAllWith: lodash](https://lodash.com/docs/4.17.15#pullAllWith)
+- [Array.filter: sugarjs](https://sugarjs.com/docs/#/Array/filter)
+- [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
+- [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
+- [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+
+[:running:]: https://npm.runkit.com/@extra-object/filter
+[:package:]: https://www.npmjs.com/package/@extra-object/filter
+[:moon:]: https://www.npmjs.com/package/@extra-object/filter.min
+[:ledger:]: https://unpkg.com/@extra-object/filter/
+[filter]: https://github.com/nodef/extra-object/wiki/filter
+[filter$]: https://github.com/nodef/extra-object/wiki/filter$
+[map]: https://github.com/nodef/extra-object/wiki/map
+[reduce]: https://github.com/nodef/extra-object/wiki/reduce
+[filterAt]: https://github.com/nodef/extra-object/wiki/filterAt
+[reject]: https://github.com/nodef/extra-object/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-object/wiki/rejectAt
+[:vhs:]: https://asciinema.org/a/338726

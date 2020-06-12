@@ -1,25 +1,35 @@
-Checks if maps no have key in common. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if objects have no common keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-map.isDisjoint(...xs);
-// xs: maps
+object.isDisjoint(x, y);
+// x: an object
+// y: another object
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2], ['C', -3]]);
-var y = new Map([['A', -1], ['B', -2]]);
-var z = new Map([['B', 20], ['C', 30]]);
-map.isDisjoint(x, y, z);
+var x = {a: 1, b: 2, c: 3};
+object.isDisjoint(x, {c: 3, d: 4});
 // false
 
-var z = new Map([['B', -2], ['C', -3]]);
-map.isDisjoint(x, y, z);
-// false
+object.isDisjoint(x, {d: 4});
+// true
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/is-disjoint
-[:vhs:]: https://asciinema.org/a/GIWnja9zflQwzYndWGaadqU4S
-[:package:]: https://www.npmjs.com/package/@extra-map/is-disjoint
-[:moon:]: https://www.npmjs.com/package/@extra-map/is-disjoint.min
+### references
+
+- [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
+- [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
+
+[:running:]: https://npm.runkit.com/@extra-object/is-disjoint
+[:package:]: https://www.npmjs.com/package/@extra-object/is-disjoint
+[:moon:]: https://www.npmjs.com/package/@extra-object/is-disjoint.min
+[:ledger:]: https://unpkg.com/@extra-object/is-disjoint/
+[union]: https://github.com/nodef/extra-object/wiki/union
+[intersection]: https://github.com/nodef/extra-object/wiki/intersection
+[difference]: https://github.com/nodef/extra-object/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/338742

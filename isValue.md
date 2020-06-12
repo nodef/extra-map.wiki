@@ -1,24 +1,38 @@
-Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if object has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [value], [values], [isValue].
 
 ```javascript
-map.isValue(x, v, [fn]);
-// x:  a map
+object.isValue(x, v, [fc], [fm]);
+// x:  an object
 // v:  value?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, k, x)
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2], ['C', -3]]);
-map.isValue(x, 3);
+var x = {a: 1, b: 2, c: -3};
+object.isValue(x, 3);
 // false
 
-map.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+object.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+// true
+
+object.isValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/is-value
-[:vhs:]: https://asciinema.org/a/B1ZFPs3Re4daMIpxrEgerLXtm
-[:package:]: https://www.npmjs.com/package/@extra-map/is-value
-[:moon:]: https://www.npmjs.com/package/@extra-map/is-value.min
+### references
+
+- [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
+- [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
+
+[:running:]: https://npm.runkit.com/@extra-object/is-value
+[:package:]: https://www.npmjs.com/package/@extra-object/is-value
+[:moon:]: https://www.npmjs.com/package/@extra-object/is-value.min
+[:ledger:]: https://unpkg.com/@extra-object/is-value/
+[value]: https://github.com/nodef/extra-object/wiki/value
+[values]: https://github.com/nodef/extra-object/wiki/values
+[isValue]: https://github.com/nodef/extra-object/wiki/isValue
+[:vhs:]: https://asciinema.org/a/338749

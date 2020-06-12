@@ -1,25 +1,37 @@
-Searches a value. [:running:] [:vhs:] [:package:] [:moon:]
+Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [search], [searchAll].<br>
+> Similar: [find], [search], [searchValue].
 
 ```javascript
-map.search(x, v, [fn]);
-// x:  a map
-// v:  search value
-// fn: compare function (a, b)
-// --> key of value
+object.search(x, fn, [ths]);
+// x:   an object
+// fn:  test function (v, k, x)
+// ths: this argument
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
-map.search(x, 3);
-// 'C'
+var x = {a: 1, b: 2, c: 3, d: 2};
+object.search(x, v => v === 2);
+// 'b'         ^
 
-map.search(x, 3, (a, b) => a % 2 - b % 2);
-// 'A'
+object.search(x, v => v === 4);
+// null
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/search
-[:vhs:]: https://asciinema.org/a/493vCq75ugp9ZbtBaiQ7tqJX2
-[:package:]: https://www.npmjs.com/package/@extra-map/search
-[:moon:]: https://www.npmjs.com/package/@extra-map/search.min
+### references
+
+- [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
+- [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
+- [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+
+[:running:]: https://npm.runkit.com/@extra-object/search
+[:package:]: https://www.npmjs.com/package/@extra-object/search
+[:moon:]: https://www.npmjs.com/package/@extra-object/search.min
+[:ledger:]: https://unpkg.com/@extra-object/search/
+[search]: https://github.com/nodef/extra-object/wiki/search
+[searchAll]: https://github.com/nodef/extra-object/wiki/searchAll
+[searchValue]: https://github.com/nodef/extra-object/wiki/searchValue
+[find]: https://github.com/nodef/extra-object/wiki/find
+[:vhs:]: https://asciinema.org/a/338769

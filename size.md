@@ -1,23 +1,28 @@
-Gets size of map. [:running:] [:vhs:] [:package:] [:moon:]
+Gets size of object. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [size], [isEmpty].
 
 ```javascript
-map.size(x);
-// x: a map
+object.size(x);
+// x: an object
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2]]);
-map.size(x);
-// 2
-
-var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
-map.size(x);
+var x = {a: 1, b: 2, c: 3};
+object.size(x);
 // 3
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/size
-[:vhs:]: https://asciinema.org/a/oMlDLTc63azJwi7E1eUY1MbYm
-[:package:]: https://www.npmjs.com/package/@extra-map/size
-[:moon:]: https://www.npmjs.com/package/@extra-map/size.min
+### references
+
+- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+
+[:running:]: https://npm.runkit.com/@extra-object/size
+[:package:]: https://www.npmjs.com/package/@extra-object/size
+[:moon:]: https://www.npmjs.com/package/@extra-object/size.min
+[:ledger:]: https://unpkg.com/@extra-object/size/
+[size]: https://github.com/nodef/extra-object/wiki/size
+[isEmpty]: https://github.com/nodef/extra-object/wiki/isEmpty
+[:vhs:]: https://asciinema.org/a/338777

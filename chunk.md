@@ -1,43 +1,47 @@
-Breaks map into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:]
+Breaks object into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-map.chunk(x, [n]);
-// x: a map
+object.chunk(x, [n], [s]);
+// x: an object
 // n: chunk size (1)
+// s: chunk step (n)
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([
-  ['A', 65], ['B', 66], ['C', 67], ['D', 68],
-  ['E', 65]
-]);
-map.chunk(x, 2);
-// [
-//   Map(2) { 'A' => 65, 'B' => 66 },
-//   Map(2) { 'C' => 67, 'D' => 68 },
-//   Map(1) { 'E' => 65 }
-// ]
+var x = {a: 1, b: 2, c: 3, d: 4, e: 5, f: 6, g: 7, h: 8};
+object.chunk(x, 3);
+// [ { a: 1, b: 2, c: 3 }, { d: 4, e: 5, f: 6 }, { g: 7, h: 8 } ]
 
-map.chunk(x, 3);
+object.chunk(x, 2, 3);
+// [ { a: 1, b: 2 }, { d: 4, e: 5 }, { g: 7, h: 8 } ]
+
+object.chunk(x, 4, 3);
 // [
-//   Map(3) { 'A' => 65, 'B' => 66, 'C' => 67 },
-//   Map(2) { 'D' => 68, 'E' => 65 }
+//   { a: 1, b: 2, c: 3, d: 4 },
+//   { d: 4, e: 5, f: 6, g: 7 },
+//   { g: 7, h: 8 }
 // ]
 ```
 
 ### references
 
+- [List-Extra.groupsOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
+- [iterable_chunk: PHP](https://www.php.net/manual/en/function.iterable-chunk.php)
+- [array_chunk: PHP](https://www.php.net/manual/en/function.array-chunk.php)
+- [str_split: PHP](https://www.php.net/manual/en/function.str-split.php)
+- [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
 - [_.chunk: lodash](https://lodash.com/docs/4.17.15#chunk)
+- [Array.inGroupsOf: sugarjs](https://sugarjs.com/docs/#/Array/inGroupsOf)
+- [Array.inGroups: sugarjs](https://sugarjs.com/docs/#/Array/inGroups)
 - [even-chunks: @addaleax](https://www.npmjs.com/package/even-chunks)
 - [chunk: @ryancole](https://www.npmjs.com/package/chunk)
-- [array.chunk: @zhiyelee](https://www.npmjs.com/package/array.chunk)
-- [chunk-array: @haio](https://www.npmjs.com/package/chunk-array)
-- [array_chunk: PHP](https://www.php.net/manual/en/function.array-chunk.php)
-- [List-Extra.groupsOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
+- [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
+- [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
 
-[:running:]: https://npm.runkit.com/@extra-map/chunk
-[:vhs:]: https://asciinema.org/a/0NAUAdD8Cx6IeNhBkg1leA2VL
-[:package:]: https://www.npmjs.com/package/@extra-map/chunk
-[:moon:]: https://www.npmjs.com/package/@extra-map/chunk.min
+[:running:]: https://npm.runkit.com/@extra-object/chunk
+[:package:]: https://www.npmjs.com/package/@extra-object/chunk
+[:moon:]: https://www.npmjs.com/package/@extra-object/chunk.min
+[:ledger:]: https://unpkg.com/@extra-object/chunk/
+[:vhs:]: https://asciinema.org/a/338713

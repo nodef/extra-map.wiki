@@ -1,23 +1,28 @@
-Lists all entries. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all key-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [keys], [values], [entries].
 
 ```javascript
-map.entries(x);
-// x: a map
+object.entries(x);
+// x: an object
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2]]);
-[...map.entries(x)];
-// [ [ 'A', 1 ], [ 'B', 2 ] ]
-
-var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
-[...map.entries(x)]
-// [ [ 'A', 1 ], [ 'B', 2 ], [ 'C', 3 ] ]
+var x = {a: 1, b: 2, c: 3};
+object.entries(x);
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/entries
-[:vhs:]: https://asciinema.org/a/FDGBDJUrTvVOFFbmlWXkWO3k8
-[:package:]: https://www.npmjs.com/package/@extra-map/entries
-[:moon:]: https://www.npmjs.com/package/@extra-map/entries.min
+### references
+
+- [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
+
+[:running:]: https://npm.runkit.com/@extra-object/entries
+[:package:]: https://www.npmjs.com/package/@extra-object/entries
+[:moon:]: https://www.npmjs.com/package/@extra-object/entries.min
+[:ledger:]: https://unpkg.com/@extra-object/entries/
+[keys]: https://github.com/nodef/extra-object/wiki/keys
+[values]: https://github.com/nodef/extra-object/wiki/values
+[entries]: https://github.com/nodef/extra-object/wiki/entries
+[:vhs:]: https://asciinema.org/a/338722

@@ -1,29 +1,35 @@
-Removes first value. [:running:] [:vhs:] [:package:] [:moon:]
+Removes first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [shift], [shift$].
 
 ```javascript
-map.shift$(x);
-// x: a map (updated)
-// --> [key, value]
+object.shift$(x);
+// x: an object (updated)
+// --> x
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
-map.shift$(x);
-// [ 'A', 1 ]
-
-x;
-// Map(2) { 'B' => 2, 'C' => 3 }
-
-map.shift$(x);
-// [ 'B', 2 ]
+var x = {a: 1, b: 2, c: 3};
+object.shift$(x);
+// { b: 2, c: 3 }
 
 x;
-// Map(1) { 'C' => 3 }
+// { b: 2, c: 3 }
+
+object.shift$(x);
+// { c: 3 }
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/shift-update
-[:vhs:]: https://asciinema.org/a/D2T2m1eIzIpRDDeizH5NOYZFn
-[:package:]: https://www.npmjs.com/package/@extra-map/shift-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/shift-update.min
+### references
+
+- [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
+- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+
+[:running:]: https://npm.runkit.com/@extra-object/shift-update
+[:package:]: https://www.npmjs.com/package/@extra-object/shift-update
+[:moon:]: https://www.npmjs.com/package/@extra-object/shift-update.min
+[:ledger:]: https://unpkg.com/@extra-object/shift-update/
+[shift]: https://github.com/nodef/extra-object/wiki/shift
+[shift$]: https://github.com/nodef/extra-object/wiki/shift$
+[:vhs:]: https://asciinema.org/a/338775

@@ -1,24 +1,28 @@
-Lists all keys. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [key], [keys], [isKey].
 
 ```javascript
-map.keys(x);
-// x: a map
-// --> ...keys
+object.keys(x);
+// x: an object
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2]]);
-[...map.keys(x)];
-// [ 'A', 'B' ]
-
-var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
-[...map.keys(x)]
-// [ 'A', 'B', 'C' ]
+var x = {a: 1, b: 2, c: 3};
+object.keys(x);
+// [ 'a', 'b', 'c' ]
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/keys
-[:vhs:]: https://asciinema.org/a/GxA1KwlTJJdPG20Iq2wHRSNHF
-[:package:]: https://www.npmjs.com/package/@extra-map/keys
-[:moon:]: https://www.npmjs.com/package/@extra-map/keys.min
+### references
+
+- [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
+
+[:running:]: https://npm.runkit.com/@extra-object/keys
+[:package:]: https://www.npmjs.com/package/@extra-object/keys
+[:moon:]: https://www.npmjs.com/package/@extra-object/keys.min
+[:ledger:]: https://unpkg.com/@extra-object/keys/
+[key]: https://github.com/nodef/extra-object/wiki/key
+[keys]: https://github.com/nodef/extra-object/wiki/keys
+[isKey]: https://github.com/nodef/extra-object/wiki/isKey
+[:vhs:]: https://asciinema.org/a/338751

@@ -1,17 +1,33 @@
-Appends maps together. [:running:] [:vhs:] [:package:] [:moon:]
+Combines entries from objects, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [concat], [concat$].
 
 ```javascript
-map.concat(...xs);
-// xs: maps to append
+object.concat(...xs);
+// xs: objects
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
+var x = {a: 1, b: 2};
+var y = {c: 3, d: 4};
+object.concat(x, y);
+// { a: 1, b: 2, c: 3, d: 4 }
 
+var z = {d: 40, e: 50};
+object.concat(x, y, z);
+// { a: 1, b: 2, c: 3, d: 40, e: 50 }
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/concat
-[:vhs:]: https://asciinema.org/a/sw57hckbxoFVGbubDGhV5A2Kt
-[:package:]: https://www.npmjs.com/package/@extra-map/concat
-[:moon:]: https://www.npmjs.com/package/@extra-map/concat.min
+### references
+
+- [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
+- [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
+
+[:running:]: https://npm.runkit.com/@extra-object/concat
+[:package:]: https://www.npmjs.com/package/@extra-object/concat
+[:moon:]: https://www.npmjs.com/package/@extra-object/concat.min
+[:ledger:]: https://unpkg.com/@extra-object/concat/
+[concat]: https://github.com/nodef/extra-object/wiki/concat
+[concat$]: https://github.com/nodef/extra-object/wiki/concat$
+[:vhs:]: https://asciinema.org/a/338716

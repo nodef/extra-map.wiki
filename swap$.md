@@ -1,29 +1,39 @@
-Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:]
+Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [swap], [swap$].
 
 ```javascript
-map.swap$(x, k, l);
-// x: a map (updated)
+object.swap$(x, k, l);
+// x: an object (updated)
 // k: a key
 // l: another key
 // --> x
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
-map.swap$(x, 'A', 'B');
-// Map(3) { 'A' => 2, 'B' => 1, 'C' => 3 }
+var x = {a: 1, b: 2, c: 3, d: 4};
+object.swap$(x, 'a', 'b');
+// { a: 2, b: 1, c: 3, d: 4 }
 
 x;
-// Map(3) { 'A' => 2, 'B' => 1, 'C' => 3 }
+// { a: 2, b: 1, c: 3, d: 4 }
 
-var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
-map.swap$(x, 'A', 'C');
-// Map(3) { 'A' => 3, 'B' => 2, 'C' => 1 }
+var x = {a: 1, b: 2, c: 3, d: 4};
+object.swap$(x, 'a', 'd');
+// { a: 4, b: 2, c: 3, d: 1 }
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/swap-update
-[:vhs:]: https://asciinema.org/a/hfo7iQmT65hRQeWVTLqqhuGkH
-[:package:]: https://www.npmjs.com/package/@extra-map/swap-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/swap-update.min
+### references
+
+- [List-Extra.swapAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#swapAt)
+- [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
+- [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
+
+[:running:]: https://npm.runkit.com/@extra-object/swap-update
+[:package:]: https://www.npmjs.com/package/@extra-object/swap-update
+[:moon:]: https://www.npmjs.com/package/@extra-object/swap-update.min
+[:ledger:]: https://unpkg.com/@extra-object/swap-update/
+[swap]: https://github.com/nodef/extra-object/wiki/swap
+[swap$]: https://github.com/nodef/extra-object/wiki/swap$
+[:vhs:]: https://asciinema.org/a/338781

@@ -1,21 +1,41 @@
-Gives entries present in all maps. [:running:] [:vhs:] [:package:] [:moon:]
+Gives entries present in both objects. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-map.intersection(...xs);
-// xs: maps
+object.intersection(x, y, [fn]);
+// x:  an object
+// y:  another object
+// fn: combine function (a, b)
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2], ['C', -3]]);
-var y = new Map([['A', 1], ['B', 2]]);
-var z = new Map([['B', 2], ['C', -3]]);
-map.intersection(x, y, z);
-// Map(1) { 'B' => 2 }
+var x = {a: 1, b: 2, c: 3, d: 4};
+var y = {b: 20, c: 30, e: 50};
+object.intersection(x, y);
+// { b: 2, c: 3 }
+
+object.intersection(x, y, (a, b) => b);
+// { b: 20, c: 30 }
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/intersection
-[:vhs:]: https://asciinema.org/a/duZ3TiXBHo2FxeYpE3X6z2s0a
-[:package:]: https://www.npmjs.com/package/@extra-map/intersection
-[:moon:]: https://www.npmjs.com/package/@extra-map/intersection.min
+### references
+
+- [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
+- [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)
+- [_.intersection: lodash](https://lodash.com/docs/4.17.15#intersection)
+- [_.intersectionBy: lodash](https://lodash.com/docs/4.17.15#intersectionBy)
+- [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
+- [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
+
+[:running:]: https://npm.runkit.com/@extra-object/intersection
+[:package:]: https://www.npmjs.com/package/@extra-object/intersection
+[:moon:]: https://www.npmjs.com/package/@extra-object/intersection.min
+[:ledger:]: https://unpkg.com/@extra-object/intersection/
+[union]: https://github.com/nodef/extra-object/wiki/union
+[intersection]: https://github.com/nodef/extra-object/wiki/intersection
+[difference]: https://github.com/nodef/extra-object/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-object/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-object/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/338738

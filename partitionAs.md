@@ -1,25 +1,33 @@
-Segregates map keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:]
+Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [partition], [partitionAs].
 
 ```javascript
-map.partitionOn(x, [fn], [ths]);
-// x:   an array
+object.partitionAs(x, fn, [ths]);
+// x:   an object
 // fn:  map function (v, k, x)
 // ths: this argument
-// --> Map {key => values}
 ```
 
 ```javascript
-const map = require('extra-map');
+const object = require('extra-object');
 
-var x = new Map([['A', 1], ['B', 2], ['C', 3]]);
-map.partitionOn(x);
-// Map(3) { 1 => [ 1 ], 2 => [ 2 ], 3 => [ 3 ] }
+var x = {a: 1, b: 2, c: 3, d: 4};
+object.partitionAs(x, v => v % 2 == 0);
+// Map(2) { false => { a: 1, c: 3 }, true => { b: 2, d: 4 } }
 
-map.partitionOn(x, v => v % 2);
-// Map(2) { 1 => [ 1, 3 ], 0 => [ 2 ] }
+var x = {a: 1, b: 2, c: 3, d: 4, e: 5};
+object.partitionAs(x, v => v % 3);
+// Map(3) { 1 => { a: 1, d: 4 }, 2 => { b: 2, e: 5 }, 0 => { c: 3 } }
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/partition-on
-[:vhs:]: https://asciinema.org/a/c1qAN1wRM73JwtvkXkNBIOHgC
-[:package:]: https://www.npmjs.com/package/@extra-map/partition-on
-[:moon:]: https://www.npmjs.com/package/@extra-map/partition-on.min
+### references
+
+- [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
+
+[:running:]: https://npm.runkit.com/@extra-object/partition-as
+[:package:]: https://www.npmjs.com/package/@extra-object/partition-as
+[:moon:]: https://www.npmjs.com/package/@extra-object/partition-as.min
+[:ledger:]: https://unpkg.com/@extra-object/partition-as/
+[partition]: https://github.com/nodef/extra-object/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-object/wiki/partitionAs
+[:vhs:]: https://asciinema.org/a/338758
