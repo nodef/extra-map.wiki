@@ -3,7 +3,7 @@ Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 map.entry(x, [r]);
-// x: an object
+// x: a map
 // r: random seed 0->1
 ```
 
