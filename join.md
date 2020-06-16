@@ -26,3 +26,4 @@ map.join(x, ', ', ' => ');
 [:package:]: https://www.npmjs.com/package/@extra-map/join
 [:moon:]: https://www.npmjs.com/package/@extra-map/join.min
 [:ledger:]: https://unpkg.com/@extra-map/join/
+[:vhs:]: https://asciinema.org/a/340126

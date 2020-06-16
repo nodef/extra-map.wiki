@@ -31,3 +31,4 @@ map.getAll(x, ['e']);
 [:package:]: https://www.npmjs.com/package/@extra-map/get-all
 [:moon:]: https://www.npmjs.com/package/@extra-map/get-all.min
 [:ledger:]: https://unpkg.com/@extra-map/get-all/
+[:vhs:]: https://asciinema.org/a/340125
