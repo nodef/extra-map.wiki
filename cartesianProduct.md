@@ -4,7 +4,7 @@ Lists cartesian product of maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 ```javascript
 map.cartesianProduct(xs, fn);
 // xs: maps
-// fn: map function (v)
+// fn: map function (vs, i)
 ```
 
 ```javascript
