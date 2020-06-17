@@ -1,4 +1,4 @@
-Combines entries from maps, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Appends entries from maps, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [concat], [concat$].
 
 ```javascript

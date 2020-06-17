@@ -2,9 +2,10 @@ Flattens nested map to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-map.flat(x, [dep]);
-// x:   a nested map
-// dep: maximum depth (-1)
+map.flat(x, [n], [ft]);
+// x:  a nested map
+// n:  maximum depth (-1 => all)
+// ft: test function (v, k, x)
 ```
 
 ```javascript

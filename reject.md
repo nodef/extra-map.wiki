@@ -3,10 +3,9 @@ Discards entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.reject(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
-// ths: this argument
+map.reject(x, fn);
+// x:  a map
+// fn: test function (v, k, x)
 ```
 
 ```javascript

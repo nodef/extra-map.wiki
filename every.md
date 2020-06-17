@@ -2,10 +2,9 @@ Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:
 > Similar: [some], [every].
 
 ```javascript
-map.every(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
-// ths: this argument
+map.every(x, fn);
+// x:  a map
+// fn: test function (v, k, x)
 ```
 
 ```javascript

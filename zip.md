@@ -1,10 +1,10 @@
-Combines entries from maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines matching entries from maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
 map.zip(xs, [fm], [ft], [vd]);
 // xs: maps
-// fm: map function (vs, k, null)
+// fm: map function (vs, k)
 // ft: till function (dones) (some)
 // vd: default value
 ```

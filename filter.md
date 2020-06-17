@@ -3,10 +3,9 @@ Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.filter(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
-// ths: this argument
+map.filter(x, fn);
+// x:  a map
+// fn: test function (v, k, x)
 ```
 
 ```javascript

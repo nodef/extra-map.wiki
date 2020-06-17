@@ -3,10 +3,9 @@ Finds a value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-map.find(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
-// ths: this argument
+map.find(x, fn);
+// x:  a map
+// fn: test function (v, k, x)
 ```
 
 ```javascript
