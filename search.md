@@ -3,9 +3,9 @@ Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-map.search(x, fn);
+map.search(x, ft);
 // x:  a map
-// fn: test function (v, k, x)
+// ft: test function (v, k, x)
 ```
 
 ```javascript

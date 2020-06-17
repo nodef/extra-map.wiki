@@ -2,9 +2,9 @@ Finds key of first entry passing a test. [:running:] [:vhs:] [:package:] [:moon:
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-map.scanUntil(x, fn);
+map.scanUntil(x, ft);
 // x:  a map
-// fn: test function (v, k, x)
+// ft: test function (v, k, x)
 ```
 
 ```javascript

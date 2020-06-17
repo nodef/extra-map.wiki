@@ -3,10 +3,10 @@ Gives entries present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-map.intersection(x, y, [fn]);
+map.intersection(x, y, [fc]);
 // x:  a map
 // y:  another map
-// fn: combine function (a, b)
+// fc: combine function (a, b)
 ```
 
 ```javascript

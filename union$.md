@@ -3,10 +3,10 @@ Gives entries present in any map. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-map.union$(x, y, [fn]);
+map.union$(x, y, [fc]);
 // x:  a map (updated)
 // y:  another map
-// fn: combine function (a, b)
+// fc: combine function (a, b)
 // --> x
 ```
 
