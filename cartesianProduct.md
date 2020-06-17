@@ -2,7 +2,7 @@ Lists cartesian product of maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-map.cartesianProduct(xs, fm);
+map.cartesianProduct(xs, [fm]);
 // xs: maps
 // fm: map function (vs, i)
 ```

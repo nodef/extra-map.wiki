@@ -6,6 +6,7 @@ map.max(x, [fc], [fm]);
 // x:  a map
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
+// --> [key, value]
 ```
 
 ```javascript
