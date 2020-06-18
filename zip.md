@@ -26,9 +26,6 @@ map.zip([x, y], null, array.some);
 
 map.zip([x, y], null, array.every, 0);
 // Map(3) { 'a' => [ 1, 10 ], 'b' => [ 2, 20 ], 'c' => [ 3, 0 ] } (longest)
-
-map.zip([x, y], null, array.head, 0);
-// Map(3) { 'a' => [ 1, 10 ], 'b' => [ 2, 20 ], 'c' => [ 3, 0 ] } (first)
 ```
 
 ### references
