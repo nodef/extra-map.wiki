@@ -2,8 +2,8 @@ Creates map from entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [from$], [fromLists].
 
 ```javascript
-map.from(es);
-// es: entries
+map.from$(es);
+// es: entries (updatable if map)
 ```
 
 ```javascript
@@ -28,4 +28,8 @@ x;
 
 [from]: https://github.com/nodef/extra-map/wiki/from
 [fromLists]: https://github.com/nodef/extra-map/wiki/fromLists
-[:vhs:]: https://asciinema.org/a/339012
+[from$]: https://github.com/nodef/extra-map/wiki/from$
+[:running:]: https://npm.runkit.com/@extra-map/from-update
+[:package:]: https://www.npmjs.com/package/@extra-map/from-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/from-update.min
+[:ledger:]: https://unpkg.com/@extra-map/from-update/

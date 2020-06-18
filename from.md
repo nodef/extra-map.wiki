@@ -24,4 +24,4 @@ map.from(es);
 [:ledger:]: https://unpkg.com/@extra-map/from/
 [from]: https://github.com/nodef/extra-map/wiki/from
 [fromLists]: https://github.com/nodef/extra-map/wiki/fromLists
-[:vhs:]: https://asciinema.org/a/339012
+[from$]: https://github.com/nodef/extra-map/wiki/from$
