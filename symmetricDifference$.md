@@ -46,3 +46,4 @@ map.symmetricDifference$(x, y);
 [:package:]: https://www.npmjs.com/package/@extra-map/symmetric-difference-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/symmetric-difference-update.min
 [:ledger:]: https://unpkg.com/@extra-map/symmetric-difference-update/
+[:vhs:]: https://asciinema.org/a/340664

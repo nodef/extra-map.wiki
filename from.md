@@ -25,3 +25,4 @@ map.from(es);
 [from]: https://github.com/nodef/extra-map/wiki/from
 [fromLists]: https://github.com/nodef/extra-map/wiki/fromLists
 [from$]: https://github.com/nodef/extra-map/wiki/from$
+[:vhs:]: https://asciinema.org/a/340663

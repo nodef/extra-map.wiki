@@ -33,3 +33,4 @@ x;
 [:package:]: https://www.npmjs.com/package/@extra-map/from-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/from-update.min
 [:ledger:]: https://unpkg.com/@extra-map/from-update/
+[:vhs:]: https://asciinema.org/a/340662
