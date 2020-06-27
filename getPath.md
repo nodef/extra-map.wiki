@@ -4,7 +4,7 @@ Gets value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:l
 
 ```javascript
 map.getPath(x, p);
-// x: a map
+// x: a nested map
 // p: path
 ```
 

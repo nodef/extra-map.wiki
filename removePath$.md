@@ -4,7 +4,7 @@ Deletes value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] 
 
 ```javascript
 map.removePath$(x, p);
-// x: a map (updated)
+// x: a nested map (updated)
 // p: path
 // --> x
 ```

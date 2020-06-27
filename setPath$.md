@@ -4,7 +4,7 @@ Sets value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:l
 
 ```javascript
 map.setPath$(x, p, v);
-// x: a map (updated)
+// x: a nested map (updated)
 // p: path
 // v: value
 // --> x
