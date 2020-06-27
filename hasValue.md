@@ -13,13 +13,13 @@ map.isValue(x, v, [fc], [fm]);
 const map = require('extra-map');
 
 var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
-map.isValue(x, 3);
+map.hasValue(x, 3);
 // false
 
-map.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+map.hasValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-map.isValue(x, 3, null, v => Math.abs(v));
+map.hasValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 

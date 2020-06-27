@@ -13,13 +13,13 @@ map.isEntry(x, e, [fc], [fm]);
 const map = require('extra-map');
 
 var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
-map.isEntry(x, ['c', 3]);
+map.hasEntry(x, ['c', 3]);
 // false
 
-map.isEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
+map.hasEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-map.isEntry(x, ['c', 3], null, v => Math.abs(v));
+map.hasEntry(x, ['c', 3], null, v => Math.abs(v));
 // true
 ```
 

@@ -14,17 +14,17 @@ const map = require('extra-map');
 
 var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
 var y = new Map([['b', 2], ['d', 4]]);
-map.isSubset(x, y);
+map.hasSubset(x, y);
 // true
 
 var y = new Map([['b', -2], ['d', -4]]);
-map.isSubset(x, y);
+map.hasSubset(x, y);
 // false
 
-map.isSubset(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+map.hasSubset(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-map.isSubset(x, y, null, v => Math.abs(v));
+map.hasSubset(x, y, null, v => Math.abs(v));
 // true
 ```
 
