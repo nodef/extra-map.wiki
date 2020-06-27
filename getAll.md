@@ -1,4 +1,5 @@
 Gets values at keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript

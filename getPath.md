@@ -1,0 +1,31 @@
+Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [get], [getAll], [getPath].<br>
+> Similar: [get], [set], [remove].
+
+```javascript
+map.get(x, k);
+// x: a map
+// k: key
+```
+
+```javascript
+const map = require('extra-map');
+
+var x = new Map([['a', 2], ['b', 4], ['c', 6]]);
+var y = new Map([['x', x], ['e', 10], ['f', 12]]);
+map.getPath(y, ['e']);
+// 10
+
+map.getPath(y, ['x', 'b']);
+// 4
+
+map.getPath(y, ['x', 'b', 'c']);
+// undefined
+```
+
+### references
+
+- [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
+- [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
+- [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
+

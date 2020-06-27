@@ -1,5 +1,5 @@
 Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [set], [set$].<br>
+> Alternatives: [set], [set$], [setPath$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
