@@ -11,10 +11,10 @@ map.isKey(x, k);
 const map = require('extra-map');
 
 var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
-map.hasKey(x, 'd');
+map.has(x, 'd');
 // false
 
-map.hasKey(x, 'c');
+map.has(x, 'c');
 // true
 ```
 
