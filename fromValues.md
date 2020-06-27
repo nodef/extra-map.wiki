@@ -9,9 +9,12 @@ map.fromLists(ls);
 ```javascript
 const map = require('extra-map');
 
-var ls = [['a', 'b', 'c'], [1, 2, 3]];
-map.fromLists(ls);
-// Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
+var vs = [1, 2, 3, 4];
+map.fromValues(vs);
+// Map(4) { 1 => 1, 2 => 2, 3 => 3, 4 => 4 }
+
+map.fromValues(vs, v => v % 2);
+// Map(2) { 1 => 3, 0 => 4 }
 ```
 
 ### references
