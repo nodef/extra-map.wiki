@@ -16,7 +16,7 @@ map.fromLists(ls);
 
 ### references
 
-- [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
+- [Array.prototype.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 
 [:running:]: https://npm.runkit.com/@extra-map/from-lists
 [:package:]: https://www.npmjs.com/package/@extra-map/from-lists
