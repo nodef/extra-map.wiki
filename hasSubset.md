@@ -3,7 +3,7 @@ Checks if map has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subset], [subsets], [hasSubset].
 
 ```javascript
-map.isSubset(x, y, [fc], [fm]);
+map.hasSubset(x, y, [fc], [fm]);
 // x:  a map
 // y:  subset?
 // fc: compare function (a, b)
@@ -34,3 +34,15 @@ map.hasSubset(x, y, null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
+[has]: https://github.com/nodef/extra-map/wiki/has
+[hasValue]: https://github.com/nodef/extra-map/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-map/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-map/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
+[subset]: https://github.com/nodef/extra-map/wiki/subset
+[subsets]: https://github.com/nodef/extra-map/wiki/subsets
+[:running:]: https://npm.runkit.com/@extra-map/has-subset
+[:vhs:]: https://asciinema.org/a/343626
+[:package:]: https://www.npmjs.com/package/@extra-map/has-subset
+[:moon:]: https://www.npmjs.com/package/@extra-map/has-subset.min
+[:ledger:]: https://unpkg.com/@extra-map/has-subset/

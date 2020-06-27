@@ -38,3 +38,7 @@ map.hasPath(y, ['x', 'b', 'c']);
 [:package:]: https://www.npmjs.com/package/@extra-map/has-path
 [:moon:]: https://www.npmjs.com/package/@extra-map/has-path.min
 [:ledger:]: https://unpkg.com/@extra-map/has-path/
+[has]: https://github.com/nodef/extra-map/wiki/has
+[hasValue]: https://github.com/nodef/extra-map/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-map/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-map/wiki/hasSubset

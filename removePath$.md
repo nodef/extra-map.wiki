@@ -43,3 +43,6 @@ map.removePath$(y, ['x', 'b', 'c']);
 [:package:]: https://www.npmjs.com/package/@extra-map/remove-path-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/remove-path-update.min
 [:ledger:]: https://unpkg.com/@extra-map/remove-path-update/
+[hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
+[getPath]: https://github.com/nodef/extra-map/wiki/getPath
+[setPath$]: https://github.com/nodef/extra-map/wiki/setPath$

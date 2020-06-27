@@ -3,7 +3,7 @@ Checks if map has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [has].
 
 ```javascript
-map.isKey(x, k);
+map.has(x, k);
 // x: a map
 // k: key?
 ```
@@ -24,3 +24,15 @@ map.has(x, 'c');
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
+[has]: https://github.com/nodef/extra-map/wiki/has
+[hasValue]: https://github.com/nodef/extra-map/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-map/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-map/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
+[key]: https://github.com/nodef/extra-map/wiki/key
+[keys]: https://github.com/nodef/extra-map/wiki/keys
+[:running:]: https://npm.runkit.com/@extra-map/has
+[:vhs:]: https://asciinema.org/a/343624
+[:package:]: https://www.npmjs.com/package/@extra-map/has
+[:moon:]: https://www.npmjs.com/package/@extra-map/has.min
+[:ledger:]: https://unpkg.com/@extra-map/has/

@@ -60,3 +60,6 @@ map.setPath$(y, ['x', 'b', 'c'], 60);
 [:package:]: https://www.npmjs.com/package/@extra-map/set-path-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/set-path-update.min
 [:ledger:]: https://unpkg.com/@extra-map/set-path-update/
+[hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
+[getPath]: https://github.com/nodef/extra-map/wiki/getPath
+[removePath$]: https://github.com/nodef/extra-map/wiki/removePath$

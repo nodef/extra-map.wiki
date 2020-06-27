@@ -40,3 +40,6 @@ map.getPath(y, ['x', 'b', 'c']);
 [:package:]: https://www.npmjs.com/package/@extra-map/get-path
 [:moon:]: https://www.npmjs.com/package/@extra-map/get-path.min
 [:ledger:]: https://unpkg.com/@extra-map/get-path/
+[hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
+[setPath$]: https://github.com/nodef/extra-map/wiki/setPath$
+[removePath$]: https://github.com/nodef/extra-map/wiki/removePath$
