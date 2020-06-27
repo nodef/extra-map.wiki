@@ -27,3 +27,5 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 [keys]: https://github.com/nodef/extra-map/wiki/keys
 [has]: https://github.com/nodef/extra-map/wiki/has
 [:vhs:]: https://asciinema.org/a/339029
+[values]: https://github.com/nodef/extra-map/wiki/values
+[entries]: https://github.com/nodef/extra-map/wiki/entries
