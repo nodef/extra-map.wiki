@@ -1,8 +1,8 @@
-Gets value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if nested map has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].
 
 ```javascript
-map.getPath(x, p);
+map.hasPath(x, p);
 // x: a nested map
 // p: path
 ```
@@ -28,3 +28,12 @@ map.hasPath(y, ['x', 'b', 'c']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
+[hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
+[getPath]: https://github.com/nodef/extra-map/wiki/getPath
+[setPath$]: https://github.com/nodef/extra-map/wiki/setPath$
+[removePath$]: https://github.com/nodef/extra-map/wiki/removePath$
+[:running:]: https://npm.runkit.com/@extra-map/has-path
+[:vhs:]: https://asciinema.org/a/343622
+[:package:]: https://www.npmjs.com/package/@extra-map/has-path
+[:moon:]: https://www.npmjs.com/package/@extra-map/has-path.min
+[:ledger:]: https://unpkg.com/@extra-map/has-path/
