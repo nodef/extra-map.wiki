@@ -28,11 +28,3 @@ map.hasEntry(x, ['c', 3], null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-map/is-entry
-[:package:]: https://www.npmjs.com/package/@extra-map/is-entry
-[:moon:]: https://www.npmjs.com/package/@extra-map/is-entry.min
-[:ledger:]: https://unpkg.com/@extra-map/is-entry/
-[entry]: https://github.com/nodef/extra-map/wiki/entry
-[entries]: https://github.com/nodef/extra-map/wiki/entries
-[isEntry]: https://github.com/nodef/extra-map/wiki/isEntry
-[:vhs:]: https://asciinema.org/a/339022

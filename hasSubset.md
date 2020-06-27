@@ -33,11 +33,3 @@ map.hasSubset(x, y, null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[subset]: https://github.com/nodef/extra-map/wiki/subset
-[subsets]: https://github.com/nodef/extra-map/wiki/subsets
-[isSubset]: https://github.com/nodef/extra-map/wiki/isSubset
-[:running:]: https://npm.runkit.com/@extra-map/is-subset
-[:vhs:]: https://asciinema.org/a/341107
-[:package:]: https://www.npmjs.com/package/@extra-map/is-subset
-[:moon:]: https://www.npmjs.com/package/@extra-map/is-subset.min
-[:ledger:]: https://unpkg.com/@extra-map/is-subset/
