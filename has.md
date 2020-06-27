@@ -1,5 +1,5 @@
 Checks if map has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [key], [keys], [isKey].
+> Similar: [key], [keys], [has].
 
 ```javascript
 map.isKey(x, k);

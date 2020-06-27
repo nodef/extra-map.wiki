@@ -1,5 +1,5 @@
 Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue].
+> Similar: [value], [values], [hasValue].
 
 ```javascript
 map.isValue(x, v, [fc], [fm]);
