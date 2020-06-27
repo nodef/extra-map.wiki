@@ -1,11 +1,11 @@
-Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Sets value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [set], [set$], [setPath$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
-map.set$(x, k, v);
+map.setPath$(x, p, v);
 // x: a map (updated)
-// k: key
+// p: path
 // v: value
 // --> x
 ```
@@ -49,3 +49,13 @@ map.setPath$(y, ['x', 'b', 'c'], 60);
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
+[set]: https://github.com/nodef/extra-map/wiki/set
+[set$]: https://github.com/nodef/extra-map/wiki/set$
+[setPath$]: https://github.com/nodef/extra-map/wiki/setPath$
+[get]: https://github.com/nodef/extra-map/wiki/get
+[remove]: https://github.com/nodef/extra-map/wiki/remove
+[:running:]: https://npm.runkit.com/@extra-map/set-path-update
+[:vhs:]: https://asciinema.org/a/343621
+[:package:]: https://www.npmjs.com/package/@extra-map/set-path-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/set-path-update.min
+[:ledger:]: https://unpkg.com/@extra-map/set-path-update/

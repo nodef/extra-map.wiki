@@ -1,11 +1,11 @@
-Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
-map.get(x, k);
+map.getPath(x, p);
 // x: a map
-// k: key
+// p: path
 ```
 
 ```javascript
@@ -29,3 +29,13 @@ map.getPath(y, ['x', 'b', 'c']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
+[get]: https://github.com/nodef/extra-map/wiki/get
+[getAll]: https://github.com/nodef/extra-map/wiki/getAll
+[getPath]: https://github.com/nodef/extra-map/wiki/getPath
+[set]: https://github.com/nodef/extra-map/wiki/set
+[remove]: https://github.com/nodef/extra-map/wiki/remove
+[:running:]: https://npm.runkit.com/@extra-map/get-path
+[:vhs:]: https://asciinema.org/a/343619
+[:package:]: https://www.npmjs.com/package/@extra-map/get-path
+[:moon:]: https://www.npmjs.com/package/@extra-map/get-path.min
+[:ledger:]: https://unpkg.com/@extra-map/get-path/

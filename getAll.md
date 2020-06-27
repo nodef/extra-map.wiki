@@ -33,3 +33,5 @@ map.getAll(x, ['e']);
 [:moon:]: https://www.npmjs.com/package/@extra-map/get-all.min
 [:ledger:]: https://unpkg.com/@extra-map/get-all/
 [:vhs:]: https://asciinema.org/a/340125
+[getAll]: https://github.com/nodef/extra-map/wiki/getAll
+[getPath]: https://github.com/nodef/extra-map/wiki/getPath
