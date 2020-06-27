@@ -1,5 +1,5 @@
 Creates map from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [from], [fromLists].
+> Alternatives: [from], [from$], [fromLists], [fromValues].
 
 ```javascript
 map.fromLists(ls);
