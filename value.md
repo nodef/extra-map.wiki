@@ -1,5 +1,5 @@
 Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue].
+> Similar: [value], [values], [hasValue].
 
 ```javascript
 map.value(x, [r]);
@@ -28,5 +28,5 @@ map.value(x, 0.5);
 [:ledger:]: https://unpkg.com/@extra-map/value/
 [value]: https://github.com/nodef/extra-map/wiki/value
 [values]: https://github.com/nodef/extra-map/wiki/values
-[isValue]: https://github.com/nodef/extra-map/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-map/wiki/hasValue
 [:vhs:]: https://asciinema.org/a/339068

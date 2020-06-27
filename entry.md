@@ -1,5 +1,5 @@
 Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [entry], [entries], [isEntry].
+> Similar: [entry], [entries], [hasEntry].
 
 ```javascript
 map.entry(x, [r]);
@@ -28,5 +28,5 @@ map.entry(x, 0.5);
 [:ledger:]: https://unpkg.com/@extra-map/entry/
 [entry]: https://github.com/nodef/extra-map/wiki/entry
 [entries]: https://github.com/nodef/extra-map/wiki/entries
-[isEntry]: https://github.com/nodef/extra-map/wiki/isEntry
+[hasEntry]: https://github.com/nodef/extra-map/wiki/hasEntry
 [:vhs:]: https://asciinema.org/a/338999

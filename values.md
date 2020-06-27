@@ -1,5 +1,6 @@
 Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue].
+> Similar: [value], [values], [hasValue].<br>
+> Similar: [keys], [values], [entries].
 
 ```javascript
 map.values(x);
@@ -24,5 +25,5 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 [:ledger:]: https://unpkg.com/@extra-map/values/
 [value]: https://github.com/nodef/extra-map/wiki/value
 [values]: https://github.com/nodef/extra-map/wiki/values
-[isValue]: https://github.com/nodef/extra-map/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-map/wiki/hasValue
 [:vhs:]: https://asciinema.org/a/339070
