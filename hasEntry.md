@@ -1,4 +1,5 @@
 Checks if map has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [entry], [entries], [hasEntry].
 
 ```javascript

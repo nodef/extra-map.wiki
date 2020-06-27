@@ -1,5 +1,6 @@
 Deletes value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [remove], [remove$], [removePath$].<br>
+> Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
