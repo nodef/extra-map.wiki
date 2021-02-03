@@ -1,4 +1,12 @@
-Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key of first entry not passing a test.
+[:package:](https://www.npmjs.com/package/@extra-map/scan-while)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/scan-while)
+[:vhs:](https://asciinema.org/a/339046)
+[:moon:](https://www.npmjs.com/package/@extra-map/scan-while.min)
+[:scroll:](https://unpkg.com/@extra-map/scan-while/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [scanWhile], [scanUntil].
 
@@ -33,8 +41,3 @@ map.scanWhile(x, v => v % 8 !== 0);
 
 [scanWhile]: https://github.com/nodef/extra-map/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-map/wiki/scanUntil
-[:running:]: https://npm.runkit.com/@extra-map/scan-while
-[:package:]: https://www.npmjs.com/package/@extra-map/scan-while
-[:moon:]: https://www.npmjs.com/package/@extra-map/scan-while.min
-[:ledger:]: https://unpkg.com/@extra-map/scan-while/
-[:vhs:]: https://asciinema.org/a/339046

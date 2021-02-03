@@ -1,4 +1,12 @@
-Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if all values satisfy a test.
+[:package:](https://www.npmjs.com/package/@extra-map/every)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/every)
+[:vhs:](https://asciinema.org/a/339000)
+[:moon:](https://www.npmjs.com/package/@extra-map/every.min)
+[:scroll:](https://unpkg.com/@extra-map/every/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Similar: [some], [every].
 
@@ -32,10 +40,5 @@ map.every(x, v => v > -10);
 - [Array.every: sugarjs](https://sugarjs.com/docs/#/Array/every)
 - [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
 
-[:running:]: https://npm.runkit.com/@extra-map/every
-[:package:]: https://www.npmjs.com/package/@extra-map/every
-[:moon:]: https://www.npmjs.com/package/@extra-map/every.min
-[:ledger:]: https://unpkg.com/@extra-map/every/
 [some]: https://github.com/nodef/extra-map/wiki/some
 [every]: https://github.com/nodef/extra-map/wiki/every
-[:vhs:]: https://asciinema.org/a/339000

@@ -1,4 +1,12 @@
-Removes first n entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes first n entries.
+[:package:](https://www.npmjs.com/package/@extra-map/drop)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/drop)
+[:vhs:](https://asciinema.org/a/338997)
+[:moon:](https://www.npmjs.com/package/@extra-map/drop.min)
+[:scroll:](https://unpkg.com/@extra-map/drop/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [drop], [drop$].<br>
 > Similar: [take], [drop].
@@ -32,11 +40,6 @@ map.drop(x, 3);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [_.drop: lodash](https://lodash.com/docs/4.17.15#drop)
 
-[:running:]: https://npm.runkit.com/@extra-map/drop
-[:package:]: https://www.npmjs.com/package/@extra-map/drop
-[:moon:]: https://www.npmjs.com/package/@extra-map/drop.min
-[:ledger:]: https://unpkg.com/@extra-map/drop/
 [drop]: https://github.com/nodef/extra-map/wiki/drop
 [drop$]: https://github.com/nodef/extra-map/wiki/drop$
 [take]: https://github.com/nodef/extra-map/wiki/take
-[:vhs:]: https://asciinema.org/a/338997

@@ -1,4 +1,12 @@
-Checks if map has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map has a subset.
+[:package:](https://www.npmjs.com/package/@extra-map/has-subset)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/has-subset)
+[:vhs:](https://asciinema.org/a/343626)
+[:moon:](https://www.npmjs.com/package/@extra-map/has-subset.min)
+[:scroll:](https://unpkg.com/@extra-map/has-subset/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [subset], [subsets], [hasSubset].
@@ -48,8 +56,3 @@ map.hasSubset(x, y, null, v => Math.abs(v));
 [hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
 [subset]: https://github.com/nodef/extra-map/wiki/subset
 [subsets]: https://github.com/nodef/extra-map/wiki/subsets
-[:running:]: https://npm.runkit.com/@extra-map/has-subset
-[:vhs:]: https://asciinema.org/a/343626
-[:package:]: https://www.npmjs.com/package/@extra-map/has-subset
-[:moon:]: https://www.npmjs.com/package/@extra-map/has-subset.min
-[:ledger:]: https://unpkg.com/@extra-map/has-subset/

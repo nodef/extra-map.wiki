@@ -1,4 +1,12 @@
-Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary value.
+[:package:](https://www.npmjs.com/package/@extra-map/value)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/value)
+[:vhs:](https://asciinema.org/a/339068)
+[:moon:](https://www.npmjs.com/package/@extra-map/value.min)
+[:scroll:](https://unpkg.com/@extra-map/value/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Similar: [value], [values], [hasValue].
 
@@ -29,11 +37,6 @@ map.value(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:running:]: https://npm.runkit.com/@extra-map/value
-[:package:]: https://www.npmjs.com/package/@extra-map/value
-[:moon:]: https://www.npmjs.com/package/@extra-map/value.min
-[:ledger:]: https://unpkg.com/@extra-map/value/
 [value]: https://github.com/nodef/extra-map/wiki/value
 [values]: https://github.com/nodef/extra-map/wiki/values
 [hasValue]: https://github.com/nodef/extra-map/wiki/hasValue
-[:vhs:]: https://asciinema.org/a/339068

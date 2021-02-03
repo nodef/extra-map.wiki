@@ -1,4 +1,12 @@
-Gets values at keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets values at keys.
+[:package:](https://www.npmjs.com/package/@extra-map/get-all)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/get-all)
+[:vhs:](https://asciinema.org/a/340125)
+[:moon:](https://www.npmjs.com/package/@extra-map/get-all.min)
+[:scroll:](https://unpkg.com/@extra-map/get-all/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [get], [set], [remove].
@@ -35,10 +43,5 @@ map.getAll(x, ["e"]);
 [get]: https://github.com/nodef/extra-map/wiki/get
 [set]: https://github.com/nodef/extra-map/wiki/set
 [remove]: https://github.com/nodef/extra-map/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-map/get-all
-[:package:]: https://www.npmjs.com/package/@extra-map/get-all
-[:moon:]: https://www.npmjs.com/package/@extra-map/get-all.min
-[:ledger:]: https://unpkg.com/@extra-map/get-all/
-[:vhs:]: https://asciinema.org/a/340125
 [getAll]: https://github.com/nodef/extra-map/wiki/getAll
 [getPath]: https://github.com/nodef/extra-map/wiki/getPath

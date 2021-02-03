@@ -1,4 +1,12 @@
-Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Segregates values by test result.
+[:package:](https://www.npmjs.com/package/@extra-map/partition)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/partition)
+[:vhs:](https://asciinema.org/a/339035)
+[:moon:](https://www.npmjs.com/package/@extra-map/partition.min)
+[:scroll:](https://unpkg.com/@extra-map/partition/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [partition], [partitionAs].
 
@@ -8,7 +16,7 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 map.partition(x, ft);
 // x:  a map
 // ft: test function (v, k, x)
-// --> [satisfies, doesnt]
+// → [satisfies, doesnt]
 ```
 
 ```javascript
@@ -34,10 +42,5 @@ map.partition(x, v => v % 2 == 1);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[:running:]: https://npm.runkit.com/@extra-map/partition
-[:package:]: https://www.npmjs.com/package/@extra-map/partition
-[:moon:]: https://www.npmjs.com/package/@extra-map/partition.min
-[:ledger:]: https://unpkg.com/@extra-map/partition/
 [partition]: https://github.com/nodef/extra-map/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
-[:vhs:]: https://asciinema.org/a/339035

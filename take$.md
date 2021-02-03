@@ -1,4 +1,12 @@
-Keeps first n entries only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps first n entries only.
+[:package:](https://www.npmjs.com/package/@extra-map/take-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/take-update)
+[:vhs:](https://asciinema.org/a/339063)
+[:moon:](https://www.npmjs.com/package/@extra-map/take-update.min)
+[:scroll:](https://unpkg.com/@extra-map/take-update/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [take], [take$].<br>
 > Similar: [take], [drop].
@@ -9,7 +17,7 @@ Keeps first n entries only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 map.take$(x, [n]);
 // x: a map (updated)
 // n: number of entries (1)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -38,11 +46,6 @@ map.take$(x, 3);
 - [_.take: lodash](https://lodash.com/docs/4.17.15#take)
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
-[:running:]: https://npm.runkit.com/@extra-map/take-update
-[:package:]: https://www.npmjs.com/package/@extra-map/take-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/take-update.min
-[:ledger:]: https://unpkg.com/@extra-map/take-update/
 [take]: https://github.com/nodef/extra-map/wiki/take
 [take$]: https://github.com/nodef/extra-map/wiki/take$
 [drop]: https://github.com/nodef/extra-map/wiki/drop
-[:vhs:]: https://asciinema.org/a/339063

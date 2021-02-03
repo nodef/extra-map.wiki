@@ -1,4 +1,12 @@
-Picks an arbitrary key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary key.
+[:package:](https://www.npmjs.com/package/@extra-map/key)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/key)
+[:vhs:](https://asciinema.org/a/339028)
+[:moon:](https://www.npmjs.com/package/@extra-map/key.min)
+[:scroll:](https://unpkg.com/@extra-map/key/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Similar: [key], [keys], [has].
 
@@ -29,11 +37,6 @@ map.key(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:running:]: https://npm.runkit.com/@extra-map/key
-[:package:]: https://www.npmjs.com/package/@extra-map/key
-[:moon:]: https://www.npmjs.com/package/@extra-map/key.min
-[:ledger:]: https://unpkg.com/@extra-map/key/
 [key]: https://github.com/nodef/extra-map/wiki/key
 [keys]: https://github.com/nodef/extra-map/wiki/keys
 [has]: https://github.com/nodef/extra-map/wiki/has
-[:vhs:]: https://asciinema.org/a/339028

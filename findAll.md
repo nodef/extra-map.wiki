@@ -1,4 +1,12 @@
-Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds values passing a test.
+[:package:](https://www.npmjs.com/package/@extra-map/find-all)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/find-all)
+[:vhs:](https://asciinema.org/a/339008)
+[:moon:](https://www.npmjs.com/package/@extra-map/find-all.min)
+[:scroll:](https://unpkg.com/@extra-map/find-all/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
@@ -32,12 +40,7 @@ map.findAll(x, v => v % 8 === 0);
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
 
-[:running:]: https://npm.runkit.com/@extra-map/find-all
-[:package:]: https://www.npmjs.com/package/@extra-map/find-all
-[:moon:]: https://www.npmjs.com/package/@extra-map/find-all.min
-[:ledger:]: https://unpkg.com/@extra-map/find-all/
 [find]: https://github.com/nodef/extra-map/wiki/find
 [findAll]: https://github.com/nodef/extra-map/wiki/findAll
 [search]: https://github.com/nodef/extra-map/wiki/search
 [searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
-[:vhs:]: https://asciinema.org/a/339008

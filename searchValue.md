@@ -1,4 +1,12 @@
-Finds key with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key with given value.
+[:package:](https://www.npmjs.com/package/@extra-map/search-value)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/search-value)
+[:vhs:](https://asciinema.org/a/339049)
+[:moon:](https://www.npmjs.com/package/@extra-map/search-value.min)
+[:scroll:](https://unpkg.com/@extra-map/search-value/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [searchValue], [searchValueAll].<br>
 > Similar: [search], [searchValue].
@@ -37,11 +45,6 @@ map.searchValue(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-map/search-value
-[:package:]: https://www.npmjs.com/package/@extra-map/search-value
-[:moon:]: https://www.npmjs.com/package/@extra-map/search-value.min
-[:ledger:]: https://unpkg.com/@extra-map/search-value/
 [searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
 [searchValueAll]: https://github.com/nodef/extra-map/wiki/searchValueAll
 [search]: https://github.com/nodef/extra-map/wiki/search
-[:vhs:]: https://asciinema.org/a/339049

@@ -1,4 +1,12 @@
-Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps entries which pass a test.
+[:package:](https://www.npmjs.com/package/@extra-map/filter)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/filter)
+[:vhs:](https://asciinema.org/a/339003)
+[:moon:](https://www.npmjs.com/package/@extra-map/filter.min)
+[:scroll:](https://unpkg.com/@extra-map/filter/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -43,10 +51,6 @@ map.filter(x, v => v % 2 === 0);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-map/filter
-[:package:]: https://www.npmjs.com/package/@extra-map/filter
-[:moon:]: https://www.npmjs.com/package/@extra-map/filter.min
-[:ledger:]: https://unpkg.com/@extra-map/filter/
 [filter]: https://github.com/nodef/extra-map/wiki/filter
 [filter$]: https://github.com/nodef/extra-map/wiki/filter$
 [map]: https://github.com/nodef/extra-map/wiki/map
@@ -54,4 +58,3 @@ map.filter(x, v => v % 2 === 0);
 [filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/339003

@@ -1,4 +1,12 @@
-Checks if nested map has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if nested map has a path.
+[:package:](https://www.npmjs.com/package/@extra-map/has-path)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/has-path)
+[:vhs:](https://asciinema.org/a/343622)
+[:moon:](https://www.npmjs.com/package/@extra-map/has-path.min)
+[:scroll:](https://unpkg.com/@extra-map/has-path/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].
@@ -40,11 +48,6 @@ map.hasPath(y, ["x", "b", "c"]);
 [getPath]: https://github.com/nodef/extra-map/wiki/getPath
 [setPath$]: https://github.com/nodef/extra-map/wiki/setPath$
 [removePath$]: https://github.com/nodef/extra-map/wiki/removePath$
-[:running:]: https://npm.runkit.com/@extra-map/has-path
-[:vhs:]: https://asciinema.org/a/343622
-[:package:]: https://www.npmjs.com/package/@extra-map/has-path
-[:moon:]: https://www.npmjs.com/package/@extra-map/has-path.min
-[:ledger:]: https://unpkg.com/@extra-map/has-path/
 [has]: https://github.com/nodef/extra-map/wiki/has
 [hasValue]: https://github.com/nodef/extra-map/wiki/hasValue
 [hasEntry]: https://github.com/nodef/extra-map/wiki/hasEntry

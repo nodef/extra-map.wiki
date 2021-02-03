@@ -1,4 +1,12 @@
-Deletes value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Deletes value at path in a nested map.
+[:package:](https://www.npmjs.com/package/@extra-map/remove-path-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/remove-path-update)
+[:vhs:](https://asciinema.org/a/343620)
+[:moon:](https://www.npmjs.com/package/@extra-map/remove-path-update.min)
+[:scroll:](https://unpkg.com/@extra-map/remove-path-update/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [remove], [remove$], [removePath$].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
@@ -10,7 +18,7 @@ Deletes value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] 
 map.removePath$(x, p);
 // x: a nested map (updated)
 // p: path
-// --> x
+// → x
 ```
 
 ```javascript
@@ -45,11 +53,6 @@ map.removePath$(y, ["x", "b", "c"]);
 [removePath$]: https://github.com/nodef/extra-map/wiki/removePath$
 [get]: https://github.com/nodef/extra-map/wiki/get
 [set]: https://github.com/nodef/extra-map/wiki/set
-[:running:]: https://npm.runkit.com/@extra-map/remove-path-update
-[:vhs:]: https://asciinema.org/a/343620
-[:package:]: https://www.npmjs.com/package/@extra-map/remove-path-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/remove-path-update.min
-[:ledger:]: https://unpkg.com/@extra-map/remove-path-update/
 [hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
 [getPath]: https://github.com/nodef/extra-map/wiki/getPath
 [setPath$]: https://github.com/nodef/extra-map/wiki/setPath$

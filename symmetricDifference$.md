@@ -1,4 +1,12 @@
-Gives entries not present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries not present in both maps.
+[:package:](https://www.npmjs.com/package/@extra-map/symmetric-difference-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/symmetric-difference-update)
+[:vhs:](https://asciinema.org/a/340664)
+[:moon:](https://www.npmjs.com/package/@extra-map/symmetric-difference-update.min)
+[:scroll:](https://unpkg.com/@extra-map/symmetric-difference-update/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [symmetricDifference], [symmetricDifference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -9,7 +17,7 @@ Gives entries not present in both maps. [:running:] [:vhs:] [:package:] [:moon:]
 map.symmetricDifference$(x, y);
 // x: a map (updated)
 // y: another map
-// --> x
+// → x
 ```
 
 ```javascript
@@ -49,8 +57,3 @@ map.symmetricDifference$(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [symmetricDifference$]: https://github.com/nodef/extra-map/wiki/symmetricDifference$
-[:running:]: https://npm.runkit.com/@extra-map/symmetric-difference-update
-[:package:]: https://www.npmjs.com/package/@extra-map/symmetric-difference-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/symmetric-difference-update.min
-[:ledger:]: https://unpkg.com/@extra-map/symmetric-difference-update/
-[:vhs:]: https://asciinema.org/a/340664

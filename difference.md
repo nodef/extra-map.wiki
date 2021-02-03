@@ -1,4 +1,12 @@
-Gives entries of map not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries of map not present in another.
+[:package:](https://www.npmjs.com/package/@extra-map/difference)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/difference)
+[:vhs:](https://asciinema.org/a/338995)
+[:moon:](https://www.npmjs.com/package/@extra-map/difference.min)
+[:scroll:](https://unpkg.com/@extra-map/difference/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -38,14 +46,9 @@ map.difference(x, y);
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
-[:running:]: https://npm.runkit.com/@extra-map/difference
-[:package:]: https://www.npmjs.com/package/@extra-map/difference
-[:moon:]: https://www.npmjs.com/package/@extra-map/difference.min
-[:ledger:]: https://unpkg.com/@extra-map/difference/
 [union]: https://github.com/nodef/extra-map/wiki/union
 [intersection]: https://github.com/nodef/extra-map/wiki/intersection
 [difference]: https://github.com/nodef/extra-map/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [difference$]: https://github.com/nodef/extra-map/wiki/difference$
-[:vhs:]: https://asciinema.org/a/338995

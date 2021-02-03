@@ -1,4 +1,12 @@
-Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key of an entry passing a test.
+[:package:](https://www.npmjs.com/package/@extra-map/search)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/search)
+[:vhs:](https://asciinema.org/a/339047)
+[:moon:](https://www.npmjs.com/package/@extra-map/search.min)
+[:scroll:](https://unpkg.com/@extra-map/search/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [search], [searchAll].<br>
 > Similar: [find], [search], [searchValue].
@@ -32,12 +40,7 @@ map.search(x, v => v === 4);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-map/search
-[:package:]: https://www.npmjs.com/package/@extra-map/search
-[:moon:]: https://www.npmjs.com/package/@extra-map/search.min
-[:ledger:]: https://unpkg.com/@extra-map/search/
 [search]: https://github.com/nodef/extra-map/wiki/search
 [searchAll]: https://github.com/nodef/extra-map/wiki/searchAll
 [searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
 [find]: https://github.com/nodef/extra-map/wiki/find
-[:vhs:]: https://asciinema.org/a/339047

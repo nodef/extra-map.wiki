@@ -1,4 +1,12 @@
-Breaks map into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks map into chunks of given size.
+[:package:](https://www.npmjs.com/package/@extra-map/chunk)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/chunk)
+[:vhs:](https://asciinema.org/a/338988)
+[:moon:](https://www.npmjs.com/package/@extra-map/chunk.min)
+[:scroll:](https://unpkg.com/@extra-map/chunk/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 <br>
 
@@ -56,9 +64,3 @@ map.chunk(x, 4, 3);
 - [chunk: @ryancole](https://www.npmjs.com/package/chunk)
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
-
-[:running:]: https://npm.runkit.com/@extra-map/chunk
-[:package:]: https://www.npmjs.com/package/@extra-map/chunk
-[:moon:]: https://www.npmjs.com/package/@extra-map/chunk.min
-[:ledger:]: https://unpkg.com/@extra-map/chunk/
-[:vhs:]: https://asciinema.org/a/338988

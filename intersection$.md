@@ -1,4 +1,12 @@
-Gives entries present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries present in both maps.
+[:package:](https://www.npmjs.com/package/@extra-map/intersection-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/intersection-update)
+[:vhs:](https://asciinema.org/a/339016)
+[:moon:](https://www.npmjs.com/package/@extra-map/intersection-update.min)
+[:scroll:](https://unpkg.com/@extra-map/intersection-update/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -10,7 +18,7 @@ map.intersection$(x, y, [fc]);
 // x:  a map (updated)
 // y:  another map
 // fc: combine function (a, b)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -47,9 +55,4 @@ map.intersection$(x, y, (a, b) => b);
 [difference]: https://github.com/nodef/extra-map/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-map/intersection-update
-[:package:]: https://www.npmjs.com/package/@extra-map/intersection-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/intersection-update.min
-[:ledger:]: https://unpkg.com/@extra-map/intersection-update/
 [intersection$]: https://github.com/nodef/extra-map/wiki/intersection$
-[:vhs:]: https://asciinema.org/a/339016

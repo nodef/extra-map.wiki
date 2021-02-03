@@ -1,4 +1,12 @@
-Finds key of first entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds key of first entry passing a test.
+[:package:](https://www.npmjs.com/package/@extra-map/scan-until)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/scan-until)
+[:vhs:](https://asciinema.org/a/339045)
+[:moon:](https://www.npmjs.com/package/@extra-map/scan-until.min)
+[:scroll:](https://unpkg.com/@extra-map/scan-until/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [scanWhile], [scanUntil].
 
@@ -33,8 +41,3 @@ map.scanUntil(x, v => v % 8 === 0);
 
 [scanWhile]: https://github.com/nodef/extra-map/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-map/wiki/scanUntil
-[:running:]: https://npm.runkit.com/@extra-map/scan-until
-[:package:]: https://www.npmjs.com/package/@extra-map/scan-until
-[:moon:]: https://www.npmjs.com/package/@extra-map/scan-until.min
-[:ledger:]: https://unpkg.com/@extra-map/scan-until/
-[:vhs:]: https://asciinema.org/a/339045

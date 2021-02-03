@@ -1,4 +1,12 @@
-Sets value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Sets value at path in a nested map.
+[:package:](https://www.npmjs.com/package/@extra-map/set-path-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/set-path-update)
+[:vhs:](https://asciinema.org/a/343621)
+[:moon:](https://www.npmjs.com/package/@extra-map/set-path-update.min)
+[:scroll:](https://unpkg.com/@extra-map/set-path-update/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [set], [set$], [setPath$].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
@@ -11,7 +19,7 @@ map.setPath$(x, p, v);
 // x: a nested map (updated)
 // p: path
 // v: value
-// --> x
+// → x
 ```
 
 ```javascript
@@ -62,11 +70,6 @@ map.setPath$(y, ["x", "b", "c"], 60);
 [setPath$]: https://github.com/nodef/extra-map/wiki/setPath$
 [get]: https://github.com/nodef/extra-map/wiki/get
 [remove]: https://github.com/nodef/extra-map/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-map/set-path-update
-[:vhs:]: https://asciinema.org/a/343621
-[:package:]: https://www.npmjs.com/package/@extra-map/set-path-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/set-path-update.min
-[:ledger:]: https://unpkg.com/@extra-map/set-path-update/
 [hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
 [getPath]: https://github.com/nodef/extra-map/wiki/getPath
 [removePath$]: https://github.com/nodef/extra-map/wiki/removePath$

@@ -1,4 +1,12 @@
-Checks if map has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map has a key.
+[:package:](https://www.npmjs.com/package/@extra-map/has)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/has)
+[:vhs:](https://asciinema.org/a/343624)
+[:moon:](https://www.npmjs.com/package/@extra-map/has.min)
+[:scroll:](https://unpkg.com/@extra-map/has/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [key], [keys], [has].
@@ -38,8 +46,3 @@ map.has(x, "c");
 [hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
 [key]: https://github.com/nodef/extra-map/wiki/key
 [keys]: https://github.com/nodef/extra-map/wiki/keys
-[:running:]: https://npm.runkit.com/@extra-map/has
-[:vhs:]: https://asciinema.org/a/343624
-[:package:]: https://www.npmjs.com/package/@extra-map/has
-[:moon:]: https://www.npmjs.com/package/@extra-map/has.min
-[:ledger:]: https://unpkg.com/@extra-map/has/

@@ -1,4 +1,12 @@
-Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Segregates values by similarity.
+[:package:](https://www.npmjs.com/package/@extra-map/partition-as)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/partition-as)
+[:vhs:](https://asciinema.org/a/339036)
+[:moon:](https://www.npmjs.com/package/@extra-map/partition-as.min)
+[:scroll:](https://unpkg.com/@extra-map/partition-as/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [partition], [partitionAs].
 
@@ -37,10 +45,5 @@ map.partitionAs(x, v => v % 3);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[:running:]: https://npm.runkit.com/@extra-map/partition-as
-[:package:]: https://www.npmjs.com/package/@extra-map/partition-as
-[:moon:]: https://www.npmjs.com/package/@extra-map/partition-as.min
-[:ledger:]: https://unpkg.com/@extra-map/partition-as/
 [partition]: https://github.com/nodef/extra-map/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
-[:vhs:]: https://asciinema.org/a/339036

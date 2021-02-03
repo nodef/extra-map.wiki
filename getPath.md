@@ -1,4 +1,12 @@
-Gets value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets value at path in a nested map.
+[:package:](https://www.npmjs.com/package/@extra-map/get-path)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/get-path)
+[:vhs:](https://asciinema.org/a/343619)
+[:moon:](https://www.npmjs.com/package/@extra-map/get-path.min)
+[:scroll:](https://unpkg.com/@extra-map/get-path/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
@@ -42,11 +50,6 @@ map.getPath(y, ["x", "b", "c"]);
 [getPath]: https://github.com/nodef/extra-map/wiki/getPath
 [set]: https://github.com/nodef/extra-map/wiki/set
 [remove]: https://github.com/nodef/extra-map/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-map/get-path
-[:vhs:]: https://asciinema.org/a/343619
-[:package:]: https://www.npmjs.com/package/@extra-map/get-path
-[:moon:]: https://www.npmjs.com/package/@extra-map/get-path.min
-[:ledger:]: https://unpkg.com/@extra-map/get-path/
 [hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
 [setPath$]: https://github.com/nodef/extra-map/wiki/setPath$
 [removePath$]: https://github.com/nodef/extra-map/wiki/removePath$

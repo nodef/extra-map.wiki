@@ -1,4 +1,12 @@
-Checks if two maps are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if two maps are equal.
+[:package:](https://www.npmjs.com/package/@extra-map/is-equal)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/is-equal)
+[:vhs:](https://asciinema.org/a/339023)
+[:moon:](https://www.npmjs.com/package/@extra-map/is-equal.min)
+[:scroll:](https://unpkg.com/@extra-map/is-equal/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Similar: [compare], [isEqual].
 
@@ -41,10 +49,5 @@ map.isEqual(x, y, null, v => v % 10);
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 
-[:running:]: https://npm.runkit.com/@extra-map/is-equal
-[:package:]: https://www.npmjs.com/package/@extra-map/is-equal
-[:moon:]: https://www.npmjs.com/package/@extra-map/is-equal.min
-[:ledger:]: https://unpkg.com/@extra-map/is-equal/
 [compare]: https://github.com/nodef/extra-map/wiki/compare
 [isEqual]: https://github.com/nodef/extra-map/wiki/isEqual
-[:vhs:]: https://asciinema.org/a/339023

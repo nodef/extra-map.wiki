@@ -1,4 +1,12 @@
-Creates a map from values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates a map from values.
+[:package:](https://www.npmjs.com/package/@extra-map/from-values)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/from-values)
+[:vhs:](https://asciinema.org/a/343516)
+[:moon:](https://www.npmjs.com/package/@extra-map/from-values.min)
+[:scroll:](https://unpkg.com/@extra-map/from-values/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [from], [from$], [fromLists], [fromValues].
 
@@ -33,8 +41,3 @@ map.fromValues(vs, v => v % 2);
 [from$]: https://github.com/nodef/extra-map/wiki/from$
 [fromLists]: https://github.com/nodef/extra-map/wiki/fromLists
 [fromValues]: https://github.com/nodef/extra-map/wiki/fromValues
-[:running:]: https://npm.runkit.com/@extra-map/from-values
-[:vhs:]: https://asciinema.org/a/343516
-[:package:]: https://www.npmjs.com/package/@extra-map/from-values
-[:moon:]: https://www.npmjs.com/package/@extra-map/from-values.min
-[:ledger:]: https://unpkg.com/@extra-map/from-values/

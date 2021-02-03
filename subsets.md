@@ -1,4 +1,12 @@
-Lists all possible subsets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible subsets.
+[:package:](https://www.npmjs.com/package/@extra-map/subsets)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/subsets)
+[:vhs:](https://asciinema.org/a/341109)
+[:moon:](https://www.npmjs.com/package/@extra-map/subsets.min)
+[:scroll:](https://unpkg.com/@extra-map/subsets/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Similar: [subset], [subsets], [isSubset].
 
@@ -47,8 +55,3 @@ var x = new Map([["a", 1], ["b", 2], ["c", 3]]);
 [subset]: https://github.com/nodef/extra-map/wiki/subset
 [subsets]: https://github.com/nodef/extra-map/wiki/subsets
 [isSubset]: https://github.com/nodef/extra-map/wiki/isSubset
-[:running:]: https://npm.runkit.com/@extra-map/subsets
-[:vhs:]: https://asciinema.org/a/341109
-[:package:]: https://www.npmjs.com/package/@extra-map/subsets
-[:moon:]: https://www.npmjs.com/package/@extra-map/subsets.min
-[:ledger:]: https://unpkg.com/@extra-map/subsets/

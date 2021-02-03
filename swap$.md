@@ -1,4 +1,12 @@
-Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Exchanges two values.
+[:package:](https://www.npmjs.com/package/@extra-map/swap-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/swap-update)
+[:vhs:](https://asciinema.org/a/339059)
+[:moon:](https://www.npmjs.com/package/@extra-map/swap-update.min)
+[:scroll:](https://unpkg.com/@extra-map/swap-update/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [swap], [swap$].
 
@@ -9,7 +17,7 @@ map.swap$(x, k, l);
 // x: a map (updated)
 // k: a key
 // l: another key
-// --> x
+// → x
 ```
 
 ```javascript
@@ -37,10 +45,5 @@ map.swap$(x, "a", "d");
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
-[:running:]: https://npm.runkit.com/@extra-map/swap-update
-[:package:]: https://www.npmjs.com/package/@extra-map/swap-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/swap-update.min
-[:ledger:]: https://unpkg.com/@extra-map/swap-update/
 [swap]: https://github.com/nodef/extra-map/wiki/swap
 [swap$]: https://github.com/nodef/extra-map/wiki/swap$
-[:vhs:]: https://asciinema.org/a/339059

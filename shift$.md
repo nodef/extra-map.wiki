@@ -1,4 +1,12 @@
-Removes first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes first entry.
+[:package:](https://www.npmjs.com/package/@extra-map/shift-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/shift-update)
+[:vhs:](undefined)
+[:moon:](https://www.npmjs.com/package/@extra-map/shift-update.min)
+[:scroll:](https://unpkg.com/@extra-map/shift-update/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [shift], [shift$].
 
@@ -7,7 +15,7 @@ Removes first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 ```javascript
 map.shift$(x);
 // x: a map (updated)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -33,10 +41,5 @@ map.shift$(x);
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-map/shift-update
-[:package:]: https://www.npmjs.com/package/@extra-map/shift-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/shift-update.min
-[:ledger:]: https://unpkg.com/@extra-map/shift-update/
 [shift]: https://github.com/nodef/extra-map/wiki/shift
 [shift$]: https://github.com/nodef/extra-map/wiki/shift$
-[:vhs:]: https://asciinema.org/a/339053

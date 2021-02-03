@@ -1,4 +1,12 @@
-Lists cartesian product of maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists cartesian product of maps.
+[:package:](https://www.npmjs.com/package/@extra-map/cartesian-product)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/cartesian-product)
+[:vhs:](https://asciinema.org/a/338987)
+[:moon:](https://www.npmjs.com/package/@extra-map/cartesian-product.min)
+[:scroll:](https://unpkg.com/@extra-map/cartesian-product/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Similar: [cartesianProduct], [zip].
 
@@ -50,10 +58,5 @@ var y = new Map([["d", 10], ["e", 20]]);
 - [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
 
-[:running:]: https://npm.runkit.com/@extra-map/cartesian-product
-[:package:]: https://www.npmjs.com/package/@extra-map/cartesian-product
-[:moon:]: https://www.npmjs.com/package/@extra-map/cartesian-product.min
-[:ledger:]: https://unpkg.com/@extra-map/cartesian-product/
 [cartesianProduct]: https://github.com/nodef/extra-map/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-map/wiki/zip
-[:vhs:]: https://asciinema.org/a/338987

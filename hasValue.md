@@ -1,4 +1,12 @@
-Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map has a value.
+[:package:](https://www.npmjs.com/package/@extra-map/has-value)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/has-value)
+[:vhs:](https://asciinema.org/a/343627)
+[:moon:](https://www.npmjs.com/package/@extra-map/has-value.min)
+[:scroll:](https://unpkg.com/@extra-map/has-value/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [value], [values], [hasValue].
@@ -43,8 +51,3 @@ map.hasValue(x, 3, null, v => Math.abs(v));
 [hasPath]: https://github.com/nodef/extra-map/wiki/hasPath
 [value]: https://github.com/nodef/extra-map/wiki/value
 [values]: https://github.com/nodef/extra-map/wiki/values
-[:running:]: https://npm.runkit.com/@extra-map/has-value
-[:vhs:]: https://asciinema.org/a/343627
-[:package:]: https://www.npmjs.com/package/@extra-map/has-value
-[:moon:]: https://www.npmjs.com/package/@extra-map/has-value.min
-[:ledger:]: https://unpkg.com/@extra-map/has-value/

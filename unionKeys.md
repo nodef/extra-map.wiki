@@ -1,4 +1,12 @@
-Gives keys present in any map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives keys present in any map.
+[:package:](https://www.npmjs.com/package/@extra-map/union-keys)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/union-keys)
+[:vhs:](https://asciinema.org/a/339067)
+[:moon:](https://www.npmjs.com/package/@extra-map/union-keys.min)
+[:scroll:](https://unpkg.com/@extra-map/union-keys/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Similar: [unionKeys], [intersectionKeys].
 
@@ -31,10 +39,5 @@ map.unionKeys(x, y);
 - [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
-[:running:]: https://npm.runkit.com/@extra-map/union-keys
-[:package:]: https://www.npmjs.com/package/@extra-map/union-keys
-[:moon:]: https://www.npmjs.com/package/@extra-map/union-keys.min
-[:ledger:]: https://unpkg.com/@extra-map/union-keys/
 [unionKeys]: https://github.com/nodef/extra-map/wiki/unionKeys
 [intersectionKeys]: https://github.com/nodef/extra-map/wiki/intersectionKeys
-[:vhs:]: https://asciinema.org/a/339067

@@ -1,4 +1,12 @@
-Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Counts values which satisfy a test.
+[:package:](https://www.npmjs.com/package/@extra-map/count)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
+[:running:](https://npm.runkit.com/@extra-map/count)
+[:vhs:](https://asciinema.org/a/338992)
+[:moon:](https://www.npmjs.com/package/@extra-map/count.min)
+[:scroll:](https://unpkg.com/@extra-map/count/)
+[:newspaper:](https://nodef.github.io/extra-map/)
+[:blue_book:](https://github.com/nodef/extra-map/wiki/)
 
 > Alternatives: [count], [countAs].
 
@@ -32,10 +40,5 @@ map.count(x, v => v % 2 === 0);
 - [Array.count: sugarjs](https://sugarjs.com/docs/#/Array/count)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[:running:]: https://npm.runkit.com/@extra-map/count
-[:package:]: https://www.npmjs.com/package/@extra-map/count
-[:moon:]: https://www.npmjs.com/package/@extra-map/count.min
-[:ledger:]: https://unpkg.com/@extra-map/count/
 [count]: https://github.com/nodef/extra-map/wiki/count
 [countAs]: https://github.com/nodef/extra-map/wiki/countAs
-[:vhs:]: https://asciinema.org/a/338992
