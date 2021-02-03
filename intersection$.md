@@ -3,6 +3,8 @@ Gives entries present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 map.intersection$(x, y, [fc]);
 // x:  a map (updated)
@@ -27,7 +29,11 @@ map.intersection$(x, y, (a, b) => b);
 // Map(2) { "b" => 20, "c" => 30 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
 - [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)

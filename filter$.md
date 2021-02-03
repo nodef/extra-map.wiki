@@ -3,6 +3,8 @@ Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
+<br>
+
 ```javascript
 map.filter$(x, ft);
 // x:  an map (updated)

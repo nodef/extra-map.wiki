@@ -2,6 +2,8 @@ Picks an arbitrary key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [key], [keys], [has].
 
+<br>
+
 ```javascript
 map.key(x, [r]);
 // x: a map
@@ -19,7 +21,11 @@ map.key(x, 0.5);
 // "b"
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 

@@ -3,6 +3,8 @@ Removes first n entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [drop$].<br>
 > Similar: [take], [drop].
 
+<br>
+
 ```javascript
 map.drop$(x, [n]);
 // x: a map (updated)
@@ -25,7 +27,11 @@ map.drop$(x, 3);
 // Map(2) { "d" => 4, "e" => 5 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.drop: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:drop)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)

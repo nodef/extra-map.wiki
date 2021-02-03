@@ -2,6 +2,8 @@ Creates map from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [from], [from$], [fromLists], [fromValues].
 
+<br>
+
 ```javascript
 map.fromLists(ls);
 // ls: lists, i.e. [keys, values]
@@ -15,7 +17,11 @@ map.fromLists(ls);
 // Map(3) { "a" => 1, "b" => 2, "c" => 3 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 

@@ -3,6 +3,8 @@ Checks if map has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [key], [keys], [has].
 
+<br>
+
 ```javascript
 map.has(x, k);
 // x: a map
@@ -20,7 +22,11 @@ map.has(x, "c");
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)

@@ -3,6 +3,8 @@ Finds keys of entries passing a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [search], [searchAll].<br>
 > Similar: [search], [searchValue].
 
+<br>
+
 ```javascript
 map.searchAll(x, ft);
 // x:  a map
@@ -20,7 +22,11 @@ map.searchAll(x, v => Math.abs(v) === 2);
 // [ "b", "d" ]              ^                   ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndices: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndices)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

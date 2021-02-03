@@ -2,6 +2,8 @@ Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:m
 
 > Alternatives: [scanWhile], [scanUntil].
 
+<br>
+
 ```javascript
 map.scanWhile(x, ft);
 // x:  a map
@@ -19,7 +21,11 @@ map.scanWhile(x, v => v % 8 !== 0);
 // undefined
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

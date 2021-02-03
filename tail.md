@@ -2,6 +2,8 @@ Gets map without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:led
 
 > Similar: [head], [tail].
 
+<br>
+
 ```javascript
 map.tail(x);
 // x: a map
@@ -19,7 +21,11 @@ map.tail(x);
 // Map(0) {}
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)

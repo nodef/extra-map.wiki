@@ -3,6 +3,8 @@ Lists all keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [has].<br>
 > Similar: [keys], [values], [entries].
 
+<br>
+
 ```javascript
 map.keys(x);
 // x: a map
@@ -16,7 +18,11 @@ var x = new Map([["a", 1], ["b", 2], ["c", 3]]);
 // [ "a", "b", "c" ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 

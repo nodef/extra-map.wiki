@@ -2,6 +2,8 @@ Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [swap], [swap$].
 
+<br>
+
 ```javascript
 map.swap(x, k, l);
 // x: a map
@@ -20,7 +22,11 @@ map.swap(x, "a", "d");
 // Map(4) { "a" => 4, "b" => 2, "c" => 3, "d" => 1 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.swapAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#swapAt)
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))

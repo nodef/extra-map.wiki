@@ -2,6 +2,8 @@ Checks if maps have no common keys. [:running:] [:vhs:] [:package:] [:moon:] [:l
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 map.isDisjoint(x, y);
 // x: a map
@@ -21,7 +23,11 @@ map.isDisjoint(x, y);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)

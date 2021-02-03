@@ -2,6 +2,8 @@ Creates a map from values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [from], [from$], [fromLists], [fromValues].
 
+<br>
+
 ```javascript
 map.fromValues(vs, [fm]);
 // vs: values
@@ -19,7 +21,11 @@ map.fromValues(vs, v => v % 2);
 // Map(2) { 1 => 3, 0 => 4 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 

@@ -2,6 +2,8 @@ Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [some], [every].
 
+<br>
+
 ```javascript
 map.some(x, ft);
 // x:  a map
@@ -19,7 +21,11 @@ map.some(x, v => v < 0);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.some: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
 - [any: Python](https://docs.python.org/3/library/functions.html#any)

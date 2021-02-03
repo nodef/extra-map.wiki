@@ -3,6 +3,8 @@ Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [set], [set$], [setPath$].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 map.set(x, k, v);
 // x: a map
@@ -21,7 +23,11 @@ map.set(x, "d", 80);
 // Map(4) { "a" => 2, "b" => 4, "c" => 6, "d" => 80 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))

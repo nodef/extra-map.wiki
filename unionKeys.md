@@ -2,6 +2,8 @@ Gives keys present in any map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 
 > Similar: [unionKeys], [intersectionKeys].
 
+<br>
+
 ```javascript
 map.unionKeys(...xs);
 // xs: maps
@@ -16,7 +18,11 @@ map.unionKeys(x, y);
 // Set(5) { "a", "b", "c", "d", "e" }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)

@@ -2,6 +2,8 @@ Checks if two maps are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 
 > Similar: [compare], [isEqual].
 
+<br>
+
 ```javascript
 map.isEqual(x, y, [fc], [fm]);
 // x:  a map
@@ -29,7 +31,11 @@ map.isEqual(x, y, null, v => v % 10);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.isEqual: sugarjs](https://sugarjs.com/docs/#/Array/isEqual)
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)

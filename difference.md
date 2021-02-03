@@ -3,6 +3,8 @@ Gives entries of map not present in another. [:running:] [:vhs:] [:package:] [:m
 > Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 map.difference(x, y);
 // x: a map
@@ -22,7 +24,11 @@ map.difference(x, y);
 // Map(3) { "a" => 1, "c" => 3, "e" => 5 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)

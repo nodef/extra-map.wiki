@@ -3,6 +3,8 @@ Finds key with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchValue], [searchValueAll].<br>
 > Similar: [search], [searchValue].
 
+<br>
+
 ```javascript
 map.searchValue(x, v, [fc], [fm]);
 // x:  a map
@@ -25,7 +27,11 @@ map.searchValue(x, 2, null, v => Math.abs(v));
 // "b"                       ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

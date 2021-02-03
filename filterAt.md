@@ -3,6 +3,8 @@ Gets map with given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [filterAt], [filterAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
+<br>
+
 ```javascript
 map.filterAt(x, ks);
 // x:  a map
@@ -20,7 +22,11 @@ map.filterAt(x, ["b", "d"]);
 // Map(2) { "b" => 2, "d" => 4 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)

@@ -2,6 +2,8 @@ Combines matching entries from maps. [:running:] [:vhs:] [:package:] [:moon:] [:
 
 > Similar: [cartesianProduct], [zip].
 
+<br>
+
 ```javascript
 map.zip(xs, [fm], [ft], [vd]);
 // xs: maps
@@ -29,7 +31,11 @@ map.zip([x, y], null, array.every, 0);
 // Map(3) { "a" => [ 1, 10 ], "b" => [ 2, 20 ], "c" => [ 3, 0 ] } (longest)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.zipWith: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:zipWith)
 - [List-Extra.zip: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)

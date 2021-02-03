@@ -3,6 +3,8 @@ Gives entries present in any map. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 map.union(x, y, [fc]);
 // x:  a map
@@ -22,7 +24,11 @@ map.union(x, y, (a, b) => b);
 // Map(4) { "a" => 1, "b" => 20, "c" => 30, "d" => 40 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)

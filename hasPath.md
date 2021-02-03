@@ -3,6 +3,8 @@ Checks if nested map has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].
 
+<br>
+
 ```javascript
 map.hasPath(x, p);
 // x: a nested map
@@ -24,7 +26,11 @@ map.hasPath(y, ["x", "b", "c"]);
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)

@@ -3,6 +3,8 @@ Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
 
+<br>
+
 ```javascript
 map.findAll(x, ft);
 // x:  a map
@@ -20,7 +22,11 @@ map.findAll(x, v => v % 8 === 0);
 // []
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)

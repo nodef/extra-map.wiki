@@ -2,6 +2,8 @@ Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [entry], [entries], [hasEntry].
 
+<br>
+
 ```javascript
 map.entry(x, [r]);
 // x: a map
@@ -19,7 +21,11 @@ map.entry(x, 0.5);
 // [ "b", 2 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 

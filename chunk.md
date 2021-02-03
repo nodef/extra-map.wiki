@@ -1,5 +1,7 @@
 Breaks map into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 map.chunk(x, [n], [s]);
 // x: a map
@@ -36,7 +38,11 @@ map.chunk(x, 4, 3);
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.groupsOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
 - [iterable_chunk: PHP](https://www.php.net/manual/en/function.iterable-chunk.php)

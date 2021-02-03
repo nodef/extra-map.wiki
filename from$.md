@@ -2,6 +2,8 @@ Creates map from entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [from], [from$], [fromLists], [fromValues].
 
+<br>
+
 ```javascript
 map.from$(es);
 // es: entries (updatable if map)
@@ -23,7 +25,11 @@ x;
 // Map(3) { "a" => 10, "b" => 2, "c" => 3 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 

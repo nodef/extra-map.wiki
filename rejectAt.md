@@ -3,6 +3,8 @@ Gets map without given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [rejectAt], [rejectAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
+<br>
+
 ```javascript
 map.rejectAt(x, ks);
 // x:  a map
@@ -20,7 +22,11 @@ map.rejectAt(x, ["b", "d"]);
 // Map(3) { "a" => 1, "c" => 3, "e" => 5 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)

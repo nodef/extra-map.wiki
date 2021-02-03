@@ -4,6 +4,8 @@ Deletes value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] 
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 map.removePath$(x, p);
 // x: a nested map (updated)
@@ -29,7 +31,11 @@ map.removePath$(y, ["x", "b", "c"]);
 // Map(2) { "x" => Map(2) { "a" => 2, "c" => 6 }, "f" => 12 } (no effect)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))

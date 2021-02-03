@@ -2,6 +2,8 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 
 > Alternatives: [partition], [partitionAs].
 
+<br>
+
 ```javascript
 map.partitionAs(x, fm);
 // x:  a map
@@ -27,7 +29,11 @@ map.partitionAs(x, v => v % 3);
 // }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 

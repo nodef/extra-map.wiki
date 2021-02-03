@@ -2,6 +2,8 @@ Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:
 
 > Similar: [some], [every].
 
+<br>
+
 ```javascript
 map.every(x, ft);
 // x:  a map
@@ -19,7 +21,11 @@ map.every(x, v => v > -10);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.every: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
 - [all: Python](https://docs.python.org/3/library/functions.html#all)

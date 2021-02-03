@@ -2,6 +2,8 @@ Checks if map is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [size], [isEmpty].
 
+<br>
+
 ```javascript
 map.isEmpty(x);
 // x: a map
@@ -19,7 +21,11 @@ map.isEmpty(x);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.null: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:null)
 - [List.isEmpty: elm](https://package.elm-lang.org/packages/elm/core/latest/List#isEmpty)

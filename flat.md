@@ -2,6 +2,8 @@ Flattens nested map to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:l
 
 > Alternatives: [flat], [flatMap].
 
+<br>
+
 ```javascript
 map.flat(x, [n], [fm], [ft]);
 // x:  a nested map
@@ -49,7 +51,11 @@ map.flat(x, 2);
 // }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.flat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)

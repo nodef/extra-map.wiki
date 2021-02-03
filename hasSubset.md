@@ -3,6 +3,8 @@ Checks if map has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [subset], [subsets], [hasSubset].
 
+<br>
+
 ```javascript
 map.hasSubset(x, y, [fc], [fm]);
 // x:  a map
@@ -30,7 +32,11 @@ map.hasSubset(x, y, null, v => Math.abs(v));
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)

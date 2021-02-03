@@ -3,6 +3,8 @@ Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [remove], [remove$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 map.remove$(x, k);
 // x: a map (updated)
@@ -25,7 +27,11 @@ map.remove$(x, "d");
 // Map(3) { "a" => 2, "b" => 4, "c" => 6 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))

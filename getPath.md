@@ -4,6 +4,8 @@ Gets value at path in a nested map. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 map.getPath(x, p);
 // x: a nested map
@@ -25,7 +27,11 @@ map.getPath(y, ["x", "b", "c"]);
 // undefined
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)

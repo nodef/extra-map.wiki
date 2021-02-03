@@ -3,6 +3,8 @@ Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [value], [values], [hasValue].
 
+<br>
+
 ```javascript
 map.hasValue(x, v, [fc], [fm]);
 // x:  a map
@@ -25,7 +27,11 @@ map.hasValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)

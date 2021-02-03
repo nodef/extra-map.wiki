@@ -2,6 +2,8 @@ Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 map.get(x, k);
 // x: a map
@@ -19,7 +21,11 @@ map.get(x, "d");
 // 8
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)

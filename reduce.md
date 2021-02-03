@@ -2,6 +2,8 @@ Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:led
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
+<br>
+
 ```javascript
 map.reduce(x, fr, [acc]);
 // x:   a map
@@ -20,7 +22,11 @@ map.reduce(x, (acc, v) => acc+v, 100);
 // 110
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.reduce: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:reduce)
 - [Array.prototype.reduce: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
