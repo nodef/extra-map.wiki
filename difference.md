@@ -9,16 +9,16 @@ map.difference(x, y);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-var y = new Map([['b', 2], ['d', 4]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]]);
+var y = new Map([["b", 2], ["d", 4]]);
 map.difference(x, y);
-// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
+// Map(3) { "a" => 1, "c" => 3, "e" => 5 }
 
-var y = new Map([['b', -2], ['d', -4]]);
+var y = new Map([["b", -2], ["d", -4]]);
 map.difference(x, y);
-// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
+// Map(3) { "a" => 1, "c" => 3, "e" => 5 }
 ```
 
 ### references

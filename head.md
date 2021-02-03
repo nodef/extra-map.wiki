@@ -8,11 +8,11 @@ map.head(x, [ed]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3]]);
 map.head(x);
-// [ 'a', 1 ]
+// [ "a", 1 ]
 
 var x = new Map();
 map.head(x);

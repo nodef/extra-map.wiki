@@ -9,11 +9,11 @@ map.map(x, fm);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4]]);
 map.map(x, v => v * 2);
-// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 8 }
+// Map(4) { "a" => 2, "b" => 4, "c" => 6, "d" => 8 }
 ```
 
 ### references

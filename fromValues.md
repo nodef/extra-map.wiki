@@ -8,7 +8,7 @@ map.fromValues(vs, [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
 var vs = [1, 2, 3, 4];
 map.fromValues(vs);

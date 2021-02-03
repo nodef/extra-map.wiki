@@ -11,21 +11,21 @@ map.removePath$(x, p);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 2], ['b', 4], ['c', 6]]);
-var y = new Map([['x', x], ['e', 10], ['f', 12]]);
-map.removePath$(y, ['e']);
-// Map(2) { 'x' => Map(3) { 'a' => 2, 'b' => 4, 'c' => 6 }, 'f' => 12 }
+var x = new Map([["a", 2], ["b", 4], ["c", 6]]);
+var y = new Map([["x", x], ["e", 10], ["f", 12]]);
+map.removePath$(y, ["e"]);
+// Map(2) { "x" => Map(3) { "a" => 2, "b" => 4, "c" => 6 }, "f" => 12 }
 
 y;
-// Map(2) { 'x' => Map(3) { 'a' => 2, 'b' => 4, 'c' => 6 }, 'f' => 12 }
+// Map(2) { "x" => Map(3) { "a" => 2, "b" => 4, "c" => 6 }, "f" => 12 }
 
-map.removePath$(y, ['x', 'b']);
-// Map(2) { 'x' => Map(2) { 'a' => 2, 'c' => 6 }, 'f' => 12 }
+map.removePath$(y, ["x", "b"]);
+// Map(2) { "x" => Map(2) { "a" => 2, "c" => 6 }, "f" => 12 }
 
-map.removePath$(y, ['x', 'b', 'c']);
-// Map(2) { 'x' => Map(2) { 'a' => 2, 'c' => 6 }, 'f' => 12 } (no effect)
+map.removePath$(y, ["x", "b", "c"]);
+// Map(2) { "x" => Map(2) { "a" => 2, "c" => 6 }, "f" => 12 } (no effect)
 ```
 
 ### references

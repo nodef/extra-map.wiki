@@ -11,16 +11,16 @@ map.hasEntry(x, e, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
-map.hasEntry(x, ['c', 3]);
+var x = new Map([["a", 1], ["b", 2], ["c", -3]]);
+map.hasEntry(x, ["c", 3]);
 // false
 
-map.hasEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
+map.hasEntry(x, ["c", 3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-map.hasEntry(x, ['c', 3], null, v => Math.abs(v));
+map.hasEntry(x, ["c", 3], null, v => Math.abs(v));
 // true
 ```
 

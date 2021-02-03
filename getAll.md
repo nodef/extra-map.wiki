@@ -9,13 +9,13 @@ map.getAll(x, ks);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
-map.getAll(x, ['b', 'd']);
+var x = new Map([["a", 2], ["b", 4], ["c", 6], ["d", 8]]);
+map.getAll(x, ["b", "d"]);
 // [ 4, 8 ]
 
-map.getAll(x, ['e']);
+map.getAll(x, ["e"]);
 // [ undefined ]
 ```
 

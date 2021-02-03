@@ -10,14 +10,14 @@ map.isEqual(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2]]);
-var y = new Map([['a', 1], ['b', 2]]);
+var x = new Map([["a", 1], ["b", 2]]);
+var y = new Map([["a", 1], ["b", 2]]);
 map.isEqual(x, y);
 // true
 
-var y = new Map([['a', 11], ['b', 12]]);
+var y = new Map([["a", 11], ["b", 12]]);
 map.isEqual(x, y);
 // false
 

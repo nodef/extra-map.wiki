@@ -7,19 +7,19 @@ map.from$(es);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var es = [['a', 1], ['b', 2], ['c', 3]];
+var es = [["a", 1], ["b", 2], ["c", 3]];
 map.from$(es);
-// Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
+// Map(3) { "a" => 1, "b" => 2, "c" => 3 }
 
 var x = new Map(es);
 var a = map.from$(x);
 // a === x (map is reused)
 
-a.set('a', 10);
+a.set("a", 10);
 x;
-// Map(3) { 'a' => 10, 'b' => 2, 'c' => 3 }
+// Map(3) { "a" => 10, "b" => 2, "c" => 3 }
 ```
 
 ### references

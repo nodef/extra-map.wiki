@@ -10,18 +10,18 @@ map.filterAt$(x, ks);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.filterAt$(x, ['a', 'c', 'e']);
-// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]]);
+map.filterAt$(x, ["a", "c", "e"]);
+// Map(3) { "a" => 1, "c" => 3, "e" => 5 }
 
 x;
-// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
+// Map(3) { "a" => 1, "c" => 3, "e" => 5 }
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.filterAt$(x, ['b', 'd']);
-// Map(2) { 'b' => 2, 'd' => 4 }
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]]);
+map.filterAt$(x, ["b", "d"]);
+// Map(2) { "b" => 2, "d" => 4 }
 ```
 
 ### references

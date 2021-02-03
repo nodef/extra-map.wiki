@@ -10,15 +10,15 @@ map.union(x, y, [fc]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-var y = new Map([['b', 20], ['c', 30], ['d', 40]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3]]);
+var y = new Map([["b", 20], ["c", 30], ["d", 40]]);
 map.union(x, y);
-// Map(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40 }
+// Map(4) { "a" => 1, "b" => 2, "c" => 3, "d" => 40 }
 
 map.union(x, y, (a, b) => b);
-// Map(4) { 'a' => 1, 'b' => 20, 'c' => 30, 'd' => 40 }
+// Map(4) { "a" => 1, "b" => 20, "c" => 30, "d" => 40 }
 ```
 
 ### references

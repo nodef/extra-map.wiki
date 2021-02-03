@@ -8,14 +8,14 @@ map.join(x, [sep], [asc]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3]]);
 map.join(x);
-// 'a=1,b=2,c=3'
+// "a=1,b=2,c=3"
 
-map.join(x, ', ', ' => ');
-// 'a => 1, b => 2, c => 3'
+map.join(x, ", ", " => ");
+// "a => 1, b => 2, c => 3"
 ```
 
 ### references

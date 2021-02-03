@@ -9,14 +9,14 @@ map.take(x, [n]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4]]);
 map.take(x, 2);
-// Map(2) { 'a' => 1, 'b' => 2 }
+// Map(2) { "a" => 1, "b" => 2 }
 
 map.take(x, 3);
-// Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
+// Map(3) { "a" => 1, "b" => 2, "c" => 3 }
 ```
 
 ### references

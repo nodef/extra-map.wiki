@@ -11,14 +11,14 @@ map.hasSubset(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-var y = new Map([['b', 2], ['d', 4]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4]]);
+var y = new Map([["b", 2], ["d", 4]]);
 map.hasSubset(x, y);
 // true
 
-var y = new Map([['b', -2], ['d', -4]]);
+var y = new Map([["b", -2], ["d", -4]]);
 map.hasSubset(x, y);
 // false
 

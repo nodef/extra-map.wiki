@@ -8,11 +8,11 @@ map.keys(x);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3]]);
 [...map.keys(x)];
-// [ 'a', 'b', 'c' ]
+// [ "a", "b", "c" ]
 ```
 
 ### references

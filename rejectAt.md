@@ -9,14 +9,14 @@ map.rejectAt(x, ks);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.rejectAt(x, ['a', 'c', 'e']);
-// Map(2) { 'b' => 2, 'd' => 4 }
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]]);
+map.rejectAt(x, ["a", "c", "e"]);
+// Map(2) { "b" => 2, "d" => 4 }
 
-map.rejectAt(x, ['b', 'd']);
-// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
+map.rejectAt(x, ["b", "d"]);
+// Map(3) { "a" => 1, "c" => 3, "e" => 5 }
 ```
 
 ### references

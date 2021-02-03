@@ -11,17 +11,17 @@ map.searchValue(x, v, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', -2], ['c', 3], ['d', 2], ['e', 5]]);
+var x = new Map([["a", 1], ["b", -2], ["c", 3], ["d", 2], ["e", 5]]);
 map.searchValue(x, 2);
-// 'd'                                            ^
+// "d"                                            ^
 
 map.searchValue(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
-// 'b'                       ^
+// "b"                       ^
 
 map.searchValue(x, 2, null, v => Math.abs(v));
-// 'b'                       ^
+// "b"                       ^
 ```
 
 ### references

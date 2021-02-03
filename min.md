@@ -10,17 +10,17 @@ map.min(x, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
+var x = new Map([["a", 1], ["b", 2], ["c", -3], ["d", -4]]);
 map.min(x);
-// [ 'd', -4 ]
+// [ "d", -4 ]
 
 map.min(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 'a', 1 ]
+// [ "a", 1 ]
 
 map.min(x, null, v => Math.abs(v));
-// [ 'a', 1 ]
+// [ "a", 1 ]
 ```
 
 ### references

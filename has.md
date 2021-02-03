@@ -9,13 +9,13 @@ map.has(x, k);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
-map.has(x, 'd');
+var x = new Map([["a", 1], ["b", 2], ["c", -3]]);
+map.has(x, "d");
 // false
 
-map.has(x, 'c');
+map.has(x, "c");
 // true
 ```
 

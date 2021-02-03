@@ -8,14 +8,14 @@ map.entry(x, [r]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3]]);
 map.entry(x);
-// [ 'c', 3 ]
+// [ "c", 3 ]
 
 map.entry(x, 0.5);
-// [ 'b', 2 ]
+// [ "b", 2 ]
 ```
 
 ### references

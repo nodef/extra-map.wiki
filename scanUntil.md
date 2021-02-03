@@ -8,11 +8,11 @@ map.scanUntil(x, ft);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 2]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 2]]);
 map.scanUntil(x, v => v % 2 === 0);
-// 'b'                       ^
+// "b"                       ^
 
 map.scanUntil(x, v => v % 8 === 0);
 // undefined

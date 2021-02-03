@@ -10,17 +10,17 @@ map.max(x, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
+var x = new Map([["a", 1], ["b", 2], ["c", -3], ["d", -4]]);
 map.max(x);
-// [ 'b', 2 ]
+// [ "b", 2 ]
 
 map.max(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 'd', -4 ]
+// [ "d", -4 ]
 
 map.max(x, null, v => Math.abs(v));
-// [ 'd', -4 ]
+// [ "d", -4 ]
 ```
 
 ### references

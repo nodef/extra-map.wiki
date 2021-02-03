@@ -7,12 +7,12 @@ map.intersectionKeys(...xs);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-var y = new Map([['b', 20], ['c', 30], ['e', 50]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4]]);
+var y = new Map([["b", 20], ["c", 30], ["e", 50]]);
 map.intersectionKeys(x, y);
-// Set(2) { 'b', 'c' }
+// Set(2) { "b", "c" }
 ```
 
 ### references

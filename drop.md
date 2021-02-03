@@ -9,14 +9,14 @@ map.drop(x, [n]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
+var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]]);
 map.drop(x, 2);
-// Map(3) { 'c' => 3, 'd' => 4, 'e' => 5 }
+// Map(3) { "c" => 3, "d" => 4, "e" => 5 }
 
 map.drop(x, 3);
-// Map(2) { 'd' => 4, 'e' => 5 }
+// Map(2) { "d" => 4, "e" => 5 }
 ```
 
 ### references

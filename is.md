@@ -6,9 +6,9 @@ map.is(v);
 ```
 
 ```javascript
-const map = require('extra-map');
+const map = require("extra-map");
 
-map.is(new Map([['a', 1], ['b', 2]]));
+map.is(new Map([["a", 1], ["b", 2]]));
 // true
 
 map.is(new Map());
