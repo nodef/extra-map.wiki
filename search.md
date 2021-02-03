@@ -1,4 +1,5 @@
 Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [search], [searchAll].<br>
 > Similar: [find], [search], [searchValue].
 

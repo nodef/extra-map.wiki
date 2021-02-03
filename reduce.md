@@ -1,4 +1,5 @@
 Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript

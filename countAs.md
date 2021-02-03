@@ -1,4 +1,5 @@
 Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [count], [countAs].
 
 ```javascript

@@ -1,4 +1,5 @@
 Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [remove], [remove$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 

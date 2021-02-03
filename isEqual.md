@@ -1,4 +1,5 @@
 Checks if two maps are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [compare], [isEqual].
 
 ```javascript

@@ -1,4 +1,5 @@
 Discards entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [reject], [reject$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 

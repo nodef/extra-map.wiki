@@ -1,4 +1,5 @@
 Finds key of first entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript

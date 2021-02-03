@@ -1,4 +1,5 @@
 Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [value], [values], [hasValue].
 

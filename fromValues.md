@@ -1,4 +1,5 @@
 Creates a map from values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [from], [from$], [fromLists], [fromValues].
 
 ```javascript

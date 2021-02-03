@@ -1,4 +1,5 @@
 Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [partition], [partitionAs].
 
 ```javascript

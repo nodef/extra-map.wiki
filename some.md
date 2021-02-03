@@ -1,4 +1,5 @@
 Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [some], [every].
 
 ```javascript

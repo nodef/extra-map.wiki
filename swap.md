@@ -1,4 +1,5 @@
 Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [swap], [swap$].
 
 ```javascript

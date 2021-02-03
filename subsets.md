@@ -1,4 +1,5 @@
 Lists all possible subsets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [subset], [subsets], [isSubset].
 
 ```javascript

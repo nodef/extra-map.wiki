@@ -1,4 +1,5 @@
 Checks if maps have no common keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript

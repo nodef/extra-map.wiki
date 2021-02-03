@@ -1,4 +1,5 @@
 Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [count], [countAs].
 
 ```javascript

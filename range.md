@@ -1,4 +1,5 @@
 Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [min], [max], [range].
 
 ```javascript

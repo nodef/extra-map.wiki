@@ -1,4 +1,5 @@
 Gives keys present in all maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [unionKeys], [intersectionKeys].
 
 ```javascript

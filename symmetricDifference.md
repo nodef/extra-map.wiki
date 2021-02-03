@@ -1,4 +1,5 @@
 Gives entries not present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [symmetricDifference], [symmetricDifference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
