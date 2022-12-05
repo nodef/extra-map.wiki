@@ -1,29 +1,21 @@
-Gives keys present in all maps.
-[:package:](https://www.npmjs.com/package/@extra-map/intersection-keys)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
-[:running:](https://npm.runkit.com/@extra-map/intersection-keys)
-[:vhs:](https://asciinema.org/a/339018)
-[:moon:](https://www.npmjs.com/package/@extra-map/intersection-keys.min)
-[:scroll:](https://unpkg.com/@extra-map/intersection-keys/)
-[:newspaper:](https://nodef.github.io/extra-map/)
-[:blue_book:](https://github.com/nodef/extra-map/wiki/)
+Obtain keys present in all maps.
 
 > Similar: [unionKeys], [intersectionKeys].
 
 <br>
 
 ```javascript
-map.intersectionKeys(...xs);
+function intersectionKeys(...xs)
 // xs: maps
 ```
 
 ```javascript
-const map = require("extra-map");
+const map = require('extra-map');
 
-var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4]]);
-var y = new Map([["b", 20], ["c", 30], ["e", 50]]);
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+var y = new Map([['b', 20], ['c', 30], ['e', 50]]);
 map.intersectionKeys(x, y);
-// Set(2) { "b", "c" }
+// → Set(2) { 'b', 'c' }
 ```
 
 <br>
@@ -38,6 +30,7 @@ map.intersectionKeys(x, y);
 - [_.intersectionBy: lodash](https://lodash.com/docs/4.17.15#intersectionBy)
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
+
 
 [unionKeys]: https://github.com/nodef/extra-map/wiki/unionKeys
 [intersectionKeys]: https://github.com/nodef/extra-map/wiki/intersectionKeys

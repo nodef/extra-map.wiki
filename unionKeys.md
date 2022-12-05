@@ -1,29 +1,22 @@
-Gives keys present in any map.
-[:package:](https://www.npmjs.com/package/@extra-map/union-keys)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
-[:running:](https://npm.runkit.com/@extra-map/union-keys)
-[:vhs:](https://asciinema.org/a/339067)
-[:moon:](https://www.npmjs.com/package/@extra-map/union-keys.min)
-[:scroll:](https://unpkg.com/@extra-map/union-keys/)
-[:newspaper:](https://nodef.github.io/extra-map/)
-[:blue_book:](https://github.com/nodef/extra-map/wiki/)
+Obtain keys present in any map.
 
-> Similar: [unionKeys], [intersectionKeys].
+> Similar: [unionKeys], [intersectionKeys].<br>
+> Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 <br>
 
 ```javascript
-map.unionKeys(...xs);
+function unionKeys(...xs)
 // xs: maps
 ```
 
 ```javascript
-const map = require("extra-map");
+const map = require('extra-map');
 
-var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4]]);
-var y = new Map([["b", 20], ["c", 30], ["e", 50]]);
+var x = new Map([['a', 1],  ['b', 2],  ['c', 3], ['d', 4]]);
+var y = new Map([['b', 20], ['c', 30], ['e', 50]]);
 map.unionKeys(x, y);
-// Set(5) { "a", "b", "c", "d", "e" }
+// → Set(5) { 'a', 'b', 'c', 'd', 'e' }
 ```
 
 <br>
@@ -39,5 +32,11 @@ map.unionKeys(x, y);
 - [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
+
 [unionKeys]: https://github.com/nodef/extra-map/wiki/unionKeys
 [intersectionKeys]: https://github.com/nodef/extra-map/wiki/intersectionKeys
+[union]: https://github.com/nodef/extra-map/wiki/union
+[intersection]: https://github.com/nodef/extra-map/wiki/intersection
+[difference]: https://github.com/nodef/extra-map/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint

@@ -1,30 +1,22 @@
-Calls a function for each value.
-[:package:](https://www.npmjs.com/package/@extra-map/for-each)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
-[:running:](https://npm.runkit.com/@extra-map/for-each)
-[:vhs:](https://asciinema.org/a/339011)
-[:moon:](https://www.npmjs.com/package/@extra-map/for-each.min)
-[:scroll:](https://unpkg.com/@extra-map/for-each/)
-[:newspaper:](https://nodef.github.io/extra-map/)
-[:blue_book:](https://github.com/nodef/extra-map/wiki/)
+Call a function for each value.
 
 <br>
 
 ```javascript
-map.forEach(x, fc);
+function forEach(x, fp)
 // x:  a map
-// fc: called function (v, k, x)
+// fp: process function (v, k, x)
 ```
 
 ```javascript
-const map = require("extra-map");
+const map = require('extra-map');
 
-var x = new Map([["a", 1], ["b", 2], ["c", -3], ["d", -4]]);
+var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
 map.forEach(x, v => console.log(v));
-// 1
-// 2
-// -3
-// -4
+// → 1
+// → 2
+// → -3
+// → -4
 ```
 
 <br>

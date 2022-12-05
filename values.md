@@ -1,29 +1,21 @@
-Lists all values.
-[:package:](https://www.npmjs.com/package/@extra-map/values)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
-[:running:](https://npm.runkit.com/@extra-map/values)
-[:vhs:](https://asciinema.org/a/339070)
-[:moon:](https://www.npmjs.com/package/@extra-map/values.min)
-[:scroll:](https://unpkg.com/@extra-map/values/)
-[:newspaper:](https://nodef.github.io/extra-map/)
-[:blue_book:](https://github.com/nodef/extra-map/wiki/)
+List all values.
 
-> Similar: [value], [values], [hasValue].<br>
+> Similar: [randomValue], [hasValue], [values].<br>
 > Similar: [keys], [values], [entries].
 
 <br>
 
 ```javascript
-map.values(x);
+function values(x)
 // x: a map
 ```
 
 ```javascript
-const map = require("extra-map");
+const map = require('extra-map');
 
-var x = new Map([["a", 1], ["b", 2], ["c", 3]]);
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 [...map.values(x)];
-// [ 1, 2, 3 ]
+// → [ 1, 2, 3 ]
 ```
 
 <br>
@@ -34,7 +26,8 @@ var x = new Map([["a", 1], ["b", 2], ["c", 3]]);
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 
-[value]: https://github.com/nodef/extra-map/wiki/value
+
+[randomValue]: https://github.com/nodef/extra-map/wiki/value
 [values]: https://github.com/nodef/extra-map/wiki/values
 [hasValue]: https://github.com/nodef/extra-map/wiki/hasValue
 [keys]: https://github.com/nodef/extra-map/wiki/keys

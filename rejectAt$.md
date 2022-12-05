@@ -1,12 +1,4 @@
-Gets map without given keys.
-[:package:](https://www.npmjs.com/package/@extra-map/reject-at-update)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
-[:running:](https://npm.runkit.com/@extra-map/reject-at-update)
-[:vhs:](https://asciinema.org/a/339041)
-[:moon:](https://www.npmjs.com/package/@extra-map/reject-at-update.min)
-[:scroll:](https://unpkg.com/@extra-map/reject-at-update/)
-[:newspaper:](https://nodef.github.io/extra-map/)
-[:blue_book:](https://github.com/nodef/extra-map/wiki/)
+Discard values at given keys.
 
 > Alternatives: [rejectAt], [rejectAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -14,25 +6,24 @@ Gets map without given keys.
 <br>
 
 ```javascript
-map.rejectAt$(x, ks);
+function rejectAt$(x, ks)
 // x:  a map (updated)
 // ks: keys
-// → x
 ```
 
 ```javascript
-const map = require("extra-map");
+const map = require('extra-map');
 
-var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]]);
-map.rejectAt$(x, ["a", "c", "e"]);
-// Map(2) { "b" => 2, "d" => 4 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
+map.rejectAt$(x, ['a', 'c', 'e']);
+// → Map(2) { 'b' => 2, 'd' => 4 }
 
 x;
-// Map(2) { "b" => 2, "d" => 4 }
+// → Map(2) { 'b' => 2, 'd' => 4 }
 
-var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]]);
-map.rejectAt$(x, ["b", "d"]);
-// Map(3) { "a" => 1, "c" => 3, "e" => 5 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
+map.rejectAt$(x, ['b', 'd']);
+// → Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
 ```
 
 <br>
@@ -55,6 +46,7 @@ map.rejectAt$(x, ["b", "d"]);
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+
 
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [rejectAt$]: https://github.com/nodef/extra-map/wiki/rejectAt$

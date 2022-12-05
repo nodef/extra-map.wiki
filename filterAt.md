@@ -1,12 +1,4 @@
-Gets map with given keys.
-[:package:](https://www.npmjs.com/package/@extra-map/filter-at)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
-[:running:](https://npm.runkit.com/@extra-map/filter-at)
-[:vhs:](https://asciinema.org/a/339005)
-[:moon:](https://www.npmjs.com/package/@extra-map/filter-at.min)
-[:scroll:](https://unpkg.com/@extra-map/filter-at/)
-[:newspaper:](https://nodef.github.io/extra-map/)
-[:blue_book:](https://github.com/nodef/extra-map/wiki/)
+Keep values at given keys.
 
 > Alternatives: [filterAt], [filterAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -14,20 +6,20 @@ Gets map with given keys.
 <br>
 
 ```javascript
-map.filterAt(x, ks);
+function filterAt(x, ks)
 // x:  a map
 // ks: keys
 ```
 
 ```javascript
-const map = require("extra-map");
+const map = require('extra-map');
 
-var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]]);
-map.filterAt(x, ["a", "c", "e"]);
-// Map(3) { "a" => 1, "c" => 3, "e" => 5 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
+map.filterAt(x, ['a', 'c', 'e']);
+// → Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
 
-map.filterAt(x, ["b", "d"]);
-// Map(2) { "b" => 2, "d" => 4 }
+map.filterAt(x, ['b', 'd']);
+// → Map(2) { 'b' => 2, 'd' => 4 }
 ```
 
 <br>
@@ -50,6 +42,7 @@ map.filterAt(x, ["b", "d"]);
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+
 
 [filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
 [filterAt$]: https://github.com/nodef/extra-map/wiki/filterAt$

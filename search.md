@@ -1,12 +1,4 @@
-Finds key of an entry passing a test.
-[:package:](https://www.npmjs.com/package/@extra-map/search)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
-[:running:](https://npm.runkit.com/@extra-map/search)
-[:vhs:](https://asciinema.org/a/339047)
-[:moon:](https://www.npmjs.com/package/@extra-map/search.min)
-[:scroll:](https://unpkg.com/@extra-map/search/)
-[:newspaper:](https://nodef.github.io/extra-map/)
-[:blue_book:](https://github.com/nodef/extra-map/wiki/)
+Find key of an entry passing a test.
 
 > Alternatives: [search], [searchAll].<br>
 > Similar: [find], [search], [searchValue].
@@ -14,20 +6,20 @@ Finds key of an entry passing a test.
 <br>
 
 ```javascript
-map.search(x, ft);
+function search(x, ft)
 // x:  a map
 // ft: test function (v, k, x)
 ```
 
 ```javascript
-const map = require("extra-map");
+const map = require('extra-map');
 
-var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 2]]);
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 2]]);
 map.search(x, v => v === 2);
-// "b"                       ^
+// → 'b'                     ^
 
 map.search(x, v => v === 4);
-// undefined
+// → undefined
 ```
 
 <br>
@@ -39,6 +31,7 @@ map.search(x, v => v === 4);
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+
 
 [search]: https://github.com/nodef/extra-map/wiki/search
 [searchAll]: https://github.com/nodef/extra-map/wiki/searchAll

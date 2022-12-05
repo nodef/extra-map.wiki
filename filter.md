@@ -1,12 +1,4 @@
-Keeps entries which pass a test.
-[:package:](https://www.npmjs.com/package/@extra-map/filter)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
-[:running:](https://npm.runkit.com/@extra-map/filter)
-[:vhs:](https://asciinema.org/a/339003)
-[:moon:](https://www.npmjs.com/package/@extra-map/filter.min)
-[:scroll:](https://unpkg.com/@extra-map/filter/)
-[:newspaper:](https://nodef.github.io/extra-map/)
-[:blue_book:](https://github.com/nodef/extra-map/wiki/)
+Keep entries which pass a test.
 
 > Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -14,20 +6,20 @@ Keeps entries which pass a test.
 <br>
 
 ```javascript
-map.filter(x, ft);
+function filter(x, ft)
 // x:  a map
 // ft: test function (v, k, x)
 ```
 
 ```javascript
-const map = require("extra-map");
+const map = require('extra-map');
 
-var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]]);
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
 map.filter(x, v => v % 2 === 1);
-// Map(3) { "a" => 1, "c" => 3, "e" => 5 }
+// → Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
 
 map.filter(x, v => v % 2 === 0);
-// Map(2) { "b" => 2, "d" => 4 }
+// → Map(2) { 'b' => 2, 'd' => 4 }
 ```
 
 <br>
@@ -50,6 +42,7 @@ map.filter(x, v => v % 2 === 0);
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+
 
 [filter]: https://github.com/nodef/extra-map/wiki/filter
 [filter$]: https://github.com/nodef/extra-map/wiki/filter$

@@ -1,33 +1,26 @@
-Exchanges two values.
-[:package:](https://www.npmjs.com/package/@extra-map/swap)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-map)
-[:running:](https://npm.runkit.com/@extra-map/swap)
-[:vhs:](https://asciinema.org/a/339060)
-[:moon:](https://www.npmjs.com/package/@extra-map/swap.min)
-[:scroll:](https://unpkg.com/@extra-map/swap/)
-[:newspaper:](https://nodef.github.io/extra-map/)
-[:blue_book:](https://github.com/nodef/extra-map/wiki/)
+Exchange two values.
 
-> Alternatives: [swap], [swap$].
+> Alternatives: [swap], [swap$].<br>
+> Similar: [get], [set], [swap], [remove].
 
 <br>
 
 ```javascript
-map.swap(x, k, l);
+function swap(x, k, l)
 // x: a map
 // k: a key
 // l: another key
 ```
 
 ```javascript
-const map = require("extra-map");
+const map = require('extra-map');
 
-var x = new Map([["a", 1], ["b", 2], ["c", 3], ["d", 4]]);
-map.swap(x, "a", "b");
-// Map(4) { "a" => 2, "b" => 1, "c" => 3, "d" => 4 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.swap(x, 'a', 'b');
+// → Map(4) { 'a' => 2, 'b' => 1, 'c' => 3, 'd' => 4 }
 
-map.swap(x, "a", "d");
-// Map(4) { "a" => 4, "b" => 2, "c" => 3, "d" => 1 }
+map.swap(x, 'a', 'd');
+// → Map(4) { 'a' => 4, 'b' => 2, 'c' => 3, 'd' => 1 }
 ```
 
 <br>
@@ -40,5 +33,9 @@ map.swap(x, "a", "d");
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
+
 [swap]: https://github.com/nodef/extra-map/wiki/swap
 [swap$]: https://github.com/nodef/extra-map/wiki/swap$
+[get]: https://github.com/nodef/extra-map/wiki/get
+[set]: https://github.com/nodef/extra-map/wiki/set
+[remove]: https://github.com/nodef/extra-map/wiki/remove
